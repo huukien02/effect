@@ -1,6 +1,6 @@
 # Catalog
 
-244 effects in 21 categories. Every one is a file in
+367 effects in 33 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -393,3 +393,183 @@ slimes, bats, ghosts, frogs.
 | Slime | `critters/slime` | loop 1.8s | 112×88 | A glossy slime hops in place: it squashes to wind up, stretches into the jump, rounds out in the air, splats down flinging droplets that creep back, then wobbles and blinks. |
 | Snake | `critters/snake` | loop 2.4s | 136×56 | A snake slithers along the floor, head raised: humps rise and roll back down its patterned body to the tail, dust puffs where it touches down, its forked tongue flicks. |
 | Wisp | `critters/wisp` | loop 3.2s | 128×104 | A will-o'-the-wisp loops a figure-eight over the floor: a little soul-flame with a face, its flame tail licking up and streaming behind, shedding puffs and sparks. |
+
+## elemental slashes
+
+fire, ice, thunder, shadow, moon.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Cross slash | `slashes/cross-slash` | one-shot 0.9s | 150×150 | Two straight cuts cross in an X; the crossing bursts into a white star and a ring. |
+| Fire slash | `slashes/fire-slash` | one-shot 1.1s | 170×140 | A burning crescent: the edge is white hot, flames peel off its arc and embers drift up from the cut. |
+| Ice slash | `slashes/ice-slash` | one-shot 1.5s | 170×140 | A pale crescent of frost that leaves a row of ice shards hanging on its arc, then they crack and fall. |
+| Moon slash | `slashes/moon-slash` | one-shot 1.5s | 180×170 | A full moon of steel light: the blade draws a complete circle that hangs, thins to a crescent and scatters into petals of light. |
+| Shadow slash | `slashes/shadow-slash` | one-shot 1.4s | 170×140 | A black cut rimmed in violet: the wound stays open in the air for a moment, leaking dark smoke, then seals. |
+| Thunder slash | `slashes/thunder-slash` | one-shot 1s | 180×150 | A crackling blue cut: the crescent snaps past, then lightning jumps along its path and spits sparks. |
+| Triple slash | `slashes/triple-slash` | one-shot 1.2s | 190×160 | Three quick crescents at different tilts, each a beat after the last, the third the biggest. |
+| Wind blade | `slashes/wind-blade` | one-shot 0.9s | 230×110 | A thin crescent flies off to the right, spinning up smaller blades and curls of air behind it. |
+
+## earth
+
+rocks, pillars, crystals, cracks.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Amber crystals | `earth/amber-crystals` | one-shot 2.4s | 160×140 | A cluster of amber crystals bursts from the floor, glints, then shatters into falling shards. |
+| Boulder drop | `earth/boulder-drop` | one-shot 2.2s | 190×212 | A shadow grows on the floor, a boulder slams down out of the sky, cracks the ground and breaks apart. |
+| Fissure | `earth/fissure` | one-shot 1.8s | 240×110 | A crack tears along the floor to the right, light pouring out of it, rocks kicked up where it runs. |
+| Mud splash | `earth/mud-splash` | one-shot 1.5s | 208×122 | A thick brown splat: a crown of mud rises, blobs arc out and slap the floor, leaving wet spots. |
+| Rock burst | `earth/rock-burst` | one-shot 2s | 200×150 | The floor heaves and blows open: rocks tumble out, dust rolls away on both sides and pebbles rain back down. |
+| Rock shield | `earth/rock-shield` | loop 2.4s | 130×120 | Chunks of stone circle at waist height, passing in front and behind, dust trailing off them. |
+| Sand vortex | `earth/sand-vortex` | loop 2s | 150×160 | A funnel of sand turns in place: bands of grains wind round it, brighter in front, with dust boiling at its foot. |
+| Stone pillars | `earth/stone-pillars` | one-shot 2.6s | 220×174 | Four stone pillars punch out of the floor one after another, each taller, stand, then crumble into rubble. |
+
+## lava
+
+eruptions, pools, bombs, waves.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Fire geyser | `lava/fire-geyser` | one-shot 2.2s | 210×170 | A line of three vents goes off in turn, each a tall jet of flame with a hot white base. |
+| Lava bomb | `lava/lava-bomb` | one-shot 2.3s | 232×200 | A molten rock falls trailing fire and black smoke, and bursts on the floor in a splash of lava. |
+| Lava eruption | `lava/lava-eruption` | one-shot 2.8s | 200×180 | The floor glows, then a column of lava jets up, throwing molten blobs that arc down and burn where they land. |
+| Lava fountain | `lava/lava-fountain` | loop 1.6s | 130×120 | A small vent throws up a steady fan of molten drops that arc over and fade on the floor. |
+| Lava pool | `lava/lava-pool` | loop 3s | 170×90 | A pool of lava turns over slowly: dark crust drifts on it, bubbles swell and pop, and heat rises off it. |
+| Lava wave | `lava/lava-wave` | one-shot 1.9s | 260×120 | A wave of molten rock rolls to the right along the floor, crest curling, throwing sparks and leaving a glowing track. |
+| Magma cracks | `lava/magma-crack` | one-shot 2.4s | 210×120 | Glowing cracks race out over the floor, flare, spit flame along their length and cool to black. |
+| Magma orb | `lava/magma-orb` | loop 2.4s | 110×128 | A ball of molten rock hangs in the air, plates of dark crust sliding over a white-hot core, dripping fire. |
+
+## wind
+
+gusts, blades, updrafts, whirls.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Air ring | `wind/air-ring` | one-shot 0.9s | 200×140 | A pressure ring snaps outward at chest height with a second behind it, bending dust along the floor. |
+| Cyclone burst | `wind/cyclone-burst` | one-shot 1.6s | 204×180 | A spinning disc of wind blades winds up, then flies apart in every direction. |
+| Double jump | `wind/double-jump` | one-shot 0.7s | 110×80 | A puff of air under the feet: a flat ring, a soft cushion of cloud and lines streaking down. |
+| Dust devil | `wind/dust-devil` | one-shot 1.7s | 170×100 | A little whirl of dust skids along, leaning, shedding grit. |
+| Gust | `wind/gust` | loop 2s | 200×110 | Long curls of wind blow across to the right, looping over themselves, carrying a few leaves. |
+| Petal dance | `wind/petal-dance` | loop 3s | 160×130 | Petals swirl round in a wide ring, thick and thin, near and far, with a breath of light in the middle. |
+| Updraft | `wind/updraft` | loop 1.6s | 110×160 | Air spirals straight up from a ring on the floor, thin white ribbons climbing round each other. |
+| Wind blast | `wind/wind-blast` | one-shot 1.1s | 220×120 | A cone of compressed air blows out to the right in rings that widen as they go, sweeping dust off the floor. |
+
+## poison
+
+gas, acid, venom, fangs.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Acid geyser | `poison/acid-geyser` | one-shot 2s | 130×160 | A jet of acid shoots up from the floor, folds over at the top and comes down in heavy drops. |
+| Acid rain | `poison/acid-rain` | loop 2s | 150×156 | Green rain falls on a patch of floor; every drop splashes, smokes and eats a glowing spot. |
+| Gas burst | `poison/gas-burst` | one-shot 3s | 190×140 | A canister's worth of gas: it hisses out low, billows into a thick green cloud and slowly thins away. |
+| Poison nova | `poison/poison-nova` | one-shot 2s | 200×140 | A bubbling green blast: a toxic ring rolls out over the floor, thick gas follows, droplets sizzle where they fall. |
+| Toxic bubbles | `poison/toxic-bubbles` | loop 3s | 120×130 | Fat green bubbles swell off the floor, wobble upward and pop into specks and fumes. |
+| Toxic skull | `poison/toxic-skull` | one-shot 2.2s | 140×160 | Fumes knot together into a green skull that opens its jaw, laughs, and dissolves back into gas. |
+| Venom bite | `poison/venom-bite` | one-shot 1s | 120×120 | Two rows of glowing fangs snap shut on the target and burst into drops of venom. |
+| Venom spit | `poison/venom-spit` | one-shot 1.7s | 230×110 | A glob of venom flies to the right wobbling, trailing drips, and splats into a hissing puddle. |
+
+## blood
+
+splatters, spikes, novas, bites.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Beast bite | `blood/bite` | one-shot 0.95s | 150×130 | A huge pair of red jaws opens and clamps shut with a flash. |
+| Blood drain | `blood/blood-drain` | one-shot 2s | 200×110 | Streams of blood are pulled out of the target on the right and wind into a pulsing heart of light on the left. |
+| Blood nova | `blood/blood-nova` | one-shot 1.7s | 180×160 | Blood gathers into a dark bead, tightens, and explodes in a spiked red corona. |
+| Blood orb | `blood/blood-orb` | loop 2.4s | 100×120 | A sphere of blood turns in the air, its surface rippling, thin streams circling it and falling back. |
+| Blood rain | `blood/blood-rain` | loop 2s | 140×150 | A dark red cloud pours down rain that pools and ripples beneath it. |
+| Blood slash | `blood/blood-slash` | one-shot 1.4s | 170×140 | A crimson crescent that bleeds: drops fall in a line from the whole length of the cut. |
+| Blood spikes | `blood/blood-spikes` | one-shot 2.1s | 190×130 | Red spikes stab up out of a spreading pool, one after another, then melt back into it. |
+| Blood splatter | `blood/blood-splatter` | one-shot 1.4s | 190×120 | A hard hit: blood sprays to the right in strings and drops, spots the floor and fades. |
+
+## beams
+
+lasers, rays, orbital strikes.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Freeze ray | `beams/freeze-ray` | one-shot 2.2s | 230×120 | A pale zigzag ray hits and builds a block of ice at the far end, crystal by crystal, until it bursts. |
+| Helix beam | `beams/helix-beam` | one-shot 1.6s | 270×120 | Two ribbons of light twist round a thin core as they drill to the right. |
+| Laser beam | `beams/laser-beam` | one-shot 1.8s | 310×130 | A point charges at the muzzle, then a thick beam fires right across, crawling with light, and pinches shut. |
+| Orbital strike | `beams/orbital-strike` | one-shot 2.6s | 236×250 | A red dot marks the spot, thin guide beams close in, then a column of light comes down and scours the floor. |
+| Prism beam | `beams/prism-beam` | one-shot 2s | 236×170 | A white ray strikes a crystal and splits into a fan of seven colors. |
+| Scatter laser | `beams/scatter-laser` | one-shot 1.8s | 250×222 | Five thin lasers fan out one by one, each leaving a burning spot and a wisp where it lands. |
+| Solar ray | `beams/solar-ray` | one-shot 2.4s | 180×190 | A sunlike ball swells overhead and pours a slanting shaft of gold onto the floor, motes swimming in it. |
+| Thunder beam | `beams/thunder-beam` | one-shot 1.5s | 290×130 | A straight channel of lightning: a white bolt wrapped in thinner arcs that never sit still. |
+
+## auras
+
+energy round a body, looping.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Dark aura | `aura/dark-aura` | loop 1.8s | 120×150 | Black flame edged in violet climbs and curls, swallowing the light round it. |
+| Electric aura | `aura/electric-aura` | loop 1.2s | 130×140 | Arcs snap up and down round the body and crawl over the floor, over a steady blue glow. |
+| Fire aura | `aura/fire-aura` | loop 1.6s | 110×140 | Flames roar up round where a fighter stands, hollow in the middle, embers streaming off the top. |
+| Holy aura | `aura/holy-aura` | loop 3s | 130×150 | Soft shafts of light rise from a turning circle of gold, with feathers of light drifting down through them. |
+| Ice aura | `aura/ice-aura` | loop 3s | 130×130 | Cold rolls off the body: mist hugs the floor, flakes turn slowly round and crystals grow and fade. |
+| Ki aura | `aura/ki-aura` | loop 1.2s | 120×150 | Golden energy streams upward in sharp tongues; the outline flickers and small rocks lift off the floor. |
+| Nature aura | `aura/nature-aura` | loop 2.6s | 130×140 | Leaves ride two green ribbons that wind up from a patch of sprouting grass. |
+| Rainbow aura | `aura/rainbow-aura` | loop 1.8s | 120×140 | Bands of every color flow upward round a star player, dotted with twinkling stars. |
+
+## buffs & debuffs
+
+stats up and down, cleanses.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Attack up | `buff/attack-up` | one-shot 1.6s | 110×150 | A red column rises with a sword in it; the blade flashes and arrows climb on both sides. |
+| Cleanse | `buff/cleanse` | one-shot 1.5s | 124×146 | A bright ring sweeps up through the body, and dark specks burst off it into sparkles. |
+| Defense up | `buff/defense-up` | one-shot 1.6s | 124×156 | A blue column rises with a shield in it that rings like a bell; arrows climb on both sides. |
+| Magic up | `buff/magic-up` | one-shot 1.6s | 110×150 | A violet column rises with a star in it; small stars circle as it goes. |
+| Mana restore | `buff/mana-restore` | one-shot 1.8s | 120×140 | Blue drops spiral in from the floor and fill the body with light; it ends on a clear chime of sparkles. |
+| Slow down | `buff/slow-down` | one-shot 1.8s | 120×140 | Time drags: rings sink round the target and a clock's hand crawls to a stop. |
+| Speed up | `buff/speed-up` | one-shot 1.6s | 110×150 | A green column rises with a winged boot's worth of chevrons, streaks racing past. |
+| Weaken | `buff/weaken` | one-shot 1.6s | 110×150 | The opposite of a buff: a dull red curtain sinks, arrows point down and a cracked sword falls apart. |
+
+## smoke & dust
+
+steps, dashes, rings, vents.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Chimney smoke | `smoke/chimney-smoke` | loop 3s | 130×150 | Dark smoke rolls out in fat lit puffs that lean with the breeze and fade. |
+| Dash smoke | `smoke/dash-smoke` | one-shot 0.9s | 180×70 | A long trail of puffs left behind by a dash, thickest where it started, with speed lines through it. |
+| Jump dust | `smoke/jump-dust` | one-shot 0.7s | 120×60 | Dust pushed out flat to both sides, with a short column where the feet left the floor. |
+| Landing cloud | `smoke/landing-cloud` | one-shot 1.5s | 230×90 | Something heavy comes down: a thick rolling wall of dust runs out both ways and curls up at the ends. |
+| Run dust | `smoke/run-dust` | one-shot 0.55s | 84×56 | A kick of dust from a running step, thrown back and up. |
+| Smoke ring | `smoke/smoke-ring` | one-shot 1.8s | 130×150 | One fat ring of smoke puffs out and drifts up, rolling over itself until it frays. |
+| Steam vent | `smoke/steam-vent` | loop 1.6s | 90×150 | White steam hisses out of a grate in a hard jet that spreads and thins as it climbs. |
+| Vanish | `smoke/vanish` | one-shot 1.8s | 150×130 | A ninja's exit: a sharp crack, a burst of round smoke, and a few leaves settling when it clears. |
+
+## cosmic
+
+galaxies, comets, novas, wormholes.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Asteroid burst | `cosmic/asteroid-burst` | one-shot 2s | 190×170 | A tumbling asteroid cracks, glows from inside and breaks into spinning pieces that keep drifting. |
+| Comet | `cosmic/comet` | loop 1.6s | 210×110 | A comet hangs mid-flight, its long tail of ice and light streaming away behind it. |
+| Galaxy | `cosmic/galaxy` | loop 4s | 200×120 | A tilted spiral galaxy turns in the dark: a bright core, two arms of stars and drifts of violet dust. |
+| Meteor shower | `cosmic/meteor-shower` | one-shot 2.6s | 268×190 | Small meteors rain down at a slant, one after another, each ending in a flash and a puff on the floor. |
+| Pulsar | `cosmic/pulsar` | loop 1.8s | 180×150 | A tiny white star spins with two beams sweeping round it, a ring of light shed on every turn. |
+| Star nova | `cosmic/star-nova` | one-shot 1.9s | 180×180 | A ring of stars gathers, spins into one and bursts into a shower of five-pointed stars. |
+| Supernova | `cosmic/supernova` | one-shot 2.8s | 210×210 | A star shrinks, goes silent, and blows: a white flash, a ragged shell of gas, and dust that keeps glowing. |
+| Wormhole | `cosmic/wormhole` | loop 2.4s | 160×160 | Rings of light fall away down a tunnel that bends as it turns, stars stretching into it. |
+
+## fun
+
+hearts, notes, bubbles, gifts.
+
+| effect | id | | size | what it does |
+|---|---|---|---|---|
+| Bubble pop | `fun/bubble-pop` | one-shot 1.5s | 100×110 | A soap bubble swells, wobbles with a rainbow skin and pops into a ring of drops. |
+| Candy pop | `fun/candy-pop` | one-shot 1.1s | 130×130 | A match goes off: candies burst out in all colors with a chunky ring and sugar stars. |
+| Gift pop | `fun/gift-pop` | one-shot 2.2s | 150×160 | A wrapped box shakes, the lid flies off, and streamers, stars and light spring out. |
+| Heart burst | `fun/heart-burst` | one-shot 1.8s | 150×154 | One big heart thumps twice and bursts into a flock of little hearts that float up. |
+| Comic bonk | `fun/laugh-hit` | one-shot 1s | 130×110 | A cartoon bonk: a yellow burst star, wobble lines, and three little stars that hop away. |
+| Music notes | `fun/music-notes` | loop 2.4s | 140×120 | Notes hop up off a wavy staff, each in its own color, bobbing to the beat. |
+| Rainbow | `fun/rainbow` | one-shot 2.4s | 200×120 | A rainbow draws itself in an arc between two clouds, sparkles, and fades from its tail. |
+| Star trail | `fun/star-trail` | one-shot 1.9s | 190×150 | A wand's path: a glitter of stars pours along a looping curve and falls like dust. |

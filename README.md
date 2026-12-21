@@ -4,7 +4,7 @@
 
 # pixelfx.
 
-**<!-- count -->244<!-- /count --> pixel art effects and animations, every one a small piece of code.** Fire,
+**<!-- count -->367<!-- /count --> pixel art effects and animations, every one a small piece of code.** Fire,
 explosions, magic, weather, UI, pickups, critters and more. Play them live, recolor and mirror them, drop them into
 a browser game, or export sprite sheets for any engine. Plus a Claude Code skill that makes new ones the way a
 picky pixel artist would: draft, render, look, refine.
@@ -51,6 +51,18 @@ the idea at library scale, with a skill to keep going.
 | **pickups** | 11 | chest open, coin spin, collect burst, crystal shard, gem spin, heart pickup… |
 | **transitions** | 10 | blinds, burn away, crt off, diamond wipe, glitch wipe, iris… |
 | **critters** | 12 | bat, bird, butterfly, eyeball, fish school, flying skull… |
+| **elemental slashes** | 8 | cross slash, fire slash, ice slash, moon slash, shadow slash, thunder slash… |
+| **earth** | 8 | amber crystals, boulder drop, fissure, mud splash, rock burst, rock shield… |
+| **lava** | 8 | fire geyser, lava bomb, lava eruption, lava fountain, lava pool, lava wave… |
+| **wind** | 8 | air ring, cyclone burst, double jump, dust devil, gust, petal dance… |
+| **poison** | 8 | acid geyser, acid rain, gas burst, poison nova, toxic bubbles, toxic skull… |
+| **blood** | 8 | beast bite, blood drain, blood nova, blood orb, blood rain, blood slash… |
+| **beams** | 8 | freeze ray, helix beam, laser beam, orbital strike, prism beam, scatter laser… |
+| **auras** | 8 | dark aura, electric aura, fire aura, holy aura, ice aura, ki aura… |
+| **buffs & debuffs** | 8 | attack up, cleanse, defense up, magic up, mana restore, slow down… |
+| **smoke & dust** | 8 | chimney smoke, dash smoke, jump dust, landing cloud, run dust, smoke ring… |
+| **cosmic** | 8 | asteroid burst, comet, galaxy, meteor shower, pulsar, star nova… |
+| **fun** | 8 | bubble pop, candy pop, gift pop, heart burst, comic bonk, music notes… |
 <!-- /catalog -->
 
 Every effect is a file in `src/fx/<category>/<name>.js`. The [catalog](docs/CATALOG.md) lists them all.

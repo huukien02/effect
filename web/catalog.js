@@ -28,8 +28,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/walk",
@@ -58,8 +57,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/run",
@@ -88,8 +86,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/crouch",
@@ -119,8 +116,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/sneak",
@@ -150,8 +146,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/jump",
@@ -180,8 +175,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/fall",
@@ -211,8 +205,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/land",
@@ -241,8 +234,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/dash",
@@ -271,8 +263,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/slide",
@@ -301,8 +292,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/roll",
@@ -332,8 +322,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/climb",
@@ -363,8 +352,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/wall-slide",
@@ -394,8 +382,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/push",
@@ -424,8 +411,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/sword-idle",
@@ -455,8 +441,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/sword-run",
@@ -486,8 +471,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/sword-attack",
@@ -518,8 +502,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/punch",
@@ -550,8 +533,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/kick",
@@ -581,8 +563,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/block",
@@ -613,8 +594,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/bow-shot",
@@ -645,8 +625,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/gun-shoot",
@@ -677,8 +656,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/cast",
@@ -709,8 +687,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/hurt",
@@ -741,8 +718,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/death",
@@ -773,8 +749,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/pick-up",
@@ -805,8 +780,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "player/victory",
@@ -837,8 +811,7 @@ export default [
    "#868995",
    "#b6b9c3",
    "#e4e6ec"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "arcane/arcane-beam",
@@ -870,8 +843,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "arcane/arcane-missiles",
@@ -904,8 +876,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "arcane/arcane-orb",
@@ -936,8 +907,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "arcane/blink-in",
@@ -969,8 +939,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "arcane/blink-out",
@@ -1002,8 +971,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "arcane/magic-circle-cast",
@@ -1037,8 +1005,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "arcane/mana-burst",
@@ -1071,8 +1038,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "arcane/portal",
@@ -1104,8 +1070,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "arcane/rune-circle",
@@ -1137,8 +1102,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "arcane/spell-charge",
@@ -1170,8 +1134,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "arcane/star-fall",
@@ -1204,8 +1167,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "arcane/time-stop",
@@ -1238,8 +1200,1131 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "aura/dark-aura",
+  "cat": "aura",
+  "name": "Dark aura",
+  "desc": "Black flame edged in violet climbs and curls, swallowing the light round it.",
+  "tags": [
+   "aura",
+   "dark",
+   "loop"
   ],
-  "act": false
+  "size": [
+   120,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.8,
+  "palette": [
+   "#050308",
+   "#0f0a18",
+   "#1c1230",
+   "#2c1a4a",
+   "#432468",
+   "#5e3290",
+   "#8048b8",
+   "#a970e0"
+  ]
+ },
+ {
+  "id": "aura/electric-aura",
+  "cat": "aura",
+  "name": "Electric aura",
+  "desc": "Arcs snap up and down round the body and crawl over the floor, over a steady blue glow.",
+  "tags": [
+   "aura",
+   "electric",
+   "loop"
+  ],
+  "size": [
+   130,
+   140
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.2,
+  "palette": [
+   "#0a0f2e",
+   "#172a78",
+   "#2550d0",
+   "#3f8cff",
+   "#7cc8ff",
+   "#c8f0ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "aura/fire-aura",
+  "cat": "aura",
+  "name": "Fire aura",
+  "desc": "Flames roar up round where a fighter stands, hollow in the middle, embers streaming off the top.",
+  "tags": [
+   "aura",
+   "fire",
+   "loop"
+  ],
+  "size": [
+   110,
+   140
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ]
+ },
+ {
+  "id": "aura/holy-aura",
+  "cat": "aura",
+  "name": "Holy aura",
+  "desc": "Soft shafts of light rise from a turning circle of gold, with feathers of light drifting down through them.",
+  "tags": [
+   "aura",
+   "holy",
+   "loop"
+  ],
+  "size": [
+   130,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#2a1c08",
+   "#5a3e10",
+   "#9a6c18",
+   "#d8a428",
+   "#ffd84a",
+   "#fff09a",
+   "#fffbe6",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "aura/ice-aura",
+  "cat": "aura",
+  "name": "Ice aura",
+  "desc": "Cold rolls off the body: mist hugs the floor, flakes turn slowly round and crystals grow and fade.",
+  "tags": [
+   "aura",
+   "ice",
+   "loop"
+  ],
+  "size": [
+   130,
+   130
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "aura/ki-aura",
+  "cat": "aura",
+  "name": "Ki aura",
+  "desc": "Golden energy streams upward in sharp tongues; the outline flickers and small rocks lift off the floor.",
+  "tags": [
+   "aura",
+   "ki",
+   "loop"
+  ],
+  "size": [
+   120,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.2,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "aura/nature-aura",
+  "cat": "aura",
+  "name": "Nature aura",
+  "desc": "Leaves ride two green ribbons that wind up from a patch of sprouting grass.",
+  "tags": [
+   "aura",
+   "nature",
+   "loop"
+  ],
+  "size": [
+   130,
+   140
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.6,
+  "palette": [
+   "#0c1a0e",
+   "#163418",
+   "#225224",
+   "#357530",
+   "#4f9a3a",
+   "#7cc048",
+   "#b4e070",
+   "#e4ffb0"
+  ]
+ },
+ {
+  "id": "aura/rainbow-aura",
+  "cat": "aura",
+  "name": "Rainbow aura",
+  "desc": "Bands of every color flow upward round a star player, dotted with twinkling stars.",
+  "tags": [
+   "aura",
+   "rainbow",
+   "loop"
+  ],
+  "size": [
+   120,
+   140
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.8,
+  "palette": [
+   "#ff4a5a",
+   "#ff9a2a",
+   "#ffe03c",
+   "#5ad84a",
+   "#3cc8ff",
+   "#7a6cff",
+   "#f53cd1"
+  ]
+ },
+ {
+  "id": "beams/freeze-ray",
+  "cat": "beams",
+  "name": "Freeze ray",
+  "desc": "A pale zigzag ray hits and builds a block of ice at the far end, crystal by crystal, until it bursts.",
+  "tags": [
+   "beams",
+   "freeze",
+   "ray",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "beams/helix-beam",
+  "cat": "beams",
+  "name": "Helix beam",
+  "desc": "Two ribbons of light twist round a thin core as they drill to the right.",
+  "tags": [
+   "beams",
+   "helix",
+   "beam",
+   "one-shot"
+  ],
+  "size": [
+   270,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#1a0516",
+   "#3d0a33",
+   "#701560",
+   "#b0228f",
+   "#f53cd1",
+   "#ff86e6",
+   "#ffd2f6",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "beams/laser-beam",
+  "cat": "beams",
+  "name": "Laser beam",
+  "desc": "A point charges at the muzzle, then a thick beam fires right across, crawling with light, and pinches shut.",
+  "tags": [
+   "beams",
+   "laser",
+   "beam",
+   "one-shot"
+  ],
+  "size": [
+   310,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#041418",
+   "#08303a",
+   "#0c5260",
+   "#108088",
+   "#18b4b0",
+   "#4ce8d8",
+   "#b4fff0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "beams/orbital-strike",
+  "cat": "beams",
+  "name": "Orbital strike",
+  "desc": "A red dot marks the spot, thin guide beams close in, then a column of light comes down and scours the floor.",
+  "tags": [
+   "beams",
+   "orbital",
+   "strike",
+   "one-shot"
+  ],
+  "size": [
+   236,
+   250
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.6,
+  "palette": [
+   "#0a0f2e",
+   "#172a78",
+   "#2550d0",
+   "#3f8cff",
+   "#7cc8ff",
+   "#c8f0ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "beams/prism-beam",
+  "cat": "beams",
+  "name": "Prism beam",
+  "desc": "A white ray strikes a crystal and splits into a fan of seven colors.",
+  "tags": [
+   "beams",
+   "prism",
+   "beam",
+   "one-shot"
+  ],
+  "size": [
+   236,
+   170
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#ff4a5a",
+   "#ff9a2a",
+   "#ffe03c",
+   "#5ad84a",
+   "#3cc8ff",
+   "#5a7cff",
+   "#b45cff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "beams/scatter-laser",
+  "cat": "beams",
+  "name": "Scatter laser",
+  "desc": "Five thin lasers fan out one by one, each leaving a burning spot and a wisp where it lands.",
+  "tags": [
+   "beams",
+   "scatter",
+   "laser",
+   "one-shot"
+  ],
+  "size": [
+   250,
+   222
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#1f0416",
+   "#56082c",
+   "#a80f3c",
+   "#f0284c",
+   "#ff6a70",
+   "#ffb0a8",
+   "#fff0ea",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "beams/solar-ray",
+  "cat": "beams",
+  "name": "Solar ray",
+  "desc": "A sunlike ball swells overhead and pours a slanting shaft of gold onto the floor, motes swimming in it.",
+  "tags": [
+   "beams",
+   "solar",
+   "ray",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   190
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#2a1c08",
+   "#5a3e10",
+   "#9a6c18",
+   "#d8a428",
+   "#ffd84a",
+   "#fff09a",
+   "#fffbe6",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "beams/thunder-beam",
+  "cat": "beams",
+  "name": "Thunder beam",
+  "desc": "A straight channel of lightning: a white bolt wrapped in thinner arcs that never sit still.",
+  "tags": [
+   "beams",
+   "thunder",
+   "beam",
+   "one-shot"
+  ],
+  "size": [
+   290,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#24160a",
+   "#5e3a0c",
+   "#a8680f",
+   "#e8a218",
+   "#ffd23c",
+   "#fff08a",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "blood/bite",
+  "cat": "blood",
+  "name": "Beast bite",
+  "desc": "A huge pair of red jaws opens and clamps shut with a flash.",
+  "tags": [
+   "blood",
+   "bite",
+   "one-shot"
+  ],
+  "size": [
+   150,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.95,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "blood/blood-drain",
+  "cat": "blood",
+  "name": "Blood drain",
+  "desc": "Streams of blood are pulled out of the target on the right and wind into a pulsing heart of light on the left.",
+  "tags": [
+   "blood",
+   "drain",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "blood/blood-nova",
+  "cat": "blood",
+  "name": "Blood nova",
+  "desc": "Blood gathers into a dark bead, tightens, and explodes in a spiked red corona.",
+  "tags": [
+   "blood",
+   "nova",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   160
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.7,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "blood/blood-orb",
+  "cat": "blood",
+  "name": "Blood orb",
+  "desc": "A sphere of blood turns in the air, its surface rippling, thin streams circling it and falling back.",
+  "tags": [
+   "blood",
+   "orb",
+   "loop"
+  ],
+  "size": [
+   100,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "blood/blood-rain",
+  "cat": "blood",
+  "name": "Blood rain",
+  "desc": "A dark red cloud pours down rain that pools and ripples beneath it.",
+  "tags": [
+   "blood",
+   "rain",
+   "loop"
+  ],
+  "size": [
+   140,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "blood/blood-slash",
+  "cat": "blood",
+  "name": "Blood slash",
+  "desc": "A crimson crescent that bleeds: drops fall in a line from the whole length of the cut.",
+  "tags": [
+   "blood",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.4,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "blood/blood-spikes",
+  "cat": "blood",
+  "name": "Blood spikes",
+  "desc": "Red spikes stab up out of a spreading pool, one after another, then melt back into it.",
+  "tags": [
+   "blood",
+   "spikes",
+   "one-shot"
+  ],
+  "size": [
+   190,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.1,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "blood/blood-splatter",
+  "cat": "blood",
+  "name": "Blood splatter",
+  "desc": "A hard hit: blood sprays to the right in strings and drops, spots the floor and fades.",
+  "tags": [
+   "blood",
+   "splatter",
+   "one-shot"
+  ],
+  "size": [
+   190,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.4,
+  "palette": [
+   "#14040a",
+   "#3a0a14",
+   "#6a101c",
+   "#a01824",
+   "#d42a30",
+   "#ff5a50",
+   "#ff9a8a"
+  ]
+ },
+ {
+  "id": "buff/attack-up",
+  "cat": "buff",
+  "name": "Attack up",
+  "desc": "A red column rises with a sword in it; the blade flashes and arrows climb on both sides.",
+  "tags": [
+   "buff",
+   "attack",
+   "up",
+   "one-shot"
+  ],
+  "size": [
+   110,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#2a0610",
+   "#6a0f1c",
+   "#c0222c",
+   "#ff5038",
+   "#ff9a50",
+   "#ffd890",
+   "#fff4d8",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "buff/cleanse",
+  "cat": "buff",
+  "name": "Cleanse",
+  "desc": "A bright ring sweeps up through the body, and dark specks burst off it into sparkles.",
+  "tags": [
+   "buff",
+   "cleanse",
+   "one-shot"
+  ],
+  "size": [
+   124,
+   146
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#041418",
+   "#08303a",
+   "#0c5260",
+   "#108088",
+   "#18b4b0",
+   "#4ce8d8",
+   "#b4fff0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "buff/defense-up",
+  "cat": "buff",
+  "name": "Defense up",
+  "desc": "A blue column rises with a shield in it that rings like a bell; arrows climb on both sides.",
+  "tags": [
+   "buff",
+   "defense",
+   "up",
+   "one-shot"
+  ],
+  "size": [
+   124,
+   156
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#08122e",
+   "#14306c",
+   "#2660c0",
+   "#4a9cf0",
+   "#8accff",
+   "#c8ecff",
+   "#f0faff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "buff/magic-up",
+  "cat": "buff",
+  "name": "Magic up",
+  "desc": "A violet column rises with a star in it; small stars circle as it goes.",
+  "tags": [
+   "buff",
+   "magic",
+   "up",
+   "one-shot"
+  ],
+  "size": [
+   110,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#140a26",
+   "#2b1252",
+   "#481c88",
+   "#6b2cc0",
+   "#9a48ec",
+   "#c684ff",
+   "#ecc8ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "buff/mana-restore",
+  "cat": "buff",
+  "name": "Mana restore",
+  "desc": "Blue drops spiral in from the floor and fill the body with light; it ends on a clear chime of sparkles.",
+  "tags": [
+   "buff",
+   "mana",
+   "restore",
+   "one-shot"
+  ],
+  "size": [
+   120,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#081830",
+   "#0e2e5a",
+   "#14508c",
+   "#1c76bc",
+   "#36a2e0",
+   "#78ccf4",
+   "#c4ecff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "buff/slow-down",
+  "cat": "buff",
+  "name": "Slow down",
+  "desc": "Time drags: rings sink round the target and a clock's hand crawls to a stop.",
+  "tags": [
+   "buff",
+   "slow",
+   "down",
+   "one-shot"
+  ],
+  "size": [
+   120,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#0e0c2a",
+   "#1e1c5c",
+   "#3a3a9c",
+   "#6464d0",
+   "#9898f0",
+   "#ccd0ff",
+   "#f0f2ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "buff/speed-up",
+  "cat": "buff",
+  "name": "Speed up",
+  "desc": "A green column rises with a winged boot's worth of chevrons, streaks racing past.",
+  "tags": [
+   "buff",
+   "speed",
+   "up",
+   "one-shot"
+  ],
+  "size": [
+   110,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#06240e",
+   "#0e5024",
+   "#1c9040",
+   "#44d05c",
+   "#8cf07c",
+   "#ccffb0",
+   "#f0ffe4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "buff/weaken",
+  "cat": "buff",
+  "name": "Weaken",
+  "desc": "The opposite of a buff: a dull red curtain sinks, arrows point down and a cracked sword falls apart.",
+  "tags": [
+   "buff",
+   "weaken",
+   "one-shot"
+  ],
+  "size": [
+   110,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#140a10",
+   "#30121e",
+   "#5a1c2c",
+   "#8a2c38",
+   "#b84c4c",
+   "#dc8878",
+   "#f4ccb8",
+   "#fff0e6"
+  ]
+ },
+ {
+  "id": "cosmic/asteroid-burst",
+  "cat": "cosmic",
+  "name": "Asteroid burst",
+  "desc": "A tumbling asteroid cracks, glows from inside and breaks into spinning pieces that keep drifting.",
+  "tags": [
+   "cosmic",
+   "asteroid",
+   "burst",
+   "one-shot"
+  ],
+  "size": [
+   190,
+   170
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#0e0e12",
+   "#1c1c24",
+   "#2c2c38",
+   "#42424f",
+   "#5c5c6b",
+   "#7d7d8c",
+   "#a4a4b2",
+   "#d0d0da"
+  ]
+ },
+ {
+  "id": "cosmic/comet",
+  "cat": "cosmic",
+  "name": "Comet",
+  "desc": "A comet hangs mid-flight, its long tail of ice and light streaming away behind it.",
+  "tags": [
+   "cosmic",
+   "comet",
+   "loop"
+  ],
+  "size": [
+   210,
+   110
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "cosmic/galaxy",
+  "cat": "cosmic",
+  "name": "Galaxy",
+  "desc": "A tilted spiral galaxy turns in the dark: a bright core, two arms of stars and drifts of violet dust.",
+  "tags": [
+   "cosmic",
+   "galaxy",
+   "loop"
+  ],
+  "size": [
+   200,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 4,
+  "palette": [
+   "#140a26",
+   "#2b1252",
+   "#481c88",
+   "#6b2cc0",
+   "#9a48ec",
+   "#c684ff",
+   "#ecc8ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "cosmic/meteor-shower",
+  "cat": "cosmic",
+  "name": "Meteor shower",
+  "desc": "Small meteors rain down at a slant, one after another, each ending in a flash and a puff on the floor.",
+  "tags": [
+   "cosmic",
+   "meteor",
+   "shower",
+   "one-shot"
+  ],
+  "size": [
+   268,
+   190
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.6,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ]
+ },
+ {
+  "id": "cosmic/pulsar",
+  "cat": "cosmic",
+  "name": "Pulsar",
+  "desc": "A tiny white star spins with two beams sweeping round it, a ring of light shed on every turn.",
+  "tags": [
+   "cosmic",
+   "pulsar",
+   "loop"
+  ],
+  "size": [
+   180,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.8,
+  "palette": [
+   "#041418",
+   "#08303a",
+   "#0c5260",
+   "#108088",
+   "#18b4b0",
+   "#4ce8d8",
+   "#b4fff0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "cosmic/star-nova",
+  "cat": "cosmic",
+  "name": "Star nova",
+  "desc": "A ring of stars gathers, spins into one and bursts into a shower of five-pointed stars.",
+  "tags": [
+   "cosmic",
+   "star",
+   "nova",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   180
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.9,
+  "palette": [
+   "#24160a",
+   "#5e3a0c",
+   "#a8680f",
+   "#e8a218",
+   "#ffd23c",
+   "#fff08a",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "cosmic/supernova",
+  "cat": "cosmic",
+  "name": "Supernova",
+  "desc": "A star shrinks, goes silent, and blows: a white flash, a ragged shell of gas, and dust that keeps glowing.",
+  "tags": [
+   "cosmic",
+   "supernova",
+   "one-shot"
+  ],
+  "size": [
+   210,
+   210
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.8,
+  "palette": [
+   "#1a0a2e",
+   "#4a1660",
+   "#a02878",
+   "#f05070",
+   "#ff9a5a",
+   "#ffd890",
+   "#fff6e0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "cosmic/wormhole",
+  "cat": "cosmic",
+  "name": "Wormhole",
+  "desc": "Rings of light fall away down a tunnel that bends as it turns, stars stretching into it.",
+  "tags": [
+   "cosmic",
+   "wormhole",
+   "loop"
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#060a24",
+   "#10205c",
+   "#2448b0",
+   "#4a84f0",
+   "#8a7cff",
+   "#d08cff",
+   "#ffd8ff",
+   "#ffffff"
+  ]
  },
  {
   "id": "critters/bat",
@@ -1269,8 +2354,7 @@ export default [
    "#866089",
    "#b88fb0",
    "#e8cfe0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/bird",
@@ -1299,8 +2383,7 @@ export default [
    "#5a94d4",
    "#9cc8f0",
    "#eaf6ff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/butterfly",
@@ -1331,8 +2414,7 @@ export default [
    "#4fb4f0",
    "#a0e6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/eyeball",
@@ -1362,8 +2444,7 @@ export default [
    "#dcbcb4",
    "#f4e9de",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/fish-school",
@@ -1394,8 +2475,7 @@ export default [
    "#62bccc",
    "#bfe8e6",
    "#f4fff8"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/flying-skull",
@@ -1428,8 +2508,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/frog",
@@ -1459,8 +2538,7 @@ export default [
    "#62b440",
    "#a8e070",
    "#e8ffc0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/ghost",
@@ -1491,8 +2569,7 @@ export default [
    "#a3b8e2",
    "#d8e4ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/jellyfish",
@@ -1524,8 +2601,7 @@ export default [
    "#e09cf5",
    "#ffd6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/slime",
@@ -1555,8 +2631,7 @@ export default [
    "#47c752",
    "#a6f06a",
    "#f0ffd2"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/snake",
@@ -1585,8 +2660,7 @@ export default [
    "#5cb848",
    "#a8e070",
    "#e8ffc0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "critters/wisp",
@@ -1617,8 +2691,233 @@ export default [
    "#4fe0c8",
    "#a8fff0",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "earth/amber-crystals",
+  "cat": "earth",
+  "name": "Amber crystals",
+  "desc": "A cluster of amber crystals bursts from the floor, glints, then shatters into falling shards.",
+  "tags": [
+   "earth",
+   "amber",
+   "crystals",
+   "one-shot"
   ],
-  "act": false
+  "size": [
+   160,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "earth/boulder-drop",
+  "cat": "earth",
+  "name": "Boulder drop",
+  "desc": "A shadow grows on the floor, a boulder slams down out of the sky, cracks the ground and breaks apart.",
+  "tags": [
+   "earth",
+   "boulder",
+   "drop",
+   "one-shot"
+  ],
+  "size": [
+   190,
+   212
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#0e0e12",
+   "#1c1c24",
+   "#2c2c38",
+   "#42424f",
+   "#5c5c6b",
+   "#7d7d8c",
+   "#a4a4b2",
+   "#d0d0da"
+  ]
+ },
+ {
+  "id": "earth/fissure",
+  "cat": "earth",
+  "name": "Fissure",
+  "desc": "A crack tears along the floor to the right, light pouring out of it, rocks kicked up where it runs.",
+  "tags": [
+   "earth",
+   "fissure",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
+ },
+ {
+  "id": "earth/mud-splash",
+  "cat": "earth",
+  "name": "Mud splash",
+  "desc": "A thick brown splat: a crown of mud rises, blobs arc out and slap the floor, leaving wet spots.",
+  "tags": [
+   "earth",
+   "mud",
+   "splash",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   122
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#1a0f08",
+   "#33200f",
+   "#523418",
+   "#734c24",
+   "#966737",
+   "#bb8a55",
+   "#dcb488"
+  ]
+ },
+ {
+  "id": "earth/rock-burst",
+  "cat": "earth",
+  "name": "Rock burst",
+  "desc": "The floor heaves and blows open: rocks tumble out, dust rolls away on both sides and pebbles rain back down.",
+  "tags": [
+   "earth",
+   "rock",
+   "burst",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#140e0a",
+   "#2a1e14",
+   "#47321e",
+   "#69492a",
+   "#8e6638",
+   "#b88a52",
+   "#dcb47c"
+  ]
+ },
+ {
+  "id": "earth/rock-shield",
+  "cat": "earth",
+  "name": "Rock shield",
+  "desc": "Chunks of stone circle at waist height, passing in front and behind, dust trailing off them.",
+  "tags": [
+   "earth",
+   "rock",
+   "shield",
+   "loop"
+  ],
+  "size": [
+   130,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#140e0a",
+   "#2a1e14",
+   "#47321e",
+   "#69492a",
+   "#8e6638",
+   "#b88a52",
+   "#dcb47c"
+  ]
+ },
+ {
+  "id": "earth/sand-vortex",
+  "cat": "earth",
+  "name": "Sand vortex",
+  "desc": "A funnel of sand turns in place: bands of grains wind round it, brighter in front, with dust boiling at its foot.",
+  "tags": [
+   "earth",
+   "sand",
+   "vortex",
+   "loop"
+  ],
+  "size": [
+   150,
+   160
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#1c1610",
+   "#33281c",
+   "#4f3f2c",
+   "#6e5a40",
+   "#927a58",
+   "#b89f78",
+   "#dcc8a2"
+  ]
+ },
+ {
+  "id": "earth/stone-pillars",
+  "cat": "earth",
+  "name": "Stone pillars",
+  "desc": "Four stone pillars punch out of the floor one after another, each taller, stand, then crumble into rubble.",
+  "tags": [
+   "earth",
+   "stone",
+   "pillars",
+   "one-shot"
+  ],
+  "size": [
+   220,
+   174
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.6,
+  "palette": [
+   "#0e0e12",
+   "#1c1c24",
+   "#2c2c38",
+   "#42424f",
+   "#5c5c6b",
+   "#7d7d8c",
+   "#a4a4b2",
+   "#d0d0da"
+  ]
  },
  {
   "id": "explosions/barrel-explosion",
@@ -1650,8 +2949,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/big-explosion",
@@ -1684,8 +2982,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/cartoon-pow",
@@ -1716,8 +3013,7 @@ export default [
    "#ffc23c",
    "#fff07a",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/dirt-explosion",
@@ -1748,8 +3044,7 @@ export default [
    "#927a58",
    "#b89f78",
    "#dcc8a2"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/firework-burst",
@@ -1779,8 +3074,7 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/firework-rocket",
@@ -1810,8 +3104,7 @@ export default [
    "#ffd860",
    "#fff2b0",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/grenade",
@@ -1843,8 +3136,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/implosion",
@@ -1874,8 +3166,7 @@ export default [
    "#a080f0",
    "#d8c8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/nuke",
@@ -1907,8 +3198,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/plasma-explosion",
@@ -1939,8 +3229,7 @@ export default [
    "#7cc0ff",
    "#c8ecff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/small-explosion",
@@ -1971,8 +3260,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "explosions/smoke-bomb",
@@ -2003,8 +3291,7 @@ export default [
    "#62567a",
    "#867a9e",
    "#aea4c4"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/brazier",
@@ -2037,8 +3324,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/campfire",
@@ -2071,8 +3357,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/candle",
@@ -2105,8 +3390,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/fire-breath",
@@ -2139,8 +3423,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/fire-ring",
@@ -2173,8 +3456,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "fire/fire-tornado",
@@ -2206,8 +3488,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/fireball",
@@ -2239,8 +3520,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/flame-pillar",
@@ -2272,8 +3552,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/flamethrower",
@@ -2305,8 +3584,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/meteor",
@@ -2339,8 +3617,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/spirit-flame",
@@ -2373,8 +3650,7 @@ export default [
    "#7ef0dc",
    "#c8fff2",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "fire/torch",
@@ -2407,8 +3683,232 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "fun/bubble-pop",
+  "cat": "fun",
+  "name": "Bubble pop",
+  "desc": "A soap bubble swells, wobbles with a rainbow skin and pops into a ring of drops.",
+  "tags": [
+   "fun",
+   "bubble",
+   "pop",
+   "one-shot"
   ],
-  "act": false
+  "size": [
+   100,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#ff8ad0",
+   "#ffc86a",
+   "#a8f090",
+   "#6ad8ff",
+   "#a48cff",
+   "#f0f8ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "fun/candy-pop",
+  "cat": "fun",
+  "name": "Candy pop",
+  "desc": "A match goes off: candies burst out in all colors with a chunky ring and sugar stars.",
+  "tags": [
+   "fun",
+   "candy",
+   "pop",
+   "one-shot"
+  ],
+  "size": [
+   130,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.1,
+  "palette": [
+   "#ff4a5a",
+   "#ff9a2a",
+   "#ffe03c",
+   "#5ad84a",
+   "#3cc8ff",
+   "#7a6cff",
+   "#f53cd1"
+  ]
+ },
+ {
+  "id": "fun/gift-pop",
+  "cat": "fun",
+  "name": "Gift pop",
+  "desc": "A wrapped box shakes, the lid flies off, and streamers, stars and light spring out.",
+  "tags": [
+   "fun",
+   "gift",
+   "pop",
+   "one-shot"
+  ],
+  "size": [
+   150,
+   160
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#ff4a5a",
+   "#ff9a2a",
+   "#ffe03c",
+   "#5ad84a",
+   "#3cc8ff",
+   "#7a6cff",
+   "#f53cd1"
+  ]
+ },
+ {
+  "id": "fun/heart-burst",
+  "cat": "fun",
+  "name": "Heart burst",
+  "desc": "One big heart thumps twice and bursts into a flock of little hearts that float up.",
+  "tags": [
+   "fun",
+   "heart",
+   "burst",
+   "one-shot"
+  ],
+  "size": [
+   150,
+   154
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#4a0a24",
+   "#8c1440",
+   "#d82860",
+   "#ff5a8a",
+   "#ff94b4",
+   "#ffc8d8",
+   "#fff0f4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "fun/laugh-hit",
+  "cat": "fun",
+  "name": "Comic bonk",
+  "desc": "A cartoon bonk: a yellow burst star, wobble lines, and three little stars that hop away.",
+  "tags": [
+   "fun",
+   "laugh",
+   "hit",
+   "one-shot"
+  ],
+  "size": [
+   130,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1,
+  "palette": [
+   "#24160a",
+   "#5e3a0c",
+   "#a8680f",
+   "#e8a218",
+   "#ffd23c",
+   "#fff08a",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "fun/music-notes",
+  "cat": "fun",
+  "name": "Music notes",
+  "desc": "Notes hop up off a wavy staff, each in its own color, bobbing to the beat.",
+  "tags": [
+   "fun",
+   "music",
+   "notes",
+   "loop"
+  ],
+  "size": [
+   140,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#ff4a5a",
+   "#ff9a2a",
+   "#ffe03c",
+   "#5ad84a",
+   "#3cc8ff",
+   "#7a6cff",
+   "#f53cd1"
+  ]
+ },
+ {
+  "id": "fun/rainbow",
+  "cat": "fun",
+  "name": "Rainbow",
+  "desc": "A rainbow draws itself in an arc between two clouds, sparkles, and fades from its tail.",
+  "tags": [
+   "fun",
+   "rainbow",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#ff4a5a",
+   "#ff9a2a",
+   "#ffe03c",
+   "#5ad84a",
+   "#3cc8ff",
+   "#7a6cff",
+   "#f53cd1"
+  ]
+ },
+ {
+  "id": "fun/star-trail",
+  "cat": "fun",
+  "name": "Star trail",
+  "desc": "A wand's path: a glitter of stars pours along a looping curve and falls like dust.",
+  "tags": [
+   "fun",
+   "star",
+   "trail",
+   "one-shot"
+  ],
+  "size": [
+   190,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.9,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
+   "#ffffff"
+  ]
  },
  {
   "id": "holy/blessing",
@@ -2440,8 +3940,7 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "holy/divine-shield",
@@ -2473,8 +3972,7 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "holy/feather-burst",
@@ -2504,8 +4002,7 @@ export default [
    "#d6d3e6",
    "#f4f3fa",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "holy/halo",
@@ -2537,8 +4034,7 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "holy/heal-aoe",
@@ -2570,8 +4066,7 @@ export default [
    "#a0e46c",
    "#dcffb4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "holy/heal",
@@ -2604,8 +4099,7 @@ export default [
    "#fff0cf",
    "#fffaf2",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "holy/holy-pillar",
@@ -2638,8 +4132,7 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "holy/resurrection",
@@ -2672,8 +4165,7 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "holy/smite",
@@ -2705,8 +4197,7 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "holy/sunburst",
@@ -2738,8 +4229,7 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/blizzard-vortex",
@@ -2771,8 +4261,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/freeze",
@@ -2803,8 +4292,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "ice/frost-breath",
@@ -2836,8 +4324,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/frost-nova",
@@ -2868,8 +4355,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "ice/ice-crystal",
@@ -2901,8 +4387,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/ice-lance",
@@ -2934,8 +4419,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/ice-shatter",
@@ -2967,8 +4451,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/ice-spikes",
@@ -3000,8 +4483,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/icicle-fall",
@@ -3032,8 +4514,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ice/snowflake-burst",
@@ -3064,8 +4545,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/blunt-hit",
@@ -3098,8 +4578,7 @@ export default [
    "#dccab4",
    "#f6ead2",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/bullet-impact",
@@ -3131,8 +4610,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/crit-hit",
@@ -3164,8 +4642,7 @@ export default [
    "#ffc23d",
    "#fff09a",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/ground-slam",
@@ -3197,8 +4674,7 @@ export default [
    "#ffc764",
    "#fff0b4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/heavy-landing",
@@ -3230,8 +4706,7 @@ export default [
    "#9088a4",
    "#bdb6cc",
    "#e6e1ee"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "impacts/hit-flash",
@@ -3264,8 +4739,7 @@ export default [
    "#d42a30",
    "#ff5a50",
    "#ff9a8a"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "impacts/hit-spark",
@@ -3295,8 +4769,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/impact-frame",
@@ -3323,8 +4796,7 @@ export default [
   "palette": [
    "#000000",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/parry",
@@ -3356,8 +4828,7 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/ricochet",
@@ -3389,8 +4860,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "impacts/shield-block",
@@ -3423,8 +4893,227 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "lava/fire-geyser",
+  "cat": "lava",
+  "name": "Fire geyser",
+  "desc": "A line of three vents goes off in turn, each a tall jet of flame with a hot white base.",
+  "tags": [
+   "lava",
+   "fire",
+   "geyser",
+   "one-shot"
   ],
-  "act": true
+  "size": [
+   210,
+   170
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ]
+ },
+ {
+  "id": "lava/lava-bomb",
+  "cat": "lava",
+  "name": "Lava bomb",
+  "desc": "A molten rock falls trailing fire and black smoke, and bursts on the floor in a splash of lava.",
+  "tags": [
+   "lava",
+   "bomb",
+   "one-shot"
+  ],
+  "size": [
+   232,
+   200
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.3,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
+ },
+ {
+  "id": "lava/lava-eruption",
+  "cat": "lava",
+  "name": "Lava eruption",
+  "desc": "The floor glows, then a column of lava jets up, throwing molten blobs that arc down and burn where they land.",
+  "tags": [
+   "lava",
+   "eruption",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   180
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.8,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
+ },
+ {
+  "id": "lava/lava-fountain",
+  "cat": "lava",
+  "name": "Lava fountain",
+  "desc": "A small vent throws up a steady fan of molten drops that arc over and fade on the floor.",
+  "tags": [
+   "lava",
+   "fountain",
+   "loop"
+  ],
+  "size": [
+   130,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
+ },
+ {
+  "id": "lava/lava-pool",
+  "cat": "lava",
+  "name": "Lava pool",
+  "desc": "A pool of lava turns over slowly: dark crust drifts on it, bubbles swell and pop, and heat rises off it.",
+  "tags": [
+   "lava",
+   "pool",
+   "loop"
+  ],
+  "size": [
+   170,
+   90
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
+ },
+ {
+  "id": "lava/lava-wave",
+  "cat": "lava",
+  "name": "Lava wave",
+  "desc": "A wave of molten rock rolls to the right along the floor, crest curling, throwing sparks and leaving a glowing track.",
+  "tags": [
+   "lava",
+   "wave",
+   "one-shot"
+  ],
+  "size": [
+   260,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.9,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
+ },
+ {
+  "id": "lava/magma-crack",
+  "cat": "lava",
+  "name": "Magma cracks",
+  "desc": "Glowing cracks race out over the floor, flare, spit flame along their length and cool to black.",
+  "tags": [
+   "lava",
+   "magma",
+   "crack",
+   "one-shot"
+  ],
+  "size": [
+   210,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
+ },
+ {
+  "id": "lava/magma-orb",
+  "cat": "lava",
+  "name": "Magma orb",
+  "desc": "A ball of molten rock hangs in the air, plates of dark crust sliding over a white-hot core, dripping fire.",
+  "tags": [
+   "lava",
+   "magma",
+   "orb",
+   "loop"
+  ],
+  "size": [
+   110,
+   128
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#14060a",
+   "#380a10",
+   "#6e1210",
+   "#ac2410",
+   "#e8501a",
+   "#ff8c2a",
+   "#ffd25a"
+  ]
  },
  {
   "id": "lightning/ball-lightning",
@@ -3456,8 +5145,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "lightning/chain-lightning",
@@ -3489,8 +5177,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "lightning/charge-up",
@@ -3522,8 +5209,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "lightning/electrified",
@@ -3555,8 +5241,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "lightning/lightning-strike",
@@ -3589,8 +5274,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "lightning/plasma-ball",
@@ -3621,8 +5305,7 @@ export default [
    "#f2a8ff",
    "#ffe2ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "lightning/spark-arc",
@@ -3654,8 +5337,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "lightning/storm-cloud",
@@ -3687,8 +5369,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "lightning/tesla-coil",
@@ -3719,8 +5400,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "lightning/thunderclap",
@@ -3752,8 +5432,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "lightning/zap-hit",
@@ -3785,8 +5464,7 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "melee/claw-swipe",
@@ -3819,8 +5497,7 @@ export default [
    "#ffd166",
    "#fff3c4",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/dagger-flurry",
@@ -3853,8 +5530,7 @@ export default [
    "#c7b8f5",
    "#efe9ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/double-slash",
@@ -3886,8 +5562,7 @@ export default [
    "#ff86a6",
    "#ffd2dd",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/hammer-smash",
@@ -3922,8 +5597,7 @@ export default [
    "#c4d4ff",
    "#eef3ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/heavy-cleave",
@@ -3958,8 +5632,7 @@ export default [
    "#ffc23d",
    "#fff0a0",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/scythe-reap",
@@ -3993,8 +5666,7 @@ export default [
    "#7fd6c0",
    "#d8fff2",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/spear-sweep",
@@ -4028,8 +5700,7 @@ export default [
    "#8fe6c0",
    "#dcfff0",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/spin-slash",
@@ -4060,8 +5731,7 @@ export default [
    "#9fe2ff",
    "#e2f7ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/sword-slash",
@@ -4091,8 +5761,7 @@ export default [
    "#b8c9e8",
    "#e8f1ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/thrust",
@@ -4125,8 +5794,7 @@ export default [
    "#ffe27a",
    "#fff6cf",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/uppercut",
@@ -4159,8 +5827,7 @@ export default [
    "#ffc94a",
    "#fff2a8",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "melee/whip-crack",
@@ -4191,8 +5858,7 @@ export default [
    "#ffd890",
    "#fff4d6",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "moves/arrow-shot",
@@ -4214,8 +5880,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 1.9,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/dash-strike",
@@ -4237,8 +5902,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.3,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/earth-stomp",
@@ -4259,8 +5923,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 3.46,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/fireball-throw",
@@ -4282,8 +5945,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 6.8100000000000005,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/ground-pound",
@@ -4305,8 +5967,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 3.8200000000000003,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/holy-smite",
@@ -4327,8 +5988,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.8,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/ice-lance-throw",
@@ -4349,8 +6009,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 4.34,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/lightning-call",
@@ -4371,8 +6030,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 3,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/meteor-call",
@@ -4394,8 +6052,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 6.43,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/pistol-shots",
@@ -4417,8 +6074,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.6,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/rocket-launcher",
@@ -4440,8 +6096,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 6.5600000000000005,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "moves/sword-combo",
@@ -4462,8 +6117,7 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.975,
-  "palette": null,
-  "act": true
+  "palette": null
  },
  {
   "id": "nature/acid-splash",
@@ -4495,8 +6149,7 @@ export default [
    "#a0dc2a",
    "#dcff6a",
    "#f8ffd0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/boulder",
@@ -4528,8 +6181,7 @@ export default [
    "#7c7080",
    "#a0949e",
    "#cec4c8"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/earth-spike",
@@ -4561,8 +6213,7 @@ export default [
    "#8f6e52",
    "#b8966e",
    "#e6d0a8"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/healing-bloom",
@@ -4594,8 +6245,7 @@ export default [
    "#86c84e",
    "#c4ec7a",
    "#f4ffd0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/leaf-storm",
@@ -4625,8 +6275,7 @@ export default [
    "#7a9a84",
    "#b4d0b8",
    "#eef8e8"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "nature/poison-cloud",
@@ -4660,8 +6309,7 @@ export default [
    "#96aa30",
    "#cce040",
    "#f4ffa0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/quake",
@@ -4693,8 +6341,7 @@ export default [
    "#4a4263",
    "#6a6088",
    "#8e86a8"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/root-snare",
@@ -4727,8 +6374,7 @@ export default [
    "#a8824e",
    "#ccaa70",
    "#ecd6a0"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "nature/spore-burst",
@@ -4760,8 +6406,7 @@ export default [
    "#4cd0a8",
    "#a8f4d0",
    "#f0fff6"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/thorns",
@@ -4793,8 +6438,7 @@ export default [
    "#c08458",
    "#e2b484",
    "#fbe8c8"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/tornado",
@@ -4826,8 +6470,7 @@ export default [
    "#8a839e",
    "#b3adc4",
    "#e2def0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/toxic-puddle",
@@ -4861,8 +6504,7 @@ export default [
    "#5a7a1c",
    "#a6d42a",
    "#ecff86"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "nature/vine-whip",
@@ -4894,8 +6536,7 @@ export default [
    "#86c84e",
    "#c4ec7a",
    "#f4ffd0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/chest-open",
@@ -4927,8 +6568,7 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/coin-spin",
@@ -4958,8 +6598,7 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/collect-burst",
@@ -4990,8 +6629,7 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/crystal-shard",
@@ -5022,8 +6660,7 @@ export default [
    "#ffa838",
    "#ffd890",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/gem-spin",
@@ -5054,8 +6691,7 @@ export default [
    "#ff7482",
    "#ffc4c8",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/heart-pickup",
@@ -5085,8 +6721,7 @@ export default [
    "#ff8a8e",
    "#ffd0cc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/key-glint",
@@ -5116,8 +6751,7 @@ export default [
    "#bccae2",
    "#e6eeff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/loot-beam",
@@ -5149,8 +6783,7 @@ export default [
    "#c890ff",
    "#ecd4ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/potion",
@@ -5181,8 +6814,7 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/power-star",
@@ -5213,8 +6845,7 @@ export default [
    "#ffe866",
    "#fff8c4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "pickups/xp-orb",
@@ -5245,8 +6876,230 @@ export default [
    "#c4f060",
    "#effcc0",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "poison/acid-geyser",
+  "cat": "poison",
+  "name": "Acid geyser",
+  "desc": "A jet of acid shoots up from the floor, folds over at the top and comes down in heavy drops.",
+  "tags": [
+   "poison",
+   "acid",
+   "geyser",
+   "one-shot"
   ],
-  "act": false
+  "size": [
+   130,
+   160
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
+ },
+ {
+  "id": "poison/acid-rain",
+  "cat": "poison",
+  "name": "Acid rain",
+  "desc": "Green rain falls on a patch of floor; every drop splashes, smokes and eats a glowing spot.",
+  "tags": [
+   "poison",
+   "acid",
+   "rain",
+   "loop"
+  ],
+  "size": [
+   150,
+   156
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
+ },
+ {
+  "id": "poison/gas-burst",
+  "cat": "poison",
+  "name": "Gas burst",
+  "desc": "A canister's worth of gas: it hisses out low, billows into a thick green cloud and slowly thins away.",
+  "tags": [
+   "poison",
+   "gas",
+   "burst",
+   "one-shot"
+  ],
+  "size": [
+   190,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 3,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
+ },
+ {
+  "id": "poison/poison-nova",
+  "cat": "poison",
+  "name": "Poison nova",
+  "desc": "A bubbling green blast: a toxic ring rolls out over the floor, thick gas follows, droplets sizzle where they fall.",
+  "tags": [
+   "poison",
+   "nova",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
+ },
+ {
+  "id": "poison/toxic-bubbles",
+  "cat": "poison",
+  "name": "Toxic bubbles",
+  "desc": "Fat green bubbles swell off the floor, wobble upward and pop into specks and fumes.",
+  "tags": [
+   "poison",
+   "toxic",
+   "bubbles",
+   "loop"
+  ],
+  "size": [
+   120,
+   130
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
+ },
+ {
+  "id": "poison/toxic-skull",
+  "cat": "poison",
+  "name": "Toxic skull",
+  "desc": "Fumes knot together into a green skull that opens its jaw, laughs, and dissolves back into gas.",
+  "tags": [
+   "poison",
+   "toxic",
+   "skull",
+   "one-shot"
+  ],
+  "size": [
+   140,
+   160
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
+ },
+ {
+  "id": "poison/venom-bite",
+  "cat": "poison",
+  "name": "Venom bite",
+  "desc": "Two rows of glowing fangs snap shut on the target and burst into drops of venom.",
+  "tags": [
+   "poison",
+   "venom",
+   "bite",
+   "one-shot"
+  ],
+  "size": [
+   120,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
+ },
+ {
+  "id": "poison/venom-spit",
+  "cat": "poison",
+  "name": "Venom spit",
+  "desc": "A glob of venom flies to the right wobbling, trailing drips, and splats into a hissing puddle.",
+  "tags": [
+   "poison",
+   "venom",
+   "spit",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.7,
+  "palette": [
+   "#0d1a0c",
+   "#173a14",
+   "#265e18",
+   "#3f8a1e",
+   "#6cb82a",
+   "#a8e04a",
+   "#e0ff8a"
+  ]
  },
  {
   "id": "projectiles/arrow",
@@ -5273,8 +7126,7 @@ export default [
    "#b8323c",
    "#e8e2d6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/bullet-tracer",
@@ -5306,8 +7158,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/cannonball",
@@ -5340,8 +7191,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/energy-disc",
@@ -5372,8 +7222,7 @@ export default [
    "#7cc8ff",
    "#c8f0ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/flare",
@@ -5405,8 +7254,7 @@ export default [
    "#ff8a94",
    "#ffd0d4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/homing-missile",
@@ -5439,8 +7287,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/laser-bolt",
@@ -5471,8 +7318,7 @@ export default [
    "#ff8a94",
    "#ffd0d4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/magic-missile",
@@ -5504,8 +7350,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/muzzle-pistol",
@@ -5540,8 +7385,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/muzzle-shotgun",
@@ -5576,8 +7420,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/muzzle-smg",
@@ -5612,8 +7455,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/plasma-shot",
@@ -5644,8 +7486,7 @@ export default [
    "#8cf57e",
    "#d6ffc4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "projectiles/rocket",
@@ -5678,8 +7519,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/emp-blast",
@@ -5712,8 +7552,7 @@ export default [
    "#9cc4ff",
    "#dceaff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/energy-core",
@@ -5747,8 +7586,7 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/force-field",
@@ -5781,40 +7619,7 @@ export default [
    "#8ae8ff",
    "#d4fbff",
    "#ffffff"
-  ],
-  "act": true
- },
- {
-  "id": "scifi/glitch",
-  "cat": "scifi",
-  "name": "Glitch",
-  "desc": "The hero's signal breaks up in bursts: an RGB split, slices torn sideways, rows smeared out, junk blocks and dead pixels, then snaps back clean.",
-  "tags": [
-   "scifi",
-   "glitch",
-   "digital",
-   "corrupt",
-   "hologram",
-   "status",
-   "loop"
-  ],
-  "size": [
-   88,
-   64
-  ],
-  "fps": 30,
-  "loop": true,
-  "duration": 2.4,
-  "palette": [
-   "#14101f",
-   "#3b1f5c",
-   "#ff2e63",
-   "#ff7aa8",
-   "#2ef2ff",
-   "#b4fbff",
-   "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "scifi/hologram",
@@ -5847,8 +7652,7 @@ export default [
    "#6cd0ff",
    "#c8f0ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/jetpack",
@@ -5881,8 +7685,7 @@ export default [
    "#ffc23d",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/laser-grid",
@@ -5915,8 +7718,7 @@ export default [
    "#ff9a90",
    "#ffe4e0",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/scanner",
@@ -5949,8 +7751,7 @@ export default [
    "#7cf08c",
    "#d0ffd4",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "scifi/teleporter-pad",
@@ -5983,8 +7784,7 @@ export default [
    "#b4a2ff",
    "#e6deff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/tractor-beam",
@@ -6017,8 +7817,7 @@ export default [
    "#7ef0c8",
    "#d6fff0",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "scifi/warp-in",
@@ -6050,8 +7849,7 @@ export default [
    "#8ae8ff",
    "#d4fbff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "scifi/warp-out",
@@ -6083,8 +7881,7 @@ export default [
    "#8ae8ff",
    "#d4fbff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "shadow/black-hole",
@@ -6117,8 +7914,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/curse",
@@ -6151,8 +7947,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "shadow/dark-explosion",
@@ -6184,8 +7979,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/eclipse",
@@ -6218,8 +8012,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/grasping-hands",
@@ -6252,8 +8045,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/hex-sigil",
@@ -6286,8 +8078,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/life-steal",
@@ -6320,8 +8111,7 @@ export default [
    "#ff5a50",
    "#ff9a8a",
    "#ffe6de"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "shadow/necro-skulls",
@@ -6354,8 +8144,7 @@ export default [
    "#45c4a0",
    "#9af0c8",
    "#e8fff4"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/shadow-flames",
@@ -6387,8 +8176,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/shadow-tendrils",
@@ -6420,8 +8208,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/soul-drain",
@@ -6454,8 +8241,7 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "shadow/void-orb",
@@ -6487,8 +8273,455 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
+  ]
+ },
+ {
+  "id": "slashes/cross-slash",
+  "cat": "slashes",
+  "name": "Cross slash",
+  "desc": "Two straight cuts cross in an X; the crossing bursts into a white star and a ring.",
+  "tags": [
+   "slashes",
+   "cross",
+   "slash",
+   "one-shot"
   ],
-  "act": false
+  "size": [
+   150,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.9,
+  "palette": [
+   "#24160a",
+   "#5e3a0c",
+   "#a8680f",
+   "#e8a218",
+   "#ffd23c",
+   "#fff08a",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "slashes/fire-slash",
+  "cat": "slashes",
+  "name": "Fire slash",
+  "desc": "A burning crescent: the edge is white hot, flames peel off its arc and embers drift up from the cut.",
+  "tags": [
+   "slashes",
+   "fire",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.1,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ]
+ },
+ {
+  "id": "slashes/ice-slash",
+  "cat": "slashes",
+  "name": "Ice slash",
+  "desc": "A pale crescent of frost that leaves a row of ice shards hanging on its arc, then they crack and fall.",
+  "tags": [
+   "slashes",
+   "ice",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "slashes/moon-slash",
+  "cat": "slashes",
+  "name": "Moon slash",
+  "desc": "A full moon of steel light: the blade draws a complete circle that hangs, thins to a crescent and scatters into petals of light.",
+  "tags": [
+   "slashes",
+   "moon",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   170
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#101a3a",
+   "#22408a",
+   "#3f74d8",
+   "#7fb4ff",
+   "#bcdcff",
+   "#e6f4ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "slashes/shadow-slash",
+  "cat": "slashes",
+  "name": "Shadow slash",
+  "desc": "A black cut rimmed in violet: the wound stays open in the air for a moment, leaking dark smoke, then seals.",
+  "tags": [
+   "slashes",
+   "shadow",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.4,
+  "palette": [
+   "#050308",
+   "#0f0a18",
+   "#1c1230",
+   "#2c1a4a",
+   "#432468",
+   "#5e3290",
+   "#8048b8",
+   "#a970e0"
+  ]
+ },
+ {
+  "id": "slashes/thunder-slash",
+  "cat": "slashes",
+  "name": "Thunder slash",
+  "desc": "A crackling blue cut: the crescent snaps past, then lightning jumps along its path and spits sparks.",
+  "tags": [
+   "slashes",
+   "thunder",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1,
+  "palette": [
+   "#0a0f2e",
+   "#172a78",
+   "#2550d0",
+   "#3f8cff",
+   "#7cc8ff",
+   "#c8f0ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "slashes/triple-slash",
+  "cat": "slashes",
+  "name": "Triple slash",
+  "desc": "Three quick crescents at different tilts, each a beat after the last, the third the biggest.",
+  "tags": [
+   "slashes",
+   "triple",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   190,
+   160
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.2,
+  "palette": [
+   "#1a0516",
+   "#3d0a33",
+   "#701560",
+   "#b0228f",
+   "#f53cd1",
+   "#ff86e6",
+   "#ffd2f6",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "slashes/wind-blade",
+  "cat": "slashes",
+  "name": "Wind blade",
+  "desc": "A thin crescent flies off to the right, spinning up smaller blades and curls of air behind it.",
+  "tags": [
+   "slashes",
+   "wind",
+   "blade",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.9,
+  "palette": [
+   "#0e2a24",
+   "#1a4a40",
+   "#2f7a66",
+   "#58b498",
+   "#94e0c4",
+   "#cdf8e4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "smoke/chimney-smoke",
+  "cat": "smoke",
+  "name": "Chimney smoke",
+  "desc": "Dark smoke rolls out in fat lit puffs that lean with the breeze and fade.",
+  "tags": [
+   "smoke",
+   "chimney",
+   "loop"
+  ],
+  "size": [
+   130,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#0e0c12",
+   "#1d1a22",
+   "#2e2a35",
+   "#433e4b",
+   "#5c5664",
+   "#7b7484",
+   "#a39cab"
+  ]
+ },
+ {
+  "id": "smoke/dash-smoke",
+  "cat": "smoke",
+  "name": "Dash smoke",
+  "desc": "A long trail of puffs left behind by a dash, thickest where it started, with speed lines through it.",
+  "tags": [
+   "smoke",
+   "dash",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   70
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.9,
+  "palette": [
+   "#0e0c12",
+   "#1d1a22",
+   "#2e2a35",
+   "#433e4b",
+   "#5c5664",
+   "#7b7484",
+   "#a39cab"
+  ]
+ },
+ {
+  "id": "smoke/jump-dust",
+  "cat": "smoke",
+  "name": "Jump dust",
+  "desc": "Dust pushed out flat to both sides, with a short column where the feet left the floor.",
+  "tags": [
+   "smoke",
+   "jump",
+   "dust",
+   "one-shot"
+  ],
+  "size": [
+   120,
+   60
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.7,
+  "palette": [
+   "#1c1610",
+   "#33281c",
+   "#4f3f2c",
+   "#6e5a40",
+   "#927a58",
+   "#b89f78",
+   "#dcc8a2"
+  ]
+ },
+ {
+  "id": "smoke/landing-cloud",
+  "cat": "smoke",
+  "name": "Landing cloud",
+  "desc": "Something heavy comes down: a thick rolling wall of dust runs out both ways and curls up at the ends.",
+  "tags": [
+   "smoke",
+   "landing",
+   "cloud",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   90
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#1c1610",
+   "#33281c",
+   "#4f3f2c",
+   "#6e5a40",
+   "#927a58",
+   "#b89f78",
+   "#dcc8a2"
+  ]
+ },
+ {
+  "id": "smoke/run-dust",
+  "cat": "smoke",
+  "name": "Run dust",
+  "desc": "A kick of dust from a running step, thrown back and up.",
+  "tags": [
+   "smoke",
+   "run",
+   "dust",
+   "one-shot"
+  ],
+  "size": [
+   84,
+   56
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.55,
+  "palette": [
+   "#1c1610",
+   "#33281c",
+   "#4f3f2c",
+   "#6e5a40",
+   "#927a58",
+   "#b89f78",
+   "#dcc8a2"
+  ]
+ },
+ {
+  "id": "smoke/smoke-ring",
+  "cat": "smoke",
+  "name": "Smoke ring",
+  "desc": "One fat ring of smoke puffs out and drifts up, rolling over itself until it frays.",
+  "tags": [
+   "smoke",
+   "ring",
+   "one-shot"
+  ],
+  "size": [
+   130,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#0e0c12",
+   "#1d1a22",
+   "#2e2a35",
+   "#433e4b",
+   "#5c5664",
+   "#7b7484",
+   "#a39cab"
+  ]
+ },
+ {
+  "id": "smoke/steam-vent",
+  "cat": "smoke",
+  "name": "Steam vent",
+  "desc": "White steam hisses out of a grate in a hard jet that spreads and thins as it climbs.",
+  "tags": [
+   "smoke",
+   "steam",
+   "vent",
+   "loop"
+  ],
+  "size": [
+   90,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#3a4654",
+   "#5c6c7c",
+   "#8292a2",
+   "#a8b8c4",
+   "#ccd8e0",
+   "#e8f0f4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "smoke/vanish",
+  "cat": "smoke",
+  "name": "Vanish",
+  "desc": "A ninja's exit: a sharp crack, a burst of round smoke, and a few leaves settling when it clears.",
+  "tags": [
+   "smoke",
+   "vanish",
+   "one-shot"
+  ],
+  "size": [
+   150,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#2c2838",
+   "#4a4458",
+   "#6e687c",
+   "#98929f",
+   "#c2bcc6",
+   "#e4dfe6",
+   "#ffffff"
+  ]
  },
  {
   "id": "spawn/coin-drop",
@@ -6522,8 +8755,7 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "spawn/disintegrate",
@@ -6556,8 +8788,7 @@ export default [
    "#86e0ff",
    "#d6f8ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "spawn/dissolve-burn",
@@ -6590,8 +8821,7 @@ export default [
    "#ffd25a",
    "#fff3c0",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "spawn/egg-hatch",
@@ -6623,8 +8853,7 @@ export default [
    "#c4b4ac",
    "#ece0d2",
    "#fffaf0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "spawn/poof",
@@ -6654,8 +8883,7 @@ export default [
    "#cdc8e0",
    "#f2f0fa",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "spawn/respawn-beam",
@@ -6686,8 +8914,7 @@ export default [
    "#45d1a8",
    "#a8f5d8",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "spawn/shatter-death",
@@ -6719,41 +8946,7 @@ export default [
    "#a2e6ff",
    "#dcf8ff",
    "#ffffff"
-  ],
-  "act": true
- },
- {
-  "id": "spawn/soul-rise",
-  "cat": "spawn",
-  "name": "Soul rise",
-  "desc": "The body's outline flares and dims, then a pale glowing copy of it lifts out, stretching as its legs melt into a rippling wisp, shedding motes until it thins into light.",
-  "tags": [
-   "spawn",
-   "death",
-   "soul",
-   "ghost",
-   "spirit",
-   "rise",
-   "light",
-   "one-shot"
-  ],
-  "size": [
-   96,
-   140
-  ],
-  "fps": 30,
-  "loop": false,
-  "duration": 3.2,
-  "palette": [
-   "#101a33",
-   "#1f3563",
-   "#35609e",
-   "#5c96d4",
-   "#94c8f0",
-   "#d2f0ff",
-   "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "spawn/spawn-portal",
@@ -6786,8 +8979,7 @@ export default [
    "#cf9bff",
    "#f1dcff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "spawn/summon-rise",
@@ -6821,8 +9013,7 @@ export default [
    "#ffae3a",
    "#ffe08a",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "status/bleeding",
@@ -6852,8 +9043,7 @@ export default [
    "#c71e33",
    "#f2384a",
    "#ff8a7a"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/burning",
@@ -6885,8 +9075,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/charmed",
@@ -6916,8 +9105,7 @@ export default [
    "#ff8ab0",
    "#ffc8da",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/confused",
@@ -6946,8 +9134,7 @@ export default [
    "#c66ae0",
    "#f0a8ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/cursed",
@@ -6979,8 +9166,7 @@ export default [
    "#b86ef0",
    "#e0b0ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/frozen",
@@ -7013,106 +9199,7 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ],
-  "act": true
- },
- {
-  "id": "status/haste",
-  "cat": "status",
-  "name": "Haste",
-  "desc": "Sped up: striped after-images stream out behind, speed lines whip past, dust kicks off the heels and the leading edge catches the wind. Faces right.",
-  "tags": [
-   "status",
-   "haste",
-   "speed",
-   "fast",
-   "buff",
-   "directional",
-   "loop"
-  ],
-  "size": [
-   100,
-   56
-  ],
-  "fps": 30,
-  "loop": true,
-  "duration": 1.2,
-  "palette": [
-   "#4c25ab",
-   "#773ae4",
-   "#5b6cff",
-   "#5eb0ff",
-   "#a3dcff",
-   "#ccf6ff",
-   "#ffffff"
-  ],
-  "act": true
- },
- {
-  "id": "status/petrified",
-  "cat": "status",
-  "name": "Petrified",
-  "desc": "Turned to stone: grey creeps up from the feet behind a crackling edge that spits grit, the statue holds, cracks run through it, and it bursts into tumbling chunks and dust.",
-  "tags": [
-   "status",
-   "stone",
-   "petrify",
-   "petrified",
-   "debuff",
-   "death",
-   "one-shot"
-  ],
-  "size": [
-   120,
-   74
-  ],
-  "fps": 30,
-  "loop": false,
-  "duration": 3.8,
-  "palette": [
-   "#16141c",
-   "#2a2733",
-   "#433f4d",
-   "#5f5a6a",
-   "#7d7889",
-   "#a29dab",
-   "#cdc8d2",
-   "#f0edf3"
-  ],
-  "act": true
- },
- {
-  "id": "status/poisoned",
-  "cat": "status",
-  "name": "Poisoned",
-  "desc": "Sick to the bone: green rolls up the body in waves, dark veins creep from a wound, toxic sweat drips and hisses; every 0.8 s it wobbles, blisters pop and a ring pulses out.",
-  "tags": [
-   "status",
-   "poison",
-   "toxic",
-   "dot",
-   "debuff",
-   "sick",
-   "loop"
-  ],
-  "size": [
-   72,
-   64
-  ],
-  "fps": 30,
-  "loop": true,
-  "duration": 1.6,
-  "palette": [
-   "#0e1d14",
-   "#173320",
-   "#23552e",
-   "#318232",
-   "#55b92f",
-   "#8eea3f",
-   "#cfff63",
-   "#f6ffc2"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/rage",
@@ -7143,8 +9230,7 @@ export default [
    "#ff7a7a",
    "#ffc8c8",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/sleep",
@@ -7173,8 +9259,7 @@ export default [
    "#a9b8f0",
    "#dfe6ff",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/slowed",
@@ -7205,8 +9290,7 @@ export default [
    "#9ee6e0",
    "#e2fff8",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "status/stunned",
@@ -7238,8 +9322,7 @@ export default [
    "#ffe36e",
    "#fff6c8",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "transitions/blinds",
@@ -7271,8 +9354,7 @@ export default [
    "#e8cc98",
    "#fff0cc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/burn-away",
@@ -7306,8 +9388,7 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/crt-off",
@@ -7340,8 +9421,7 @@ export default [
    "#8cc4f0",
    "#d4ecff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/diamond-wipe",
@@ -7373,8 +9453,7 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/glitch-wipe",
@@ -7407,8 +9486,7 @@ export default [
    "#4ce8d8",
    "#b4fff0",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/iris",
@@ -7440,8 +9518,7 @@ export default [
    "#f3e2bd",
    "#fff7e8",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/pixel-dissolve",
@@ -7473,8 +9550,7 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/shatter-wipe",
@@ -7507,8 +9583,7 @@ export default [
    "#9bdcff",
    "#d8f4ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/slash-wipe",
@@ -7541,8 +9616,7 @@ export default [
    "#b8c9e8",
    "#e8f1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "transitions/star-iris",
@@ -7574,8 +9648,7 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/achievement",
@@ -7607,8 +9680,7 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/coin-collect",
@@ -7640,8 +9712,7 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/combo-counter",
@@ -7672,8 +9743,7 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/confetti",
@@ -7703,8 +9773,7 @@ export default [
    "#3cc8ff",
    "#7a6cff",
    "#f53cd1"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/countdown",
@@ -7735,8 +9804,7 @@ export default [
    "#a8e8ff",
    "#e6fbff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/crit-number",
@@ -7768,8 +9836,7 @@ export default [
    "#ffb93b",
    "#ffe68a",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/damage-number",
@@ -7801,8 +9868,7 @@ export default [
    "#ff9a86",
    "#ffd8cc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/exclamation",
@@ -7833,8 +9899,7 @@ export default [
    "#ffe580",
    "#fff6c8",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "ui/health-bar-hit",
@@ -7865,8 +9930,7 @@ export default [
    "#ff9a86",
    "#ffd8cc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/heart-lost",
@@ -7897,8 +9961,7 @@ export default [
    "#ff9a86",
    "#ffd8cc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "ui/level-up",
@@ -7929,8 +9992,7 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ],
-  "act": true
+  ]
  },
  {
   "id": "ui/quest-complete",
@@ -7961,8 +10023,7 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/bubbles",
@@ -7993,8 +10054,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/drip",
@@ -8026,8 +10086,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/fountain",
@@ -8059,8 +10118,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/geyser",
@@ -8092,8 +10150,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/rain-splash",
@@ -8125,8 +10182,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/ripples",
@@ -8158,8 +10214,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/splash",
@@ -8190,8 +10245,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/water-jet",
@@ -8223,8 +10277,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/water-orb",
@@ -8256,8 +10309,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/waterfall",
@@ -8289,8 +10341,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/wave-crash",
@@ -8322,8 +10373,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "water/whirlpool",
@@ -8355,8 +10405,7 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/aurora",
@@ -8387,8 +10436,7 @@ export default [
    "#3fd88e",
    "#9af7bf",
    "#e6fff0"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/blizzard",
@@ -8421,8 +10469,7 @@ export default [
    "#9cb0d0",
    "#d8e4f6",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/cherry-blossoms",
@@ -8453,8 +10500,7 @@ export default [
    "#f2a2c0",
    "#ffd2e2",
    "#fff4f8"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/clouds",
@@ -8486,8 +10532,7 @@ export default [
    "#8088ae",
    "#bcc4e2",
    "#f2f4ff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/falling-leaves",
@@ -8518,8 +10563,7 @@ export default [
    "#f0982e",
    "#ffcf72",
    "#fff0c4"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/fireflies",
@@ -8550,8 +10594,7 @@ export default [
    "#d6ff5a",
    "#f4ffb8",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/fog",
@@ -8583,8 +10626,7 @@ export default [
    "#918cab",
    "#bdb8d4",
    "#ece8f6"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/god-rays",
@@ -8615,8 +10657,7 @@ export default [
    "#f2d27a",
    "#fff2c4",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/rain",
@@ -8647,8 +10688,7 @@ export default [
    "#84a6d6",
    "#c0dcf8",
    "#f2f8ff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/shooting-stars",
@@ -8679,8 +10719,7 @@ export default [
    "#ffa86a",
    "#ffe6a8",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/snow",
@@ -8711,8 +10750,7 @@ export default [
    "#93abd6",
    "#cfe0fa",
    "#ffffff"
-  ],
-  "act": false
+  ]
  },
  {
   "id": "weather/storm",
@@ -8744,7 +10782,227 @@ export default [
    "#4f5d8c",
    "#7790c6",
    "#c2d6ff"
+  ]
+ },
+ {
+  "id": "wind/air-ring",
+  "cat": "wind",
+  "name": "Air ring",
+  "desc": "A pressure ring snaps outward at chest height with a second behind it, bending dust along the floor.",
+  "tags": [
+   "wind",
+   "air",
+   "ring",
+   "one-shot"
   ],
-  "act": false
+  "size": [
+   200,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.9,
+  "palette": [
+   "#14262a",
+   "#274a50",
+   "#44777c",
+   "#74abab",
+   "#a9d6d2",
+   "#dcf4f0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "wind/cyclone-burst",
+  "cat": "wind",
+  "name": "Cyclone burst",
+  "desc": "A spinning disc of wind blades winds up, then flies apart in every direction.",
+  "tags": [
+   "wind",
+   "cyclone",
+   "burst",
+   "one-shot"
+  ],
+  "size": [
+   204,
+   180
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#0e2a24",
+   "#1a4a40",
+   "#2f7a66",
+   "#58b498",
+   "#94e0c4",
+   "#cdf8e4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "wind/double-jump",
+  "cat": "wind",
+  "name": "Double jump",
+  "desc": "A puff of air under the feet: a flat ring, a soft cushion of cloud and lines streaking down.",
+  "tags": [
+   "wind",
+   "double",
+   "jump",
+   "one-shot"
+  ],
+  "size": [
+   110,
+   80
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.7,
+  "palette": [
+   "#2a3448",
+   "#46587a",
+   "#6d86aa",
+   "#9cb6d2",
+   "#c8dcec",
+   "#ecf6fc",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "wind/dust-devil",
+  "cat": "wind",
+  "name": "Dust devil",
+  "desc": "A little whirl of dust skids along, leaning, shedding grit.",
+  "tags": [
+   "wind",
+   "dust",
+   "devil",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   100
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.7,
+  "palette": [
+   "#1c1610",
+   "#33281c",
+   "#4f3f2c",
+   "#6e5a40",
+   "#927a58",
+   "#b89f78",
+   "#dcc8a2"
+  ]
+ },
+ {
+  "id": "wind/gust",
+  "cat": "wind",
+  "name": "Gust",
+  "desc": "Long curls of wind blow across to the right, looping over themselves, carrying a few leaves.",
+  "tags": [
+   "wind",
+   "gust",
+   "loop"
+  ],
+  "size": [
+   200,
+   110
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#14262a",
+   "#274a50",
+   "#44777c",
+   "#74abab",
+   "#a9d6d2",
+   "#dcf4f0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "wind/petal-dance",
+  "cat": "wind",
+  "name": "Petal dance",
+  "desc": "Petals swirl round in a wide ring, thick and thin, near and far, with a breath of light in the middle.",
+  "tags": [
+   "wind",
+   "petal",
+   "dance",
+   "loop"
+  ],
+  "size": [
+   160,
+   130
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#3a0f24",
+   "#78244a",
+   "#c04878",
+   "#f07aa4",
+   "#ffa8c6",
+   "#ffd4e4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "wind/updraft",
+  "cat": "wind",
+  "name": "Updraft",
+  "desc": "Air spirals straight up from a ring on the floor, thin white ribbons climbing round each other.",
+  "tags": [
+   "wind",
+   "updraft",
+   "loop"
+  ],
+  "size": [
+   110,
+   160
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#14262a",
+   "#274a50",
+   "#44777c",
+   "#74abab",
+   "#a9d6d2",
+   "#dcf4f0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "wind/wind-blast",
+  "cat": "wind",
+  "name": "Wind blast",
+  "desc": "A cone of compressed air blows out to the right in rings that widen as they go, sweeping dust off the floor.",
+  "tags": [
+   "wind",
+   "blast",
+   "one-shot"
+  ],
+  "size": [
+   220,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.1,
+  "palette": [
+   "#14262a",
+   "#274a50",
+   "#44777c",
+   "#74abab",
+   "#a9d6d2",
+   "#dcf4f0",
+   "#ffffff"
+  ]
  }
 ];

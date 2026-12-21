@@ -107,6 +107,17 @@ export function stockActor(k = 1) {
   return { mask: m, pixels: PIXELS[k], x, y, w: m.w, h: m.h, k, head: [0, y], chest: [0, k === 2 ? -26 : y + 11], ...(k === 2 ? { eyes: [[13, 3], [15, 3]] } : {}) };
 }
 
+/**
+ * Nobody: an actor to give an effect that should be drawn on its own, with no body in it. how: "empty" has no pixels at all,
+ * "dot" has a single one at the chest, for effects that pick a spot on the body, and "ghost" keeps the shape for arcs and
+ * flames to run along, but is never drawn itself.
+ */
+export function noActor(k = 1, how = "empty") {
+  const a = stockActor(k), data = how === "ghost" ? a.mask.data : new Uint8Array(a.w * a.h);
+  if (how === "dot") data[(a.chest[1] - a.y) * a.w + (a.w >> 1)] = 1;
+  return { ...a, mask: { w: a.w, h: a.h, data, ghost: true }, pixels: new Uint32Array(a.w * a.h), eyes: [] };
+}
+
 /** Draw the stock actor with its feet at the painter's origin, at alpha a (dithered). */
 export function drawActor(p, actor = stockActor(), a = 1) {
   if (a > 0) p.sprite(SPRITES[actor.k === 2 ? 2 : 1], actor.k === 2 ? DUMMY_PAL : HERO_PAL, actor.x, actor.y, { a });

@@ -30,8 +30,8 @@
           id="search"
           type="search"
           class="form-control"
-          placeholder="Tìm: run, chém, fire, coin…"
-          aria-label="Tìm hiệu ứng"
+          placeholder="Tìm: lửa, chém, độc, fire…"
+          aria-label="Tìm kiếm"
         />
       </div>
     </header>
@@ -47,18 +47,12 @@
           </button>
         </div>
         <div id="grid"></div>
+        <div id="more"></div>
         <p id="empty" class="text-secondary py-5 text-center" hidden>
-          Không tìm thấy hiệu ứng nào. Thử từ khóa tiếng Anh ngắn hơn.
+          Không tìm thấy mục nào. Thử từ khóa tiếng Anh ngắn hơn.
         </p>
       </main>
     </div>
-
-    <footer class="container-fluid px-3 px-lg-4 py-4 text-secondary small">
-      Hiệu ứng từ <a href="https://github.com/patch-gg/pixelfx">pixelfx</a>,
-      giấy phép <a href="web/pixelfx/LICENSE">MIT</a>, dùng được cho game thương
-      mại. Bộ nhân vật từ OpenGameArt, giấy phép CC0:
-      <a href="web/chars/CREDITS.md">danh sách tác giả</a>.
-    </footer>
 
     <div id="bar" class="border-top" hidden>
       <div
@@ -105,16 +99,10 @@
               </div>
               <div class="col-lg-5">
                 <div id="d-anim-wrap" class="mb-4">
-                  <label for="d-anim" class="form-label h6">Động tác</label>
+                  <label for="d-anim" class="form-label h6"
+                    >Động tác</label
+                  >
                   <select id="d-anim" class="form-select"></select>
-                </div>
-                <div id="d-show-wrap" class="mb-4">
-                  <label for="d-show" class="form-label h6">Xem và tải</label>
-                  <select id="d-show" class="form-select">
-                    <option value="body">Nhân vật và hiệu ứng</option>
-                    <option value="target">Nhân vật, hiệu ứng và bù nhìn</option>
-                    <option value="fx">Chỉ hiệu ứng</option>
-                  </select>
                 </div>
                 <fieldset id="d-colors" class="mb-4">
                   <legend class="h6">Màu</legend>
@@ -169,7 +157,7 @@
                     >
                   </div>
                 </fieldset>
-                <div class="mb-3">
+                <div id="d-fps-wrap" class="mb-3">
                   <label for="d-fps" class="form-label h6"
                     >Số frame mỗi giây</label
                   >
@@ -194,7 +182,7 @@
                   class="btn btn-outline-light w-100 mt-2"
                   hidden
                 >
-                  Tải trọn bộ nhân vật (ZIP)
+                  Tải tất cả (ZIP)
                 </button>
                 <p id="d-status" class="mt-2 mb-0" role="status"></p>
                 <div id="d-gml" class="mt-3" hidden>

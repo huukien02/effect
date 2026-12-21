@@ -339,11 +339,13 @@ export class Painter {
   }
   /** Fill a mask ({ w, h, data }) with its top-left at (x, y). c may be a function of (mx, my). */
   mask(m, x, y, c, a = 1) {
+    if (m.ghost) return;
     for (let my = 0; my < m.h; my++)
       for (let mx = 0; mx < m.w; mx++) if (m.data[my * m.w + mx]) this.dot(x + mx, y + my, call(c, mx, my), call(a, mx, my));
   }
   /** The 1 px outline just outside a mask. */
   outline(m, x, y, c, a = 1) {
+    if (m.ghost) return;
     const at = (mx, my) => mx >= 0 && my >= 0 && mx < m.w && my < m.h && m.data[my * m.w + mx];
     for (let my = -1; my <= m.h; my++)
       for (let mx = -1; mx <= m.w; mx++)

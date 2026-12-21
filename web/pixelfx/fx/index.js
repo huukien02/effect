@@ -244,6 +244,129 @@ import * as critters_jellyfish from "./critters/jellyfish.js";
 import * as critters_slime from "./critters/slime.js";
 import * as critters_snake from "./critters/snake.js";
 import * as critters_wisp from "./critters/wisp.js";
+import * as slashes_cross_slash from "./slashes/cross-slash.js";
+import * as slashes_fire_slash from "./slashes/fire-slash.js";
+import * as slashes_ice_slash from "./slashes/ice-slash.js";
+import * as slashes_moon_slash from "./slashes/moon-slash.js";
+import * as slashes_shadow_slash from "./slashes/shadow-slash.js";
+import * as slashes_thunder_slash from "./slashes/thunder-slash.js";
+import * as slashes_triple_slash from "./slashes/triple-slash.js";
+import * as slashes_wind_blade from "./slashes/wind-blade.js";
+import * as earth_amber_crystals from "./earth/amber-crystals.js";
+import * as earth_boulder_drop from "./earth/boulder-drop.js";
+import * as earth_fissure from "./earth/fissure.js";
+import * as earth_mud_splash from "./earth/mud-splash.js";
+import * as earth_rock_burst from "./earth/rock-burst.js";
+import * as earth_rock_shield from "./earth/rock-shield.js";
+import * as earth_sand_vortex from "./earth/sand-vortex.js";
+import * as earth_stone_pillars from "./earth/stone-pillars.js";
+import * as lava_fire_geyser from "./lava/fire-geyser.js";
+import * as lava_lava_bomb from "./lava/lava-bomb.js";
+import * as lava_lava_eruption from "./lava/lava-eruption.js";
+import * as lava_lava_fountain from "./lava/lava-fountain.js";
+import * as lava_lava_pool from "./lava/lava-pool.js";
+import * as lava_lava_wave from "./lava/lava-wave.js";
+import * as lava_magma_crack from "./lava/magma-crack.js";
+import * as lava_magma_orb from "./lava/magma-orb.js";
+import * as wind_air_ring from "./wind/air-ring.js";
+import * as wind_cyclone_burst from "./wind/cyclone-burst.js";
+import * as wind_double_jump from "./wind/double-jump.js";
+import * as wind_dust_devil from "./wind/dust-devil.js";
+import * as wind_gust from "./wind/gust.js";
+import * as wind_petal_dance from "./wind/petal-dance.js";
+import * as wind_updraft from "./wind/updraft.js";
+import * as wind_wind_blast from "./wind/wind-blast.js";
+import * as poison_acid_geyser from "./poison/acid-geyser.js";
+import * as poison_acid_rain from "./poison/acid-rain.js";
+import * as poison_gas_burst from "./poison/gas-burst.js";
+import * as poison_poison_nova from "./poison/poison-nova.js";
+import * as poison_toxic_bubbles from "./poison/toxic-bubbles.js";
+import * as poison_toxic_skull from "./poison/toxic-skull.js";
+import * as poison_venom_bite from "./poison/venom-bite.js";
+import * as poison_venom_spit from "./poison/venom-spit.js";
+import * as blood_bite from "./blood/bite.js";
+import * as blood_blood_drain from "./blood/blood-drain.js";
+import * as blood_blood_nova from "./blood/blood-nova.js";
+import * as blood_blood_orb from "./blood/blood-orb.js";
+import * as blood_blood_rain from "./blood/blood-rain.js";
+import * as blood_blood_slash from "./blood/blood-slash.js";
+import * as blood_blood_spikes from "./blood/blood-spikes.js";
+import * as blood_blood_splatter from "./blood/blood-splatter.js";
+import * as beams_freeze_ray from "./beams/freeze-ray.js";
+import * as beams_helix_beam from "./beams/helix-beam.js";
+import * as beams_laser_beam from "./beams/laser-beam.js";
+import * as beams_orbital_strike from "./beams/orbital-strike.js";
+import * as beams_prism_beam from "./beams/prism-beam.js";
+import * as beams_scatter_laser from "./beams/scatter-laser.js";
+import * as beams_solar_ray from "./beams/solar-ray.js";
+import * as beams_thunder_beam from "./beams/thunder-beam.js";
+import * as aura_dark_aura from "./aura/dark-aura.js";
+import * as aura_electric_aura from "./aura/electric-aura.js";
+import * as aura_fire_aura from "./aura/fire-aura.js";
+import * as aura_holy_aura from "./aura/holy-aura.js";
+import * as aura_ice_aura from "./aura/ice-aura.js";
+import * as aura_ki_aura from "./aura/ki-aura.js";
+import * as aura_nature_aura from "./aura/nature-aura.js";
+import * as aura_rainbow_aura from "./aura/rainbow-aura.js";
+import * as buff_attack_up from "./buff/attack-up.js";
+import * as buff_cleanse from "./buff/cleanse.js";
+import * as buff_defense_up from "./buff/defense-up.js";
+import * as buff_magic_up from "./buff/magic-up.js";
+import * as buff_mana_restore from "./buff/mana-restore.js";
+import * as buff_slow_down from "./buff/slow-down.js";
+import * as buff_speed_up from "./buff/speed-up.js";
+import * as buff_weaken from "./buff/weaken.js";
+import * as smoke_chimney_smoke from "./smoke/chimney-smoke.js";
+import * as smoke_dash_smoke from "./smoke/dash-smoke.js";
+import * as smoke_jump_dust from "./smoke/jump-dust.js";
+import * as smoke_landing_cloud from "./smoke/landing-cloud.js";
+import * as smoke_run_dust from "./smoke/run-dust.js";
+import * as smoke_smoke_ring from "./smoke/smoke-ring.js";
+import * as smoke_steam_vent from "./smoke/steam-vent.js";
+import * as smoke_vanish from "./smoke/vanish.js";
+import * as cosmic_asteroid_burst from "./cosmic/asteroid-burst.js";
+import * as cosmic_comet from "./cosmic/comet.js";
+import * as cosmic_galaxy from "./cosmic/galaxy.js";
+import * as cosmic_meteor_shower from "./cosmic/meteor-shower.js";
+import * as cosmic_pulsar from "./cosmic/pulsar.js";
+import * as cosmic_star_nova from "./cosmic/star-nova.js";
+import * as cosmic_supernova from "./cosmic/supernova.js";
+import * as cosmic_wormhole from "./cosmic/wormhole.js";
+import * as fun_bubble_pop from "./fun/bubble-pop.js";
+import * as fun_candy_pop from "./fun/candy-pop.js";
+import * as fun_gift_pop from "./fun/gift-pop.js";
+import * as fun_heart_burst from "./fun/heart-burst.js";
+import * as fun_laugh_hit from "./fun/laugh-hit.js";
+import * as fun_music_notes from "./fun/music-notes.js";
+import * as fun_rainbow from "./fun/rainbow.js";
+import * as fun_star_trail from "./fun/star-trail.js";
+import * as player_block from "./player/block.js";
+import * as player_bow_shot from "./player/bow-shot.js";
+import * as player_cast from "./player/cast.js";
+import * as player_climb from "./player/climb.js";
+import * as player_crouch from "./player/crouch.js";
+import * as player_dash from "./player/dash.js";
+import * as player_death from "./player/death.js";
+import * as player_fall from "./player/fall.js";
+import * as player_gun_shoot from "./player/gun-shoot.js";
+import * as player_hurt from "./player/hurt.js";
+import * as player_idle from "./player/idle.js";
+import * as player_jump from "./player/jump.js";
+import * as player_kick from "./player/kick.js";
+import * as player_land from "./player/land.js";
+import * as player_pick_up from "./player/pick-up.js";
+import * as player_punch from "./player/punch.js";
+import * as player_push from "./player/push.js";
+import * as player_roll from "./player/roll.js";
+import * as player_run from "./player/run.js";
+import * as player_slide from "./player/slide.js";
+import * as player_sneak from "./player/sneak.js";
+import * as player_sword_attack from "./player/sword-attack.js";
+import * as player_sword_idle from "./player/sword-idle.js";
+import * as player_sword_run from "./player/sword-run.js";
+import * as player_victory from "./player/victory.js";
+import * as player_walk from "./player/walk.js";
+import * as player_wall_slide from "./player/wall-slide.js";
 
 export { categories } from "./categories.js";
 
@@ -492,4 +615,127 @@ export const effects = {
   "critters/slime": critters_slime,
   "critters/snake": critters_snake,
   "critters/wisp": critters_wisp,
+  "slashes/cross-slash": slashes_cross_slash,
+  "slashes/fire-slash": slashes_fire_slash,
+  "slashes/ice-slash": slashes_ice_slash,
+  "slashes/moon-slash": slashes_moon_slash,
+  "slashes/shadow-slash": slashes_shadow_slash,
+  "slashes/thunder-slash": slashes_thunder_slash,
+  "slashes/triple-slash": slashes_triple_slash,
+  "slashes/wind-blade": slashes_wind_blade,
+  "earth/amber-crystals": earth_amber_crystals,
+  "earth/boulder-drop": earth_boulder_drop,
+  "earth/fissure": earth_fissure,
+  "earth/mud-splash": earth_mud_splash,
+  "earth/rock-burst": earth_rock_burst,
+  "earth/rock-shield": earth_rock_shield,
+  "earth/sand-vortex": earth_sand_vortex,
+  "earth/stone-pillars": earth_stone_pillars,
+  "lava/fire-geyser": lava_fire_geyser,
+  "lava/lava-bomb": lava_lava_bomb,
+  "lava/lava-eruption": lava_lava_eruption,
+  "lava/lava-fountain": lava_lava_fountain,
+  "lava/lava-pool": lava_lava_pool,
+  "lava/lava-wave": lava_lava_wave,
+  "lava/magma-crack": lava_magma_crack,
+  "lava/magma-orb": lava_magma_orb,
+  "wind/air-ring": wind_air_ring,
+  "wind/cyclone-burst": wind_cyclone_burst,
+  "wind/double-jump": wind_double_jump,
+  "wind/dust-devil": wind_dust_devil,
+  "wind/gust": wind_gust,
+  "wind/petal-dance": wind_petal_dance,
+  "wind/updraft": wind_updraft,
+  "wind/wind-blast": wind_wind_blast,
+  "poison/acid-geyser": poison_acid_geyser,
+  "poison/acid-rain": poison_acid_rain,
+  "poison/gas-burst": poison_gas_burst,
+  "poison/poison-nova": poison_poison_nova,
+  "poison/toxic-bubbles": poison_toxic_bubbles,
+  "poison/toxic-skull": poison_toxic_skull,
+  "poison/venom-bite": poison_venom_bite,
+  "poison/venom-spit": poison_venom_spit,
+  "blood/bite": blood_bite,
+  "blood/blood-drain": blood_blood_drain,
+  "blood/blood-nova": blood_blood_nova,
+  "blood/blood-orb": blood_blood_orb,
+  "blood/blood-rain": blood_blood_rain,
+  "blood/blood-slash": blood_blood_slash,
+  "blood/blood-spikes": blood_blood_spikes,
+  "blood/blood-splatter": blood_blood_splatter,
+  "beams/freeze-ray": beams_freeze_ray,
+  "beams/helix-beam": beams_helix_beam,
+  "beams/laser-beam": beams_laser_beam,
+  "beams/orbital-strike": beams_orbital_strike,
+  "beams/prism-beam": beams_prism_beam,
+  "beams/scatter-laser": beams_scatter_laser,
+  "beams/solar-ray": beams_solar_ray,
+  "beams/thunder-beam": beams_thunder_beam,
+  "aura/dark-aura": aura_dark_aura,
+  "aura/electric-aura": aura_electric_aura,
+  "aura/fire-aura": aura_fire_aura,
+  "aura/holy-aura": aura_holy_aura,
+  "aura/ice-aura": aura_ice_aura,
+  "aura/ki-aura": aura_ki_aura,
+  "aura/nature-aura": aura_nature_aura,
+  "aura/rainbow-aura": aura_rainbow_aura,
+  "buff/attack-up": buff_attack_up,
+  "buff/cleanse": buff_cleanse,
+  "buff/defense-up": buff_defense_up,
+  "buff/magic-up": buff_magic_up,
+  "buff/mana-restore": buff_mana_restore,
+  "buff/slow-down": buff_slow_down,
+  "buff/speed-up": buff_speed_up,
+  "buff/weaken": buff_weaken,
+  "smoke/chimney-smoke": smoke_chimney_smoke,
+  "smoke/dash-smoke": smoke_dash_smoke,
+  "smoke/jump-dust": smoke_jump_dust,
+  "smoke/landing-cloud": smoke_landing_cloud,
+  "smoke/run-dust": smoke_run_dust,
+  "smoke/smoke-ring": smoke_smoke_ring,
+  "smoke/steam-vent": smoke_steam_vent,
+  "smoke/vanish": smoke_vanish,
+  "cosmic/asteroid-burst": cosmic_asteroid_burst,
+  "cosmic/comet": cosmic_comet,
+  "cosmic/galaxy": cosmic_galaxy,
+  "cosmic/meteor-shower": cosmic_meteor_shower,
+  "cosmic/pulsar": cosmic_pulsar,
+  "cosmic/star-nova": cosmic_star_nova,
+  "cosmic/supernova": cosmic_supernova,
+  "cosmic/wormhole": cosmic_wormhole,
+  "fun/bubble-pop": fun_bubble_pop,
+  "fun/candy-pop": fun_candy_pop,
+  "fun/gift-pop": fun_gift_pop,
+  "fun/heart-burst": fun_heart_burst,
+  "fun/laugh-hit": fun_laugh_hit,
+  "fun/music-notes": fun_music_notes,
+  "fun/rainbow": fun_rainbow,
+  "fun/star-trail": fun_star_trail,
+  "player/block": player_block,
+  "player/bow-shot": player_bow_shot,
+  "player/cast": player_cast,
+  "player/climb": player_climb,
+  "player/crouch": player_crouch,
+  "player/dash": player_dash,
+  "player/death": player_death,
+  "player/fall": player_fall,
+  "player/gun-shoot": player_gun_shoot,
+  "player/hurt": player_hurt,
+  "player/idle": player_idle,
+  "player/jump": player_jump,
+  "player/kick": player_kick,
+  "player/land": player_land,
+  "player/pick-up": player_pick_up,
+  "player/punch": player_punch,
+  "player/push": player_push,
+  "player/roll": player_roll,
+  "player/run": player_run,
+  "player/slide": player_slide,
+  "player/sneak": player_sneak,
+  "player/sword-attack": player_sword_attack,
+  "player/sword-idle": player_sword_idle,
+  "player/sword-run": player_sword_run,
+  "player/victory": player_victory,
+  "player/walk": player_walk,
+  "player/wall-slide": player_wall_slide,
 };

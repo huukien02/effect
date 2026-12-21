@@ -90,16 +90,17 @@ export function draw(p, t, o) {
   const F = fit(o.palette, 9).reverse(), CH = fit(o.char, 3), a = o.actor, S = shape(a), { list, scorch } = spots(a, o.seed);
   const ph = since(t), tick = Math.floor(t / TICK) % 2, fl = flare(t);
   // the tick: the body's own pixels flash white for a frame, then orange, fading
-  if (ph < 0.034) for (const [mx, my] of S.body) p.px(a.x + mx, a.y + my, WHITE);
+  const skin = a.mask.ghost ? [] : S.body; // nobody there: only the flames
+  if (ph < 0.034) for (const [mx, my] of skin) p.px(a.x + mx, a.y + my, WHITE);
   else if (ph < 0.22) {
     const k = 1 - (ph - 0.034) / 0.186;
-    for (const [mx, my] of S.body) p.blend(a.x + mx, a.y + my, F[4], 0.55 * k);
+    for (const [mx, my] of skin) p.blend(a.x + mx, a.y + my, F[4], 0.55 * k);
   }
   // scorch marks spreading over the clothes from this tick, ember-edged, cooling and fading by the next
   for (const sc of scorch[tick]) {
     const grow = clamp(ph / 0.14), fade = 1 - clamp((ph - 0.25) / 0.33), r = sc.r * (0.4 + 0.6 * grow);
     if (fade <= 0) continue;
-    for (const [mx, my] of S.body) {
+    for (const [mx, my] of skin) {
       const x = a.x + mx + 0.5, y = a.y + my + 0.5, d = Math.hypot(x - sc.x, (y - sc.y) * 1.2) + rand(mx, my, 7) * 0.9;
       if (d > r) continue;
       const edge = d > r - 1;
