@@ -20,9 +20,9 @@ header, #bar { background: var(--bs-body-bg); z-index: 1020; }
 #search { flex: 0 1 340px; }
 canvas { image-rendering: pixelated; }
 
-@media (min-width: 992px) { .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 1.5rem; } }
+@media (min-width: 992px) { .layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 1.5rem; } }
 #cats { position: sticky; top: 70px; align-self: start; max-height: calc(100vh - 85px); overflow-y: auto; }
-#cats a { display: flex; justify-content: space-between; padding: .3rem .6rem; color: inherit; text-decoration: none; border-radius: 4px; }
+#cats a { display: flex; justify-content: space-between; gap: .5rem; padding: .3rem .6rem; color: inherit; text-decoration: none; border-radius: 4px; }
 #cats a span { color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; }
 #cats a:hover { background: #221e30; }
 #cats a[aria-current] { background: #2f2942; font-weight: 600; }

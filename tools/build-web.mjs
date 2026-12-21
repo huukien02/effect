@@ -4,6 +4,7 @@
 
 import { cpSync, rmSync, writeFileSync, copyFileSync } from "node:fs";
 import { join } from "node:path";
+import { ANIMS } from "../src/fx/player/_anims.js";
 import { ROOT, allIds, loadEffect } from "./lib/fxlib.mjs";
 
 const web = join(ROOT, "web"), out = join(web, "pixelfx");
@@ -13,13 +14,16 @@ cpSync(join(ROOT, "src", "fx"), join(out, "fx"), { recursive: true });
 for (const f of ["LICENSE", "NOTICE.md"]) copyFileSync(join(ROOT, f), join(out, f));
 
 const list = [], names = new Set();
-for (const id of allIds()) {
-  const { meta: m } = await loadEffect(id), [cat, name] = id.split("/");
+// động tác nhân vật lên đầu danh sách
+const first = Object.keys(ANIMS).map((k) => `player/${k}`);
+const ids = [...first, ...allIds().filter((id) => !id.startsWith("player/"))];
+for (const id of ids) {
+  const { meta: m, mod } = await loadEffect(id), [cat, name] = id.split("/");
   if (names.has(name)) console.warn(`trùng tên sprite: ${name}`);
   names.add(name);
   list.push({
     id, cat, name: m.name, desc: m.desc, tags: m.tags, size: m.size, fps: m.fps, loop: m.loop,
-    duration: m.duration, palette: Array.isArray(m.options.palette) ? m.options.palette : null,
+    duration: m.duration, palette: Array.isArray(m.options.palette) ? m.options.palette : null, act: !!mod.act,
   });
 }
 writeFileSync(join(web, "catalog.js"), `// Tạo bởi tools/build-web.mjs, đừng sửa tay.\nexport default ${JSON.stringify(list, null, 1)};\n`);

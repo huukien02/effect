@@ -1,13 +1,52 @@
 // Render hiệu ứng và đóng gói file ngay trong trình duyệt: PNG, dải ngang, lưới, ZIP.
 
-import { createFrame, clearFrame, createFx, composite } from "./pixelfx/core/index.js";
+import { createFrame, clearFrame, createFx, createAct, actBounds, composite } from "./pixelfx/core/index.js";
+
+import chars from "./chars/index.js";
 
 const MAX_STRIP = 16384; // rộng hơn mức này thì nhiều công cụ không mở được ảnh
 const text = new TextEncoder();
 const pause = () => new Promise((r) => setTimeout(r));
 
-export const spriteName = (id) => "spr_" + id.split("/")[1].replace(/\W/g, "_");
-export const loadFx = (id) => import(`./pixelfx/fx/${id}.js`);
+export const spriteName = (id, show = "fx") => id.startsWith("chars/") ? "spr_" + id.slice(6).replace(/\W/g, "_") : "spr_" + (id.startsWith("player/") ? "player_" : "") + id.split("/")[1].replace(/\W/g, "_") + (show === "fx" ? "" : "_act");
+export const loadFx = (id) => (id.startsWith("chars/") ? loadChar(id) : import(`./pixelfx/fx/${id}.js`));
+
+// Nhân vật có sẵn: "chars/samurai:run" là động tác run của samurai, lấy từ một hàng trong ảnh.
+const sheets = new Map();
+function sheet(src) {
+  if (!sheets.has(src)) {
+    const job = (async () => {
+      const img = new Image();
+      img.src = new URL(`./chars/${src}`, import.meta.url).href;
+      await img.decode();
+      const c = document.createElement("canvas");
+      c.width = img.width; c.height = img.height;
+      const g = c.getContext("2d", { willReadFrequently: true });
+      g.drawImage(img, 0, 0);
+      return { w: img.width, px: new Uint32Array(g.getImageData(0, 0, img.width, img.height).data.buffer) };
+    })();
+    job.catch(() => sheets.delete(src));
+    sheets.set(src, job);
+  }
+  return sheets.get(src);
+}
+async function loadChar(key) {
+  const [id, anim] = key.slice(6).split(":"), ch = chars.find((c) => c.id === id), a = ch.anims.find((m) => m.id === anim), s = await sheet(a.src);
+  return { char: a, sheet: s, meta: { fps: a.fps, loop: a.loop, duration: (a.loop ? a.n : a.n - 1) / a.fps, bg: ch.bg, size: [a.w, a.h], origin: [a.ox, a.oy] } };
+}
+function stageChar({ char: a, sheet: s, meta }) {
+  const w = Math.max(72, a.w + 20), h = Math.max(54, a.h + 20), left = Math.floor((w - a.w) / 2), top = h - 10 - a.h;
+  let t = 0;
+  const fx = { get t() { return t; }, update(dt) { t += dt; }, done: () => !a.loop && t >= meta.duration };
+  const draw = (f) => {
+    const k = Math.floor(t * a.fps + 1e-4), i = a.loop ? k % a.n : Math.min(k, a.n - 1);
+    for (let y = 0; y < a.h; y++) {
+      const from = (a.y + y) * s.w + i * a.w;
+      f.color.set(s.px.subarray(from, from + a.w), (top + y) * w + left);
+    }
+  };
+  return { fx, w, h, x: left + a.ox, y: top + a.oy, draw };
+}
 
 const isScreen = (m) => m.size[0] >= 320 && Math.abs(m.size[0] / m.size[1] - 16 / 9) < 0.05;
 
@@ -26,24 +65,45 @@ function edgeFade({ w, h, light: L }, E = 8) {
   }
 }
 
+/**
+ * Hiệu ứng sẵn sàng để chạy: { fx, w, h, x, y, draw(frame) }, gốc tọa độ ở (x, y).
+ * show: "fx" chỉ hiệu ứng, "body" có nhân vật diễn, "target" thêm bù nhìn chịu đòn.
+ */
+export function stage(mod, { show = "fx", palette } = {}) {
+  if (mod.char) return stageChar(mod);
+  const meta = mod.meta, opts = palette ? { palette } : {};
+  if (show === "fx" || !mod.act) {
+    const [w, h] = meta.size, [x, y] = meta.origin, fx = createFx(mod, { x, y, ...opts });
+    return { fx, w, h, x, y, draw: (f) => fx.draw(f) };
+  }
+  const target = show === "target", b = actBounds(target ? mod : { ...mod, act: { ...mod.act, target: null, targets: null } }), pad = 6;
+  const x = pad - b.x0, y = pad - b.y0, fx = createAct(mod, { x, y, ...opts });
+  return { fx, w: b.x1 - b.x0 + pad * 2, h: b.y1 - b.y0 + pad * 2, x, y, act: true, draw: (f) => fx.draw(f, { target }) };
+}
+
 /** Các frame nền trong suốt: { w, h, fps, loop, origin, frames: [Uint32Array] }. */
-export async function render(id, { fps, palette, trim = true, onProgress } = {}) {
-  const mod = await loadFx(id), meta = mod.meta, [w, h] = meta.size, [ox, oy] = meta.origin;
+export async function render(id, { fps, palette, show = "fx", trim = true, onProgress } = {}) {
+  const mod = await loadFx(id), meta = mod.meta, { fx: inst, w, h, x: ox, y: oy, act, draw } = stage(mod, { show, palette });
   fps ||= meta.fps ?? 30;
-  const n = Math.max(1, Math.round((meta.duration ?? 1) * fps) + (meta.loop ? 0 : 1));
-  const inst = createFx(mod, { x: ox, y: oy, ...(palette ? { palette } : {}) });
+  const D = meta.duration ?? 1;
+  let n = Math.max(1, Math.round(D * fps) + (meta.loop ? 0 : 1));
+  if (act && meta.loop) {
+    // vòng lặp: bỏ đoạn lấy đà và vòng đầu, chỉ ghi một vòng đã chạy ổn định
+    for (let i = 0; i < 6000 && inst.t < D - 1e-6; i++) inst.update(1 / fps);
+  } else if (act) n = Math.ceil(fps * 20); // chạy đến khi nhân vật diễn xong
   const f = createFrame(w, h), screen = isScreen(meta), frames = [];
   let last = performance.now();
   for (let i = 0; i < n; i++) {
     if (i) inst.update(1 / fps);
-    inst.draw(clearFrame(f));
+    if (act && !meta.loop && inst.done()) break;
+    draw(clearFrame(f));
     if (!screen) edgeFade(f);
     const px = new Uint32Array(w * h);
     composite(f, new Uint8ClampedArray(px.buffer), null);
     frames.push(px);
-    if (performance.now() - last > 40) { onProgress?.(i / n); await pause(); last = performance.now(); }
+    if (performance.now() - last > 40) { onProgress?.(act && !meta.loop ? Math.min(0.99, Math.max(0, inst.t / D)) : i / n); await pause(); last = performance.now(); }
   }
-  const r = { id, w, h, fps, loop: !!meta.loop, origin: [ox, oy], frames };
+  const r = { id, name: spriteName(id, act ? show : "fx"), w, h, fps, loop: !!meta.loop, origin: [ox, oy], frames };
   return trim && !screen ? crop(r) : r;
 }
 
@@ -140,13 +200,13 @@ export function zip(files) {
 }
 
 export function gml(r) {
-  const s = spriteName(r.id);
+  const s = r.name;
   return `sprite_set_offset(${s}, ${r.origin[0]}, ${r.origin[1]});\nsprite_set_speed(${s}, ${r.fps}, spritespeed_framespersecond);`;
 }
 
 /** Các file của một hiệu ứng. "strip" tự chuyển sang "frames" khi dải quá rộng. */
 export async function pack(r, format) {
-  const s = spriteName(r.id), n = r.frames.length;
+  const s = r.name, n = r.frames.length;
   if (format === "strip" && r.w * n > MAX_STRIP) format = "frames";
   if (format === "strip") {
     const t = tile(r, n);

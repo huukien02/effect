@@ -1,6 +1,846 @@
 // Tạo bởi tools/build-web.mjs, đừng sửa tay.
 export default [
  {
+  "id": "player/idle",
+  "cat": "player",
+  "name": "Đứng yên",
+  "desc": "Động tác \"đứng yên\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "idle",
+   "stand"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 6,
+  "loop": true,
+  "duration": 1.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/walk",
+  "cat": "player",
+  "name": "Đi bộ",
+  "desc": "Động tác \"đi bộ\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "walk"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": true,
+  "duration": 0.6666666666666666,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/run",
+  "cat": "player",
+  "name": "Chạy",
+  "desc": "Động tác \"chạy\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "run"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": true,
+  "duration": 0.6666666666666666,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/crouch",
+  "cat": "player",
+  "name": "Ngồi thấp",
+  "desc": "Động tác \"ngồi thấp\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "crouch",
+   "duck"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 6,
+  "loop": true,
+  "duration": 1.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/sneak",
+  "cat": "player",
+  "name": "Đi rón rén",
+  "desc": "Động tác \"đi rón rén\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "sneak",
+   "crouch walk"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 10,
+  "loop": true,
+  "duration": 0.8,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/jump",
+  "cat": "player",
+  "name": "Nhảy lên",
+  "desc": "Động tác \"nhảy lên\" của nhân vật, 6 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "jump"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.4166666666666667,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/fall",
+  "cat": "player",
+  "name": "Rơi xuống",
+  "desc": "Động tác \"rơi xuống\" của nhân vật, 4 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "fall",
+   "air"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": true,
+  "duration": 0.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/land",
+  "cat": "player",
+  "name": "Tiếp đất",
+  "desc": "Động tác \"tiếp đất\" của nhân vật, 5 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "land"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/dash",
+  "cat": "player",
+  "name": "Lướt",
+  "desc": "Động tác \"lướt\" của nhân vật, 4 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "dash"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": true,
+  "duration": 0.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/slide",
+  "cat": "player",
+  "name": "Trượt chân",
+  "desc": "Động tác \"trượt chân\" của nhân vật, 4 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "slide"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": true,
+  "duration": 0.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/roll",
+  "cat": "player",
+  "name": "Lộn vòng",
+  "desc": "Động tác \"lộn vòng\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "roll",
+   "dodge"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 15,
+  "loop": true,
+  "duration": 0.5333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/climb",
+  "cat": "player",
+  "name": "Leo thang",
+  "desc": "Động tác \"leo thang\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "climb",
+   "ladder"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 10,
+  "loop": true,
+  "duration": 0.8,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/wall-slide",
+  "cat": "player",
+  "name": "Bám tường trượt",
+  "desc": "Động tác \"bám tường trượt\" của nhân vật, 4 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "wall slide",
+   "wall"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 8,
+  "loop": true,
+  "duration": 0.5,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/push",
+  "cat": "player",
+  "name": "Đẩy đồ",
+  "desc": "Động tác \"đẩy đồ\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "push"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 10,
+  "loop": true,
+  "duration": 0.8,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/sword-idle",
+  "cat": "player",
+  "name": "Thủ kiếm",
+  "desc": "Động tác \"thủ kiếm\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "sword",
+   "idle"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 6,
+  "loop": true,
+  "duration": 1.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/sword-run",
+  "cat": "player",
+  "name": "Chạy cầm kiếm",
+  "desc": "Động tác \"chạy cầm kiếm\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "sword",
+   "run"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": true,
+  "duration": 0.6666666666666666,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/sword-attack",
+  "cat": "player",
+  "name": "Chém kiếm",
+  "desc": "Động tác \"chém kiếm\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "sword",
+   "attack",
+   "slash"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.5833333333333334,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/punch",
+  "cat": "player",
+  "name": "Đấm liên hoàn",
+  "desc": "Động tác \"đấm liên hoàn\" của nhân vật, 9 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "punch",
+   "attack",
+   "fist"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.6666666666666666,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/kick",
+  "cat": "player",
+  "name": "Đá",
+  "desc": "Động tác \"đá\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "kick",
+   "attack"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.5833333333333334,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/block",
+  "cat": "player",
+  "name": "Đỡ đòn",
+  "desc": "Động tác \"đỡ đòn\" của nhân vật, 6 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "block",
+   "guard",
+   "defend"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.4166666666666667,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/bow-shot",
+  "cat": "player",
+  "name": "Bắn cung",
+  "desc": "Động tác \"bắn cung\" của nhân vật, 10 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "bow",
+   "arrow",
+   "shoot"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.75,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/gun-shoot",
+  "cat": "player",
+  "name": "Bắn súng",
+  "desc": "Động tác \"bắn súng\" của nhân vật, 6 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "gun",
+   "pistol",
+   "shoot"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.4166666666666667,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/cast",
+  "cat": "player",
+  "name": "Niệm phép",
+  "desc": "Động tác \"niệm phép\" của nhân vật, 10 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "cast",
+   "magic",
+   "spell"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.75,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/hurt",
+  "cat": "player",
+  "name": "Trúng đòn",
+  "desc": "Động tác \"trúng đòn\" của nhân vật, 5 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "hurt",
+   "hit",
+   "damage"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.3333333333333333,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/death",
+  "cat": "player",
+  "name": "Gục ngã",
+  "desc": "Động tác \"gục ngã\" của nhân vật, 10 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "death",
+   "die",
+   "dead"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.75,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/pick-up",
+  "cat": "player",
+  "name": "Nhặt đồ",
+  "desc": "Động tác \"nhặt đồ\" của nhân vật, 9 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "pick up",
+   "collect",
+   "item"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duration": 0.6666666666666666,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
+  "id": "player/victory",
+  "cat": "player",
+  "name": "Ăn mừng",
+  "desc": "Động tác \"ăn mừng\" của nhân vật, 8 hình.",
+  "tags": [
+   "player",
+   "nhân vật",
+   "victory",
+   "win",
+   "cheer"
+  ],
+  "size": [
+   96,
+   80
+  ],
+  "fps": 12,
+  "loop": true,
+  "duration": 0.6666666666666666,
+  "palette": [
+   "#0e0c14",
+   "#2a2b33",
+   "#34353f",
+   "#4b4d58",
+   "#5c5e6a",
+   "#6e707c",
+   "#868995",
+   "#b6b9c3",
+   "#e4e6ec"
+  ],
+  "act": false
+ },
+ {
   "id": "arcane/arcane-beam",
   "cat": "arcane",
   "name": "Arcane beam",
@@ -30,7 +870,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "arcane/arcane-missiles",
@@ -63,7 +904,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "arcane/arcane-orb",
@@ -94,7 +936,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "arcane/blink-in",
@@ -126,7 +969,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "arcane/blink-out",
@@ -158,7 +1002,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "arcane/magic-circle-cast",
@@ -192,7 +1037,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "arcane/mana-burst",
@@ -225,7 +1071,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "arcane/portal",
@@ -257,7 +1104,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "arcane/rune-circle",
@@ -289,7 +1137,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "arcane/spell-charge",
@@ -321,7 +1170,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "arcane/star-fall",
@@ -354,7 +1204,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "arcane/time-stop",
@@ -387,7 +1238,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/bat",
@@ -417,7 +1269,8 @@ export default [
    "#866089",
    "#b88fb0",
    "#e8cfe0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/bird",
@@ -446,7 +1299,8 @@ export default [
    "#5a94d4",
    "#9cc8f0",
    "#eaf6ff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/butterfly",
@@ -477,7 +1331,8 @@ export default [
    "#4fb4f0",
    "#a0e6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/eyeball",
@@ -507,7 +1362,8 @@ export default [
    "#dcbcb4",
    "#f4e9de",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/fish-school",
@@ -538,7 +1394,8 @@ export default [
    "#62bccc",
    "#bfe8e6",
    "#f4fff8"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/flying-skull",
@@ -571,7 +1428,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/frog",
@@ -601,7 +1459,8 @@ export default [
    "#62b440",
    "#a8e070",
    "#e8ffc0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/ghost",
@@ -632,7 +1491,8 @@ export default [
    "#a3b8e2",
    "#d8e4ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/jellyfish",
@@ -664,7 +1524,8 @@ export default [
    "#e09cf5",
    "#ffd6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/slime",
@@ -694,7 +1555,8 @@ export default [
    "#47c752",
    "#a6f06a",
    "#f0ffd2"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/snake",
@@ -723,7 +1585,8 @@ export default [
    "#5cb848",
    "#a8e070",
    "#e8ffc0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "critters/wisp",
@@ -754,7 +1617,8 @@ export default [
    "#4fe0c8",
    "#a8fff0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/barrel-explosion",
@@ -786,7 +1650,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/big-explosion",
@@ -819,7 +1684,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/cartoon-pow",
@@ -850,7 +1716,8 @@ export default [
    "#ffc23c",
    "#fff07a",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/dirt-explosion",
@@ -881,7 +1748,8 @@ export default [
    "#927a58",
    "#b89f78",
    "#dcc8a2"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/firework-burst",
@@ -911,7 +1779,8 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/firework-rocket",
@@ -941,7 +1810,8 @@ export default [
    "#ffd860",
    "#fff2b0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/grenade",
@@ -973,7 +1843,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/implosion",
@@ -1003,7 +1874,8 @@ export default [
    "#a080f0",
    "#d8c8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/nuke",
@@ -1035,7 +1907,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/plasma-explosion",
@@ -1066,7 +1939,8 @@ export default [
    "#7cc0ff",
    "#c8ecff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/small-explosion",
@@ -1097,7 +1971,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "explosions/smoke-bomb",
@@ -1128,7 +2003,8 @@ export default [
    "#62567a",
    "#867a9e",
    "#aea4c4"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/brazier",
@@ -1161,7 +2037,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/campfire",
@@ -1194,7 +2071,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/candle",
@@ -1227,7 +2105,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/fire-breath",
@@ -1260,7 +2139,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/fire-ring",
@@ -1293,7 +2173,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "fire/fire-tornado",
@@ -1325,7 +2206,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/fireball",
@@ -1357,7 +2239,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/flame-pillar",
@@ -1389,7 +2272,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/flamethrower",
@@ -1421,7 +2305,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/meteor",
@@ -1454,7 +2339,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/spirit-flame",
@@ -1487,7 +2373,8 @@ export default [
    "#7ef0dc",
    "#c8fff2",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "fire/torch",
@@ -1520,7 +2407,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "holy/blessing",
@@ -1552,7 +2440,8 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "holy/divine-shield",
@@ -1584,7 +2473,8 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "holy/feather-burst",
@@ -1614,7 +2504,8 @@ export default [
    "#d6d3e6",
    "#f4f3fa",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "holy/halo",
@@ -1646,7 +2537,8 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "holy/heal-aoe",
@@ -1678,7 +2570,8 @@ export default [
    "#a0e46c",
    "#dcffb4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "holy/heal",
@@ -1711,7 +2604,8 @@ export default [
    "#fff0cf",
    "#fffaf2",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "holy/holy-pillar",
@@ -1744,7 +2638,8 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "holy/resurrection",
@@ -1777,7 +2672,8 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "holy/smite",
@@ -1809,7 +2705,8 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "holy/sunburst",
@@ -1841,7 +2738,8 @@ export default [
    "#fff0a0",
    "#fffbe0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/blizzard-vortex",
@@ -1873,7 +2771,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/freeze",
@@ -1904,7 +2803,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "ice/frost-breath",
@@ -1936,7 +2836,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/frost-nova",
@@ -1967,7 +2868,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "ice/ice-crystal",
@@ -1999,7 +2901,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/ice-lance",
@@ -2031,7 +2934,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/ice-shatter",
@@ -2063,7 +2967,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/ice-spikes",
@@ -2095,7 +3000,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/icicle-fall",
@@ -2126,7 +3032,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ice/snowflake-burst",
@@ -2157,7 +3064,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/blunt-hit",
@@ -2190,7 +3098,8 @@ export default [
    "#dccab4",
    "#f6ead2",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/bullet-impact",
@@ -2222,7 +3131,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/crit-hit",
@@ -2254,7 +3164,8 @@ export default [
    "#ffc23d",
    "#fff09a",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/ground-slam",
@@ -2286,7 +3197,8 @@ export default [
    "#ffc764",
    "#fff0b4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/heavy-landing",
@@ -2318,7 +3230,8 @@ export default [
    "#9088a4",
    "#bdb6cc",
    "#e6e1ee"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "impacts/hit-flash",
@@ -2351,7 +3264,8 @@ export default [
    "#d42a30",
    "#ff5a50",
    "#ff9a8a"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "impacts/hit-spark",
@@ -2381,7 +3295,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/impact-frame",
@@ -2408,7 +3323,8 @@ export default [
   "palette": [
    "#000000",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/parry",
@@ -2440,7 +3356,8 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/ricochet",
@@ -2472,7 +3389,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "impacts/shield-block",
@@ -2505,7 +3423,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "lightning/ball-lightning",
@@ -2537,7 +3456,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "lightning/chain-lightning",
@@ -2569,7 +3489,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "lightning/charge-up",
@@ -2601,7 +3522,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "lightning/electrified",
@@ -2633,7 +3555,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "lightning/lightning-strike",
@@ -2666,7 +3589,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "lightning/plasma-ball",
@@ -2697,7 +3621,8 @@ export default [
    "#f2a8ff",
    "#ffe2ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "lightning/spark-arc",
@@ -2729,7 +3654,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "lightning/storm-cloud",
@@ -2761,7 +3687,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "lightning/tesla-coil",
@@ -2792,7 +3719,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "lightning/thunderclap",
@@ -2824,7 +3752,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "lightning/zap-hit",
@@ -2856,7 +3785,8 @@ export default [
    "#9ed8ff",
    "#e4f6ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "melee/claw-swipe",
@@ -2889,7 +3819,8 @@ export default [
    "#ffd166",
    "#fff3c4",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/dagger-flurry",
@@ -2922,7 +3853,8 @@ export default [
    "#c7b8f5",
    "#efe9ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/double-slash",
@@ -2954,7 +3886,8 @@ export default [
    "#ff86a6",
    "#ffd2dd",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/hammer-smash",
@@ -2989,7 +3922,8 @@ export default [
    "#c4d4ff",
    "#eef3ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/heavy-cleave",
@@ -3024,7 +3958,8 @@ export default [
    "#ffc23d",
    "#fff0a0",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/scythe-reap",
@@ -3058,7 +3993,8 @@ export default [
    "#7fd6c0",
    "#d8fff2",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/spear-sweep",
@@ -3092,7 +4028,8 @@ export default [
    "#8fe6c0",
    "#dcfff0",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/spin-slash",
@@ -3123,7 +4060,8 @@ export default [
    "#9fe2ff",
    "#e2f7ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/sword-slash",
@@ -3153,7 +4091,8 @@ export default [
    "#b8c9e8",
    "#e8f1ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/thrust",
@@ -3186,7 +4125,8 @@ export default [
    "#ffe27a",
    "#fff6cf",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/uppercut",
@@ -3219,7 +4159,8 @@ export default [
    "#ffc94a",
    "#fff2a8",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "melee/whip-crack",
@@ -3250,7 +4191,8 @@ export default [
    "#ffd890",
    "#fff4d6",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "moves/arrow-shot",
@@ -3272,7 +4214,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 1.9,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/dash-strike",
@@ -3294,7 +4237,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.3,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/earth-stomp",
@@ -3315,7 +4259,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 3.46,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/fireball-throw",
@@ -3337,7 +4282,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 6.8100000000000005,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/ground-pound",
@@ -3359,7 +4305,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 3.8200000000000003,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/holy-smite",
@@ -3380,7 +4327,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.8,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/ice-lance-throw",
@@ -3401,7 +4349,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 4.34,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/lightning-call",
@@ -3422,7 +4371,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 3,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/meteor-call",
@@ -3444,7 +4394,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 6.43,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/pistol-shots",
@@ -3466,7 +4417,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.6,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/rocket-launcher",
@@ -3488,7 +4440,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 6.5600000000000005,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "moves/sword-combo",
@@ -3509,7 +4462,8 @@ export default [
   "fps": 30,
   "loop": false,
   "duration": 2.975,
-  "palette": null
+  "palette": null,
+  "act": true
  },
  {
   "id": "nature/acid-splash",
@@ -3541,7 +4495,8 @@ export default [
    "#a0dc2a",
    "#dcff6a",
    "#f8ffd0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/boulder",
@@ -3573,7 +4528,8 @@ export default [
    "#7c7080",
    "#a0949e",
    "#cec4c8"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/earth-spike",
@@ -3605,7 +4561,8 @@ export default [
    "#8f6e52",
    "#b8966e",
    "#e6d0a8"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/healing-bloom",
@@ -3637,7 +4594,8 @@ export default [
    "#86c84e",
    "#c4ec7a",
    "#f4ffd0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/leaf-storm",
@@ -3667,7 +4625,8 @@ export default [
    "#7a9a84",
    "#b4d0b8",
    "#eef8e8"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "nature/poison-cloud",
@@ -3701,7 +4660,8 @@ export default [
    "#96aa30",
    "#cce040",
    "#f4ffa0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/quake",
@@ -3733,7 +4693,8 @@ export default [
    "#4a4263",
    "#6a6088",
    "#8e86a8"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/root-snare",
@@ -3766,7 +4727,8 @@ export default [
    "#a8824e",
    "#ccaa70",
    "#ecd6a0"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "nature/spore-burst",
@@ -3798,7 +4760,8 @@ export default [
    "#4cd0a8",
    "#a8f4d0",
    "#f0fff6"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/thorns",
@@ -3830,7 +4793,8 @@ export default [
    "#c08458",
    "#e2b484",
    "#fbe8c8"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/tornado",
@@ -3862,7 +4826,8 @@ export default [
    "#8a839e",
    "#b3adc4",
    "#e2def0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/toxic-puddle",
@@ -3896,7 +4861,8 @@ export default [
    "#5a7a1c",
    "#a6d42a",
    "#ecff86"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "nature/vine-whip",
@@ -3928,7 +4894,8 @@ export default [
    "#86c84e",
    "#c4ec7a",
    "#f4ffd0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/chest-open",
@@ -3960,7 +4927,8 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/coin-spin",
@@ -3990,7 +4958,8 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/collect-burst",
@@ -4021,7 +4990,8 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/crystal-shard",
@@ -4052,7 +5022,8 @@ export default [
    "#ffa838",
    "#ffd890",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/gem-spin",
@@ -4083,7 +5054,8 @@ export default [
    "#ff7482",
    "#ffc4c8",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/heart-pickup",
@@ -4113,7 +5085,8 @@ export default [
    "#ff8a8e",
    "#ffd0cc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/key-glint",
@@ -4143,7 +5116,8 @@ export default [
    "#bccae2",
    "#e6eeff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/loot-beam",
@@ -4175,7 +5149,8 @@ export default [
    "#c890ff",
    "#ecd4ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/potion",
@@ -4206,7 +5181,8 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/power-star",
@@ -4237,7 +5213,8 @@ export default [
    "#ffe866",
    "#fff8c4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "pickups/xp-orb",
@@ -4268,7 +5245,8 @@ export default [
    "#c4f060",
    "#effcc0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/arrow",
@@ -4295,7 +5273,8 @@ export default [
    "#b8323c",
    "#e8e2d6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/bullet-tracer",
@@ -4327,7 +5306,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/cannonball",
@@ -4360,7 +5340,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/energy-disc",
@@ -4391,7 +5372,8 @@ export default [
    "#7cc8ff",
    "#c8f0ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/flare",
@@ -4423,7 +5405,8 @@ export default [
    "#ff8a94",
    "#ffd0d4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/homing-missile",
@@ -4456,7 +5439,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/laser-bolt",
@@ -4487,7 +5471,8 @@ export default [
    "#ff8a94",
    "#ffd0d4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/magic-missile",
@@ -4519,7 +5504,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/muzzle-pistol",
@@ -4554,7 +5540,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/muzzle-shotgun",
@@ -4589,7 +5576,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/muzzle-smg",
@@ -4624,7 +5612,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/plasma-shot",
@@ -4655,7 +5644,8 @@ export default [
    "#8cf57e",
    "#d6ffc4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "projectiles/rocket",
@@ -4688,7 +5678,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/emp-blast",
@@ -4721,7 +5712,8 @@ export default [
    "#9cc4ff",
    "#dceaff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/energy-core",
@@ -4755,7 +5747,8 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/force-field",
@@ -4788,7 +5781,8 @@ export default [
    "#8ae8ff",
    "#d4fbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "scifi/glitch",
@@ -4819,7 +5813,8 @@ export default [
    "#2ef2ff",
    "#b4fbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "scifi/hologram",
@@ -4852,7 +5847,8 @@ export default [
    "#6cd0ff",
    "#c8f0ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/jetpack",
@@ -4885,7 +5881,8 @@ export default [
    "#ffc23d",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/laser-grid",
@@ -4918,7 +5915,8 @@ export default [
    "#ff9a90",
    "#ffe4e0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/scanner",
@@ -4951,7 +5949,8 @@ export default [
    "#7cf08c",
    "#d0ffd4",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "scifi/teleporter-pad",
@@ -4984,7 +5983,8 @@ export default [
    "#b4a2ff",
    "#e6deff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/tractor-beam",
@@ -5017,7 +6017,8 @@ export default [
    "#7ef0c8",
    "#d6fff0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "scifi/warp-in",
@@ -5049,7 +6050,8 @@ export default [
    "#8ae8ff",
    "#d4fbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "scifi/warp-out",
@@ -5081,7 +6083,8 @@ export default [
    "#8ae8ff",
    "#d4fbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "shadow/black-hole",
@@ -5114,7 +6117,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/curse",
@@ -5147,7 +6151,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "shadow/dark-explosion",
@@ -5179,7 +6184,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/eclipse",
@@ -5212,7 +6218,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/grasping-hands",
@@ -5245,7 +6252,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/hex-sigil",
@@ -5278,7 +6286,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/life-steal",
@@ -5311,7 +6320,8 @@ export default [
    "#ff5a50",
    "#ff9a8a",
    "#ffe6de"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "shadow/necro-skulls",
@@ -5344,7 +6354,8 @@ export default [
    "#45c4a0",
    "#9af0c8",
    "#e8fff4"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/shadow-flames",
@@ -5376,7 +6387,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/shadow-tendrils",
@@ -5408,7 +6420,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/soul-drain",
@@ -5441,7 +6454,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "shadow/void-orb",
@@ -5473,7 +6487,8 @@ export default [
    "#9d5cec",
    "#cfa6ff",
    "#f6eaff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "spawn/coin-drop",
@@ -5507,7 +6522,8 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "spawn/disintegrate",
@@ -5540,7 +6556,8 @@ export default [
    "#86e0ff",
    "#d6f8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "spawn/dissolve-burn",
@@ -5573,7 +6590,8 @@ export default [
    "#ffd25a",
    "#fff3c0",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "spawn/egg-hatch",
@@ -5605,7 +6623,8 @@ export default [
    "#c4b4ac",
    "#ece0d2",
    "#fffaf0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "spawn/poof",
@@ -5635,7 +6654,8 @@ export default [
    "#cdc8e0",
    "#f2f0fa",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "spawn/respawn-beam",
@@ -5666,7 +6686,8 @@ export default [
    "#45d1a8",
    "#a8f5d8",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "spawn/shatter-death",
@@ -5698,7 +6719,8 @@ export default [
    "#a2e6ff",
    "#dcf8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "spawn/soul-rise",
@@ -5730,7 +6752,8 @@ export default [
    "#94c8f0",
    "#d2f0ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "spawn/spawn-portal",
@@ -5763,7 +6786,8 @@ export default [
    "#cf9bff",
    "#f1dcff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "spawn/summon-rise",
@@ -5797,7 +6821,8 @@ export default [
    "#ffae3a",
    "#ffe08a",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "status/bleeding",
@@ -5827,7 +6852,8 @@ export default [
    "#c71e33",
    "#f2384a",
    "#ff8a7a"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/burning",
@@ -5859,7 +6885,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/charmed",
@@ -5889,7 +6916,8 @@ export default [
    "#ff8ab0",
    "#ffc8da",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/confused",
@@ -5918,7 +6946,8 @@ export default [
    "#c66ae0",
    "#f0a8ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/cursed",
@@ -5950,7 +6979,8 @@ export default [
    "#b86ef0",
    "#e0b0ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/frozen",
@@ -5983,7 +7013,8 @@ export default [
    "#a6ecff",
    "#dcfbff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/haste",
@@ -6014,7 +7045,8 @@ export default [
    "#a3dcff",
    "#ccf6ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/petrified",
@@ -6046,7 +7078,8 @@ export default [
    "#a29dab",
    "#cdc8d2",
    "#f0edf3"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/poisoned",
@@ -6078,7 +7111,8 @@ export default [
    "#8eea3f",
    "#cfff63",
    "#f6ffc2"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/rage",
@@ -6109,7 +7143,8 @@ export default [
    "#ff7a7a",
    "#ffc8c8",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/sleep",
@@ -6138,7 +7173,8 @@ export default [
    "#a9b8f0",
    "#dfe6ff",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/slowed",
@@ -6169,7 +7205,8 @@ export default [
    "#9ee6e0",
    "#e2fff8",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "status/stunned",
@@ -6201,7 +7238,8 @@ export default [
    "#ffe36e",
    "#fff6c8",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "transitions/blinds",
@@ -6233,7 +7271,8 @@ export default [
    "#e8cc98",
    "#fff0cc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/burn-away",
@@ -6267,7 +7306,8 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/crt-off",
@@ -6300,7 +7340,8 @@ export default [
    "#8cc4f0",
    "#d4ecff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/diamond-wipe",
@@ -6332,7 +7373,8 @@ export default [
    "#c684ff",
    "#ecc8ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/glitch-wipe",
@@ -6365,7 +7407,8 @@ export default [
    "#4ce8d8",
    "#b4fff0",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/iris",
@@ -6397,7 +7440,8 @@ export default [
    "#f3e2bd",
    "#fff7e8",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/pixel-dissolve",
@@ -6429,7 +7473,8 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/shatter-wipe",
@@ -6462,7 +7507,8 @@ export default [
    "#9bdcff",
    "#d8f4ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/slash-wipe",
@@ -6495,7 +7541,8 @@ export default [
    "#b8c9e8",
    "#e8f1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "transitions/star-iris",
@@ -6527,7 +7574,8 @@ export default [
    "#ffe066",
    "#fff6c4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/achievement",
@@ -6559,7 +7607,8 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/coin-collect",
@@ -6591,7 +7640,8 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/combo-counter",
@@ -6622,7 +7672,8 @@ export default [
    "#ff86e6",
    "#ffd2f6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/confetti",
@@ -6652,7 +7703,8 @@ export default [
    "#3cc8ff",
    "#7a6cff",
    "#f53cd1"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/countdown",
@@ -6683,7 +7735,8 @@ export default [
    "#a8e8ff",
    "#e6fbff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/crit-number",
@@ -6715,7 +7768,8 @@ export default [
    "#ffb93b",
    "#ffe68a",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/damage-number",
@@ -6747,7 +7801,8 @@ export default [
    "#ff9a86",
    "#ffd8cc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/exclamation",
@@ -6778,7 +7833,8 @@ export default [
    "#ffe580",
    "#fff6c8",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "ui/health-bar-hit",
@@ -6809,7 +7865,8 @@ export default [
    "#ff9a86",
    "#ffd8cc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/heart-lost",
@@ -6840,7 +7897,8 @@ export default [
    "#ff9a86",
    "#ffd8cc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "ui/level-up",
@@ -6871,7 +7929,8 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ]
+  ],
+  "act": true
  },
  {
   "id": "ui/quest-complete",
@@ -6902,7 +7961,8 @@ export default [
    "#ffde5e",
    "#fff4bc",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/bubbles",
@@ -6933,7 +7993,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/drip",
@@ -6965,7 +8026,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/fountain",
@@ -6997,7 +8059,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/geyser",
@@ -7029,7 +8092,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/rain-splash",
@@ -7061,7 +8125,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/ripples",
@@ -7093,7 +8158,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/splash",
@@ -7124,7 +8190,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/water-jet",
@@ -7156,7 +8223,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/water-orb",
@@ -7188,7 +8256,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/waterfall",
@@ -7220,7 +8289,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/wave-crash",
@@ -7252,7 +8322,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "water/whirlpool",
@@ -7284,7 +8355,8 @@ export default [
    "#86d3f5",
    "#cdf1ff",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/aurora",
@@ -7315,7 +8387,8 @@ export default [
    "#3fd88e",
    "#9af7bf",
    "#e6fff0"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/blizzard",
@@ -7348,7 +8421,8 @@ export default [
    "#9cb0d0",
    "#d8e4f6",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/cherry-blossoms",
@@ -7379,7 +8453,8 @@ export default [
    "#f2a2c0",
    "#ffd2e2",
    "#fff4f8"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/clouds",
@@ -7411,7 +8486,8 @@ export default [
    "#8088ae",
    "#bcc4e2",
    "#f2f4ff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/falling-leaves",
@@ -7442,7 +8518,8 @@ export default [
    "#f0982e",
    "#ffcf72",
    "#fff0c4"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/fireflies",
@@ -7473,7 +8550,8 @@ export default [
    "#d6ff5a",
    "#f4ffb8",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/fog",
@@ -7505,7 +8583,8 @@ export default [
    "#918cab",
    "#bdb8d4",
    "#ece8f6"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/god-rays",
@@ -7536,7 +8615,8 @@ export default [
    "#f2d27a",
    "#fff2c4",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/rain",
@@ -7567,7 +8647,8 @@ export default [
    "#84a6d6",
    "#c0dcf8",
    "#f2f8ff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/shooting-stars",
@@ -7598,7 +8679,8 @@ export default [
    "#ffa86a",
    "#ffe6a8",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/snow",
@@ -7629,7 +8711,8 @@ export default [
    "#93abd6",
    "#cfe0fa",
    "#ffffff"
-  ]
+  ],
+  "act": false
  },
  {
   "id": "weather/storm",
@@ -7661,6 +8744,7 @@ export default [
    "#4f5d8c",
    "#7790c6",
    "#c2d6ff"
-  ]
+  ],
+  "act": false
  }
 ];
