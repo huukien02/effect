@@ -15,27 +15,35 @@ import * as moves_sword_combo from "./moves/sword-combo.js";
 import * as fire_brazier from "./fire/brazier.js";
 import * as fire_campfire from "./fire/campfire.js";
 import * as fire_candle from "./fire/candle.js";
+import * as fire_ember_swirl from "./fire/ember-swirl.js";
 import * as fire_fire_breath from "./fire/fire-breath.js";
 import * as fire_fire_ring from "./fire/fire-ring.js";
 import * as fire_fire_tornado from "./fire/fire-tornado.js";
+import * as fire_fire_wall from "./fire/fire-wall.js";
 import * as fire_fireball from "./fire/fireball.js";
 import * as fire_flame_pillar from "./fire/flame-pillar.js";
 import * as fire_flamethrower from "./fire/flamethrower.js";
 import * as fire_meteor from "./fire/meteor.js";
+import * as fire_phoenix_rise from "./fire/phoenix-rise.js";
 import * as fire_spirit_flame from "./fire/spirit-flame.js";
 import * as fire_torch from "./fire/torch.js";
 import * as explosions_barrel_explosion from "./explosions/barrel-explosion.js";
 import * as explosions_big_explosion from "./explosions/big-explosion.js";
 import * as explosions_cartoon_pow from "./explosions/cartoon-pow.js";
+import * as explosions_chain_explosion from "./explosions/chain-explosion.js";
 import * as explosions_dirt_explosion from "./explosions/dirt-explosion.js";
 import * as explosions_firework_burst from "./explosions/firework-burst.js";
 import * as explosions_firework_rocket from "./explosions/firework-rocket.js";
+import * as explosions_flashbang from "./explosions/flashbang.js";
 import * as explosions_grenade from "./explosions/grenade.js";
 import * as explosions_implosion from "./explosions/implosion.js";
 import * as explosions_nuke from "./explosions/nuke.js";
 import * as explosions_plasma_explosion from "./explosions/plasma-explosion.js";
+import * as explosions_ring_blast from "./explosions/ring-blast.js";
 import * as explosions_small_explosion from "./explosions/small-explosion.js";
 import * as explosions_smoke_bomb from "./explosions/smoke-bomb.js";
+import * as water_aqua_slash from "./water/aqua-slash.js";
+import * as water_bubble_shield from "./water/bubble-shield.js";
 import * as water_bubbles from "./water/bubbles.js";
 import * as water_drip from "./water/drip.js";
 import * as water_fountain from "./water/fountain.js";
@@ -43,6 +51,7 @@ import * as water_geyser from "./water/geyser.js";
 import * as water_rain_splash from "./water/rain-splash.js";
 import * as water_ripples from "./water/ripples.js";
 import * as water_splash from "./water/splash.js";
+import * as water_water_bullet from "./water/water-bullet.js";
 import * as water_water_jet from "./water/water-jet.js";
 import * as water_water_orb from "./water/water-orb.js";
 import * as water_waterfall from "./water/waterfall.js";
@@ -52,27 +61,36 @@ import * as ice_blizzard_vortex from "./ice/blizzard-vortex.js";
 import * as ice_freeze from "./ice/freeze.js";
 import * as ice_frost_breath from "./ice/frost-breath.js";
 import * as ice_frost_nova from "./ice/frost-nova.js";
+import * as ice_hailstorm from "./ice/hailstorm.js";
 import * as ice_ice_crystal from "./ice/ice-crystal.js";
 import * as ice_ice_lance from "./ice/ice-lance.js";
+import * as ice_ice_orb from "./ice/ice-orb.js";
 import * as ice_ice_shatter from "./ice/ice-shatter.js";
 import * as ice_ice_spikes from "./ice/ice-spikes.js";
+import * as ice_ice_wall from "./ice/ice-wall.js";
 import * as ice_icicle_fall from "./ice/icicle-fall.js";
 import * as ice_snowflake_burst from "./ice/snowflake-burst.js";
+import * as lightning_arc_ring from "./lightning/arc-ring.js";
 import * as lightning_ball_lightning from "./lightning/ball-lightning.js";
 import * as lightning_chain_lightning from "./lightning/chain-lightning.js";
 import * as lightning_charge_up from "./lightning/charge-up.js";
 import * as lightning_electrified from "./lightning/electrified.js";
+import * as lightning_lightning_rain from "./lightning/lightning-rain.js";
 import * as lightning_lightning_strike from "./lightning/lightning-strike.js";
 import * as lightning_plasma_ball from "./lightning/plasma-ball.js";
 import * as lightning_spark_arc from "./lightning/spark-arc.js";
+import * as lightning_spark_shower from "./lightning/spark-shower.js";
 import * as lightning_storm_cloud from "./lightning/storm-cloud.js";
 import * as lightning_tesla_coil from "./lightning/tesla-coil.js";
 import * as lightning_thunderclap from "./lightning/thunderclap.js";
 import * as lightning_zap_hit from "./lightning/zap-hit.js";
+import * as scifi_beam_saber from "./scifi/beam-saber.js";
+import * as scifi_data_stream from "./scifi/data-stream.js";
 import * as scifi_emp_blast from "./scifi/emp-blast.js";
 import * as scifi_energy_core from "./scifi/energy-core.js";
 import * as scifi_force_field from "./scifi/force-field.js";
 import * as scifi_glitch from "./scifi/glitch.js";
+import * as scifi_hex_shield from "./scifi/hex-shield.js";
 import * as scifi_hologram from "./scifi/hologram.js";
 import * as scifi_jetpack from "./scifi/jetpack.js";
 import * as scifi_laser_grid from "./scifi/laser-grid.js";
@@ -81,14 +99,17 @@ import * as scifi_teleporter_pad from "./scifi/teleporter-pad.js";
 import * as scifi_tractor_beam from "./scifi/tractor-beam.js";
 import * as scifi_warp_in from "./scifi/warp-in.js";
 import * as scifi_warp_out from "./scifi/warp-out.js";
+import * as melee_blade_wave from "./melee/blade-wave.js";
 import * as melee_claw_swipe from "./melee/claw-swipe.js";
 import * as melee_dagger_flurry from "./melee/dagger-flurry.js";
 import * as melee_double_slash from "./melee/double-slash.js";
 import * as melee_hammer_smash from "./melee/hammer-smash.js";
 import * as melee_heavy_cleave from "./melee/heavy-cleave.js";
+import * as melee_katana_draw from "./melee/katana-draw.js";
 import * as melee_scythe_reap from "./melee/scythe-reap.js";
 import * as melee_spear_sweep from "./melee/spear-sweep.js";
 import * as melee_spin_slash from "./melee/spin-slash.js";
+import * as melee_sword_dance from "./melee/sword-dance.js";
 import * as melee_sword_slash from "./melee/sword-slash.js";
 import * as melee_thrust from "./melee/thrust.js";
 import * as melee_uppercut from "./melee/uppercut.js";
@@ -96,18 +117,23 @@ import * as melee_whip_crack from "./melee/whip-crack.js";
 import * as impacts_blunt_hit from "./impacts/blunt-hit.js";
 import * as impacts_bullet_impact from "./impacts/bullet-impact.js";
 import * as impacts_crit_hit from "./impacts/crit-hit.js";
+import * as impacts_flame_hit from "./impacts/flame-hit.js";
+import * as impacts_frost_hit from "./impacts/frost-hit.js";
 import * as impacts_ground_slam from "./impacts/ground-slam.js";
 import * as impacts_heavy_landing from "./impacts/heavy-landing.js";
 import * as impacts_hit_flash from "./impacts/hit-flash.js";
 import * as impacts_hit_spark from "./impacts/hit-spark.js";
 import * as impacts_impact_frame from "./impacts/impact-frame.js";
 import * as impacts_parry from "./impacts/parry.js";
+import * as impacts_punch_impact from "./impacts/punch-impact.js";
 import * as impacts_ricochet from "./impacts/ricochet.js";
 import * as impacts_shield_block from "./impacts/shield-block.js";
 import * as projectiles_arrow from "./projectiles/arrow.js";
+import * as projectiles_boomerang from "./projectiles/boomerang.js";
 import * as projectiles_bullet_tracer from "./projectiles/bullet-tracer.js";
 import * as projectiles_cannonball from "./projectiles/cannonball.js";
 import * as projectiles_energy_disc from "./projectiles/energy-disc.js";
+import * as projectiles_fire_arrow from "./projectiles/fire-arrow.js";
 import * as projectiles_flare from "./projectiles/flare.js";
 import * as projectiles_homing_missile from "./projectiles/homing-missile.js";
 import * as projectiles_laser_bolt from "./projectiles/laser-bolt.js";
@@ -117,46 +143,59 @@ import * as projectiles_muzzle_shotgun from "./projectiles/muzzle-shotgun.js";
 import * as projectiles_muzzle_smg from "./projectiles/muzzle-smg.js";
 import * as projectiles_plasma_shot from "./projectiles/plasma-shot.js";
 import * as projectiles_rocket from "./projectiles/rocket.js";
+import * as projectiles_shuriken from "./projectiles/shuriken.js";
 import * as spawn_coin_drop from "./spawn/coin-drop.js";
 import * as spawn_disintegrate from "./spawn/disintegrate.js";
 import * as spawn_dissolve_burn from "./spawn/dissolve-burn.js";
 import * as spawn_egg_hatch from "./spawn/egg-hatch.js";
+import * as spawn_pixel_gather from "./spawn/pixel-gather.js";
 import * as spawn_poof from "./spawn/poof.js";
 import * as spawn_respawn_beam from "./spawn/respawn-beam.js";
 import * as spawn_shatter_death from "./spawn/shatter-death.js";
 import * as spawn_soul_rise from "./spawn/soul-rise.js";
 import * as spawn_spawn_portal from "./spawn/spawn-portal.js";
 import * as spawn_summon_rise from "./spawn/summon-rise.js";
+import * as spawn_tombstone_rise from "./spawn/tombstone-rise.js";
+import * as spawn_warp_rings from "./spawn/warp-rings.js";
 import * as arcane_arcane_beam from "./arcane/arcane-beam.js";
 import * as arcane_arcane_missiles from "./arcane/arcane-missiles.js";
 import * as arcane_arcane_orb from "./arcane/arcane-orb.js";
 import * as arcane_blink_in from "./arcane/blink-in.js";
 import * as arcane_blink_out from "./arcane/blink-out.js";
+import * as arcane_glyph_stamp from "./arcane/glyph-stamp.js";
 import * as arcane_magic_circle_cast from "./arcane/magic-circle-cast.js";
 import * as arcane_mana_burst from "./arcane/mana-burst.js";
+import * as arcane_mana_vortex from "./arcane/mana-vortex.js";
 import * as arcane_portal from "./arcane/portal.js";
 import * as arcane_rune_circle from "./arcane/rune-circle.js";
+import * as arcane_rune_orbit from "./arcane/rune-orbit.js";
 import * as arcane_spell_charge from "./arcane/spell-charge.js";
 import * as arcane_star_fall from "./arcane/star-fall.js";
 import * as arcane_time_stop from "./arcane/time-stop.js";
+import * as holy_angel_wings from "./holy/angel-wings.js";
 import * as holy_blessing from "./holy/blessing.js";
 import * as holy_divine_shield from "./holy/divine-shield.js";
 import * as holy_feather_burst from "./holy/feather-burst.js";
 import * as holy_halo from "./holy/halo.js";
 import * as holy_heal from "./holy/heal.js";
 import * as holy_heal_aoe from "./holy/heal-aoe.js";
+import * as holy_holy_cross from "./holy/holy-cross.js";
 import * as holy_holy_pillar from "./holy/holy-pillar.js";
+import * as holy_light_rain from "./holy/light-rain.js";
 import * as holy_resurrection from "./holy/resurrection.js";
 import * as holy_smite from "./holy/smite.js";
 import * as holy_sunburst from "./holy/sunburst.js";
 import * as shadow_black_hole from "./shadow/black-hole.js";
 import * as shadow_curse from "./shadow/curse.js";
 import * as shadow_dark_explosion from "./shadow/dark-explosion.js";
+import * as shadow_dark_thorns from "./shadow/dark-thorns.js";
 import * as shadow_eclipse from "./shadow/eclipse.js";
 import * as shadow_grasping_hands from "./shadow/grasping-hands.js";
 import * as shadow_hex_sigil from "./shadow/hex-sigil.js";
 import * as shadow_life_steal from "./shadow/life-steal.js";
 import * as shadow_necro_skulls from "./shadow/necro-skulls.js";
+import * as shadow_nightmare_eye from "./shadow/nightmare-eye.js";
+import * as shadow_raven_burst from "./shadow/raven-burst.js";
 import * as shadow_shadow_flames from "./shadow/shadow-flames.js";
 import * as shadow_shadow_tendrils from "./shadow/shadow-tendrils.js";
 import * as shadow_soul_drain from "./shadow/soul-drain.js";
@@ -171,12 +210,18 @@ import * as status_haste from "./status/haste.js";
 import * as status_petrified from "./status/petrified.js";
 import * as status_poisoned from "./status/poisoned.js";
 import * as status_rage from "./status/rage.js";
+import * as status_regen from "./status/regen.js";
+import * as status_silenced from "./status/silenced.js";
 import * as status_sleep from "./status/sleep.js";
 import * as status_slowed from "./status/slowed.js";
 import * as status_stunned from "./status/stunned.js";
+import * as status_target_mark from "./status/target-mark.js";
 import * as nature_acid_splash from "./nature/acid-splash.js";
+import * as nature_bee_swarm from "./nature/bee-swarm.js";
 import * as nature_boulder from "./nature/boulder.js";
 import * as nature_earth_spike from "./nature/earth-spike.js";
+import * as nature_flower_bloom from "./nature/flower-bloom.js";
+import * as nature_grass_wave from "./nature/grass-wave.js";
 import * as nature_healing_bloom from "./nature/healing-bloom.js";
 import * as nature_leaf_storm from "./nature/leaf-storm.js";
 import * as nature_poison_cloud from "./nature/poison-cloud.js";
@@ -191,15 +236,19 @@ import * as weather_aurora from "./weather/aurora.js";
 import * as weather_blizzard from "./weather/blizzard.js";
 import * as weather_cherry_blossoms from "./weather/cherry-blossoms.js";
 import * as weather_clouds from "./weather/clouds.js";
+import * as weather_dust_motes from "./weather/dust-motes.js";
 import * as weather_falling_leaves from "./weather/falling-leaves.js";
 import * as weather_fireflies from "./weather/fireflies.js";
 import * as weather_fog from "./weather/fog.js";
 import * as weather_god_rays from "./weather/god-rays.js";
 import * as weather_rain from "./weather/rain.js";
+import * as weather_sandstorm from "./weather/sandstorm.js";
 import * as weather_shooting_stars from "./weather/shooting-stars.js";
 import * as weather_snow from "./weather/snow.js";
+import * as weather_starry_night from "./weather/starry-night.js";
 import * as weather_storm from "./weather/storm.js";
 import * as ui_achievement from "./ui/achievement.js";
+import * as ui_click_ripple from "./ui/click-ripple.js";
 import * as ui_coin_collect from "./ui/coin-collect.js";
 import * as ui_combo_counter from "./ui/combo-counter.js";
 import * as ui_confetti from "./ui/confetti.js";
@@ -210,10 +259,13 @@ import * as ui_exclamation from "./ui/exclamation.js";
 import * as ui_health_bar_hit from "./ui/health-bar-hit.js";
 import * as ui_heart_lost from "./ui/heart-lost.js";
 import * as ui_level_up from "./ui/level-up.js";
+import * as ui_loading_spinner from "./ui/loading-spinner.js";
 import * as ui_quest_complete from "./ui/quest-complete.js";
+import * as ui_star_rating from "./ui/star-rating.js";
 import * as pickups_chest_open from "./pickups/chest-open.js";
 import * as pickups_coin_spin from "./pickups/coin-spin.js";
 import * as pickups_collect_burst from "./pickups/collect-burst.js";
+import * as pickups_crown_pickup from "./pickups/crown-pickup.js";
 import * as pickups_crystal_shard from "./pickups/crystal-shard.js";
 import * as pickups_gem_spin from "./pickups/gem-spin.js";
 import * as pickups_heart_pickup from "./pickups/heart-pickup.js";
@@ -221,21 +273,28 @@ import * as pickups_key_glint from "./pickups/key-glint.js";
 import * as pickups_loot_beam from "./pickups/loot-beam.js";
 import * as pickups_potion from "./pickups/potion.js";
 import * as pickups_power_star from "./pickups/power-star.js";
+import * as pickups_ring_spin from "./pickups/ring-spin.js";
+import * as pickups_scroll_float from "./pickups/scroll-float.js";
 import * as pickups_xp_orb from "./pickups/xp-orb.js";
 import * as transitions_blinds from "./transitions/blinds.js";
 import * as transitions_burn_away from "./transitions/burn-away.js";
 import * as transitions_crt_off from "./transitions/crt-off.js";
+import * as transitions_curtain_close from "./transitions/curtain-close.js";
 import * as transitions_diamond_wipe from "./transitions/diamond-wipe.js";
 import * as transitions_glitch_wipe from "./transitions/glitch-wipe.js";
+import * as transitions_ink_wipe from "./transitions/ink-wipe.js";
 import * as transitions_iris from "./transitions/iris.js";
 import * as transitions_pixel_dissolve from "./transitions/pixel-dissolve.js";
 import * as transitions_shatter_wipe from "./transitions/shatter-wipe.js";
 import * as transitions_slash_wipe from "./transitions/slash-wipe.js";
+import * as transitions_spiral_wipe from "./transitions/spiral-wipe.js";
 import * as transitions_star_iris from "./transitions/star-iris.js";
 import * as critters_bat from "./critters/bat.js";
 import * as critters_bird from "./critters/bird.js";
 import * as critters_butterfly from "./critters/butterfly.js";
+import * as critters_crab from "./critters/crab.js";
 import * as critters_eyeball from "./critters/eyeball.js";
+import * as critters_fairy from "./critters/fairy.js";
 import * as critters_fish_school from "./critters/fish-school.js";
 import * as critters_flying_skull from "./critters/flying-skull.js";
 import * as critters_frog from "./critters/frog.js";
@@ -243,6 +302,7 @@ import * as critters_ghost from "./critters/ghost.js";
 import * as critters_jellyfish from "./critters/jellyfish.js";
 import * as critters_slime from "./critters/slime.js";
 import * as critters_snake from "./critters/snake.js";
+import * as critters_spider from "./critters/spider.js";
 import * as critters_wisp from "./critters/wisp.js";
 import * as slashes_cross_slash from "./slashes/cross-slash.js";
 import * as slashes_fire_slash from "./slashes/fire-slash.js";
@@ -386,27 +446,35 @@ export const effects = {
   "fire/brazier": fire_brazier,
   "fire/campfire": fire_campfire,
   "fire/candle": fire_candle,
+  "fire/ember-swirl": fire_ember_swirl,
   "fire/fire-breath": fire_fire_breath,
   "fire/fire-ring": fire_fire_ring,
   "fire/fire-tornado": fire_fire_tornado,
+  "fire/fire-wall": fire_fire_wall,
   "fire/fireball": fire_fireball,
   "fire/flame-pillar": fire_flame_pillar,
   "fire/flamethrower": fire_flamethrower,
   "fire/meteor": fire_meteor,
+  "fire/phoenix-rise": fire_phoenix_rise,
   "fire/spirit-flame": fire_spirit_flame,
   "fire/torch": fire_torch,
   "explosions/barrel-explosion": explosions_barrel_explosion,
   "explosions/big-explosion": explosions_big_explosion,
   "explosions/cartoon-pow": explosions_cartoon_pow,
+  "explosions/chain-explosion": explosions_chain_explosion,
   "explosions/dirt-explosion": explosions_dirt_explosion,
   "explosions/firework-burst": explosions_firework_burst,
   "explosions/firework-rocket": explosions_firework_rocket,
+  "explosions/flashbang": explosions_flashbang,
   "explosions/grenade": explosions_grenade,
   "explosions/implosion": explosions_implosion,
   "explosions/nuke": explosions_nuke,
   "explosions/plasma-explosion": explosions_plasma_explosion,
+  "explosions/ring-blast": explosions_ring_blast,
   "explosions/small-explosion": explosions_small_explosion,
   "explosions/smoke-bomb": explosions_smoke_bomb,
+  "water/aqua-slash": water_aqua_slash,
+  "water/bubble-shield": water_bubble_shield,
   "water/bubbles": water_bubbles,
   "water/drip": water_drip,
   "water/fountain": water_fountain,
@@ -414,6 +482,7 @@ export const effects = {
   "water/rain-splash": water_rain_splash,
   "water/ripples": water_ripples,
   "water/splash": water_splash,
+  "water/water-bullet": water_water_bullet,
   "water/water-jet": water_water_jet,
   "water/water-orb": water_water_orb,
   "water/waterfall": water_waterfall,
@@ -423,27 +492,36 @@ export const effects = {
   "ice/freeze": ice_freeze,
   "ice/frost-breath": ice_frost_breath,
   "ice/frost-nova": ice_frost_nova,
+  "ice/hailstorm": ice_hailstorm,
   "ice/ice-crystal": ice_ice_crystal,
   "ice/ice-lance": ice_ice_lance,
+  "ice/ice-orb": ice_ice_orb,
   "ice/ice-shatter": ice_ice_shatter,
   "ice/ice-spikes": ice_ice_spikes,
+  "ice/ice-wall": ice_ice_wall,
   "ice/icicle-fall": ice_icicle_fall,
   "ice/snowflake-burst": ice_snowflake_burst,
+  "lightning/arc-ring": lightning_arc_ring,
   "lightning/ball-lightning": lightning_ball_lightning,
   "lightning/chain-lightning": lightning_chain_lightning,
   "lightning/charge-up": lightning_charge_up,
   "lightning/electrified": lightning_electrified,
+  "lightning/lightning-rain": lightning_lightning_rain,
   "lightning/lightning-strike": lightning_lightning_strike,
   "lightning/plasma-ball": lightning_plasma_ball,
   "lightning/spark-arc": lightning_spark_arc,
+  "lightning/spark-shower": lightning_spark_shower,
   "lightning/storm-cloud": lightning_storm_cloud,
   "lightning/tesla-coil": lightning_tesla_coil,
   "lightning/thunderclap": lightning_thunderclap,
   "lightning/zap-hit": lightning_zap_hit,
+  "scifi/beam-saber": scifi_beam_saber,
+  "scifi/data-stream": scifi_data_stream,
   "scifi/emp-blast": scifi_emp_blast,
   "scifi/energy-core": scifi_energy_core,
   "scifi/force-field": scifi_force_field,
   "scifi/glitch": scifi_glitch,
+  "scifi/hex-shield": scifi_hex_shield,
   "scifi/hologram": scifi_hologram,
   "scifi/jetpack": scifi_jetpack,
   "scifi/laser-grid": scifi_laser_grid,
@@ -452,14 +530,17 @@ export const effects = {
   "scifi/tractor-beam": scifi_tractor_beam,
   "scifi/warp-in": scifi_warp_in,
   "scifi/warp-out": scifi_warp_out,
+  "melee/blade-wave": melee_blade_wave,
   "melee/claw-swipe": melee_claw_swipe,
   "melee/dagger-flurry": melee_dagger_flurry,
   "melee/double-slash": melee_double_slash,
   "melee/hammer-smash": melee_hammer_smash,
   "melee/heavy-cleave": melee_heavy_cleave,
+  "melee/katana-draw": melee_katana_draw,
   "melee/scythe-reap": melee_scythe_reap,
   "melee/spear-sweep": melee_spear_sweep,
   "melee/spin-slash": melee_spin_slash,
+  "melee/sword-dance": melee_sword_dance,
   "melee/sword-slash": melee_sword_slash,
   "melee/thrust": melee_thrust,
   "melee/uppercut": melee_uppercut,
@@ -467,18 +548,23 @@ export const effects = {
   "impacts/blunt-hit": impacts_blunt_hit,
   "impacts/bullet-impact": impacts_bullet_impact,
   "impacts/crit-hit": impacts_crit_hit,
+  "impacts/flame-hit": impacts_flame_hit,
+  "impacts/frost-hit": impacts_frost_hit,
   "impacts/ground-slam": impacts_ground_slam,
   "impacts/heavy-landing": impacts_heavy_landing,
   "impacts/hit-flash": impacts_hit_flash,
   "impacts/hit-spark": impacts_hit_spark,
   "impacts/impact-frame": impacts_impact_frame,
   "impacts/parry": impacts_parry,
+  "impacts/punch-impact": impacts_punch_impact,
   "impacts/ricochet": impacts_ricochet,
   "impacts/shield-block": impacts_shield_block,
   "projectiles/arrow": projectiles_arrow,
+  "projectiles/boomerang": projectiles_boomerang,
   "projectiles/bullet-tracer": projectiles_bullet_tracer,
   "projectiles/cannonball": projectiles_cannonball,
   "projectiles/energy-disc": projectiles_energy_disc,
+  "projectiles/fire-arrow": projectiles_fire_arrow,
   "projectiles/flare": projectiles_flare,
   "projectiles/homing-missile": projectiles_homing_missile,
   "projectiles/laser-bolt": projectiles_laser_bolt,
@@ -488,46 +574,59 @@ export const effects = {
   "projectiles/muzzle-smg": projectiles_muzzle_smg,
   "projectiles/plasma-shot": projectiles_plasma_shot,
   "projectiles/rocket": projectiles_rocket,
+  "projectiles/shuriken": projectiles_shuriken,
   "spawn/coin-drop": spawn_coin_drop,
   "spawn/disintegrate": spawn_disintegrate,
   "spawn/dissolve-burn": spawn_dissolve_burn,
   "spawn/egg-hatch": spawn_egg_hatch,
+  "spawn/pixel-gather": spawn_pixel_gather,
   "spawn/poof": spawn_poof,
   "spawn/respawn-beam": spawn_respawn_beam,
   "spawn/shatter-death": spawn_shatter_death,
   "spawn/soul-rise": spawn_soul_rise,
   "spawn/spawn-portal": spawn_spawn_portal,
   "spawn/summon-rise": spawn_summon_rise,
+  "spawn/tombstone-rise": spawn_tombstone_rise,
+  "spawn/warp-rings": spawn_warp_rings,
   "arcane/arcane-beam": arcane_arcane_beam,
   "arcane/arcane-missiles": arcane_arcane_missiles,
   "arcane/arcane-orb": arcane_arcane_orb,
   "arcane/blink-in": arcane_blink_in,
   "arcane/blink-out": arcane_blink_out,
+  "arcane/glyph-stamp": arcane_glyph_stamp,
   "arcane/magic-circle-cast": arcane_magic_circle_cast,
   "arcane/mana-burst": arcane_mana_burst,
+  "arcane/mana-vortex": arcane_mana_vortex,
   "arcane/portal": arcane_portal,
   "arcane/rune-circle": arcane_rune_circle,
+  "arcane/rune-orbit": arcane_rune_orbit,
   "arcane/spell-charge": arcane_spell_charge,
   "arcane/star-fall": arcane_star_fall,
   "arcane/time-stop": arcane_time_stop,
+  "holy/angel-wings": holy_angel_wings,
   "holy/blessing": holy_blessing,
   "holy/divine-shield": holy_divine_shield,
   "holy/feather-burst": holy_feather_burst,
   "holy/halo": holy_halo,
   "holy/heal": holy_heal,
   "holy/heal-aoe": holy_heal_aoe,
+  "holy/holy-cross": holy_holy_cross,
   "holy/holy-pillar": holy_holy_pillar,
+  "holy/light-rain": holy_light_rain,
   "holy/resurrection": holy_resurrection,
   "holy/smite": holy_smite,
   "holy/sunburst": holy_sunburst,
   "shadow/black-hole": shadow_black_hole,
   "shadow/curse": shadow_curse,
   "shadow/dark-explosion": shadow_dark_explosion,
+  "shadow/dark-thorns": shadow_dark_thorns,
   "shadow/eclipse": shadow_eclipse,
   "shadow/grasping-hands": shadow_grasping_hands,
   "shadow/hex-sigil": shadow_hex_sigil,
   "shadow/life-steal": shadow_life_steal,
   "shadow/necro-skulls": shadow_necro_skulls,
+  "shadow/nightmare-eye": shadow_nightmare_eye,
+  "shadow/raven-burst": shadow_raven_burst,
   "shadow/shadow-flames": shadow_shadow_flames,
   "shadow/shadow-tendrils": shadow_shadow_tendrils,
   "shadow/soul-drain": shadow_soul_drain,
@@ -542,12 +641,18 @@ export const effects = {
   "status/petrified": status_petrified,
   "status/poisoned": status_poisoned,
   "status/rage": status_rage,
+  "status/regen": status_regen,
+  "status/silenced": status_silenced,
   "status/sleep": status_sleep,
   "status/slowed": status_slowed,
   "status/stunned": status_stunned,
+  "status/target-mark": status_target_mark,
   "nature/acid-splash": nature_acid_splash,
+  "nature/bee-swarm": nature_bee_swarm,
   "nature/boulder": nature_boulder,
   "nature/earth-spike": nature_earth_spike,
+  "nature/flower-bloom": nature_flower_bloom,
+  "nature/grass-wave": nature_grass_wave,
   "nature/healing-bloom": nature_healing_bloom,
   "nature/leaf-storm": nature_leaf_storm,
   "nature/poison-cloud": nature_poison_cloud,
@@ -562,15 +667,19 @@ export const effects = {
   "weather/blizzard": weather_blizzard,
   "weather/cherry-blossoms": weather_cherry_blossoms,
   "weather/clouds": weather_clouds,
+  "weather/dust-motes": weather_dust_motes,
   "weather/falling-leaves": weather_falling_leaves,
   "weather/fireflies": weather_fireflies,
   "weather/fog": weather_fog,
   "weather/god-rays": weather_god_rays,
   "weather/rain": weather_rain,
+  "weather/sandstorm": weather_sandstorm,
   "weather/shooting-stars": weather_shooting_stars,
   "weather/snow": weather_snow,
+  "weather/starry-night": weather_starry_night,
   "weather/storm": weather_storm,
   "ui/achievement": ui_achievement,
+  "ui/click-ripple": ui_click_ripple,
   "ui/coin-collect": ui_coin_collect,
   "ui/combo-counter": ui_combo_counter,
   "ui/confetti": ui_confetti,
@@ -581,10 +690,13 @@ export const effects = {
   "ui/health-bar-hit": ui_health_bar_hit,
   "ui/heart-lost": ui_heart_lost,
   "ui/level-up": ui_level_up,
+  "ui/loading-spinner": ui_loading_spinner,
   "ui/quest-complete": ui_quest_complete,
+  "ui/star-rating": ui_star_rating,
   "pickups/chest-open": pickups_chest_open,
   "pickups/coin-spin": pickups_coin_spin,
   "pickups/collect-burst": pickups_collect_burst,
+  "pickups/crown-pickup": pickups_crown_pickup,
   "pickups/crystal-shard": pickups_crystal_shard,
   "pickups/gem-spin": pickups_gem_spin,
   "pickups/heart-pickup": pickups_heart_pickup,
@@ -592,21 +704,28 @@ export const effects = {
   "pickups/loot-beam": pickups_loot_beam,
   "pickups/potion": pickups_potion,
   "pickups/power-star": pickups_power_star,
+  "pickups/ring-spin": pickups_ring_spin,
+  "pickups/scroll-float": pickups_scroll_float,
   "pickups/xp-orb": pickups_xp_orb,
   "transitions/blinds": transitions_blinds,
   "transitions/burn-away": transitions_burn_away,
   "transitions/crt-off": transitions_crt_off,
+  "transitions/curtain-close": transitions_curtain_close,
   "transitions/diamond-wipe": transitions_diamond_wipe,
   "transitions/glitch-wipe": transitions_glitch_wipe,
+  "transitions/ink-wipe": transitions_ink_wipe,
   "transitions/iris": transitions_iris,
   "transitions/pixel-dissolve": transitions_pixel_dissolve,
   "transitions/shatter-wipe": transitions_shatter_wipe,
   "transitions/slash-wipe": transitions_slash_wipe,
+  "transitions/spiral-wipe": transitions_spiral_wipe,
   "transitions/star-iris": transitions_star_iris,
   "critters/bat": critters_bat,
   "critters/bird": critters_bird,
   "critters/butterfly": critters_butterfly,
+  "critters/crab": critters_crab,
   "critters/eyeball": critters_eyeball,
+  "critters/fairy": critters_fairy,
   "critters/fish-school": critters_fish_school,
   "critters/flying-skull": critters_flying_skull,
   "critters/frog": critters_frog,
@@ -614,6 +733,7 @@ export const effects = {
   "critters/jellyfish": critters_jellyfish,
   "critters/slime": critters_slime,
   "critters/snake": critters_snake,
+  "critters/spider": critters_spider,
   "critters/wisp": critters_wisp,
   "slashes/cross-slash": slashes_cross_slash,
   "slashes/fire-slash": slashes_fire_slash,

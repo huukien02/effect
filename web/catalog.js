@@ -974,6 +974,35 @@ export default [
   ]
  },
  {
+  "id": "arcane/glyph-stamp",
+  "cat": "arcane",
+  "name": "Glyph stamp",
+  "desc": "A magic seal drops out of the air and slams flat onto the floor, flaring into a turning circle with rays of light.",
+  "tags": [
+   "arcane",
+   "glyph",
+   "stamp",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   160
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#140a26",
+   "#2b1252",
+   "#481c88",
+   "#6b2cc0",
+   "#9a48ec",
+   "#c684ff",
+   "#ecc8ff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "arcane/magic-circle-cast",
   "cat": "arcane",
   "name": "Magic circle cast",
@@ -1041,6 +1070,35 @@ export default [
   ]
  },
  {
+  "id": "arcane/mana-vortex",
+  "cat": "arcane",
+  "name": "Mana vortex",
+  "desc": "A swirl of violet light spins in the air, spiral arms winding into a white-hot eye as specks are drawn in.",
+  "tags": [
+   "arcane",
+   "mana",
+   "vortex",
+   "loop"
+  ],
+  "size": [
+   120,
+   100
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#140a26",
+   "#2b1252",
+   "#481c88",
+   "#6b2cc0",
+   "#9a48ec",
+   "#c684ff",
+   "#ecc8ff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "arcane/portal",
   "cat": "arcane",
   "name": "Portal",
@@ -1093,6 +1151,35 @@ export default [
   "fps": 30,
   "loop": true,
   "duration": 4,
+  "palette": [
+   "#140a26",
+   "#2b1252",
+   "#481c88",
+   "#6b2cc0",
+   "#9a48ec",
+   "#c684ff",
+   "#ecc8ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "arcane/rune-orbit",
+  "cat": "arcane",
+  "name": "Rune orbit",
+  "desc": "Glowing runes circle the waist on a tilted ring over a turning magic circle, passing in front and behind.",
+  "tags": [
+   "arcane",
+   "rune",
+   "orbit",
+   "loop"
+  ],
+  "size": [
+   130,
+   116
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
   "palette": [
    "#140a26",
    "#2b1252",
@@ -2417,6 +2504,34 @@ export default [
   ]
  },
  {
+  "id": "critters/crab",
+  "cat": "critters",
+  "name": "Crab",
+  "desc": "A little red crab scuttles side to side, legs ticking, snapping its claws and blinking on its stalks.",
+  "tags": [
+   "critters",
+   "crab",
+   "loop"
+  ],
+  "size": [
+   80,
+   50
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#2a0a06",
+   "#5a140c",
+   "#8e2414",
+   "#c83c1c",
+   "#ec6a34",
+   "#ff9a60",
+   "#ffd0a8",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "critters/eyeball",
   "cat": "critters",
   "name": "Eyeball",
@@ -2443,6 +2558,34 @@ export default [
    "#b07078",
    "#dcbcb4",
    "#f4e9de",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "critters/fairy",
+  "cat": "critters",
+  "name": "Fairy",
+  "desc": "A glowing fairy flits round in a figure of eight, wings flickering, shedding a trail of twinkling dust.",
+  "tags": [
+   "critters",
+   "fairy",
+   "loop"
+  ],
+  "size": [
+   110,
+   110
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#0a2a20",
+   "#14503c",
+   "#20806a",
+   "#3cc0a0",
+   "#7af0d0",
+   "#c0fff0",
+   "#f0fffa",
    "#ffffff"
   ]
  },
@@ -2660,6 +2803,34 @@ export default [
    "#5cb848",
    "#a8e070",
    "#e8ffc0"
+  ]
+ },
+ {
+  "id": "critters/spider",
+  "cat": "critters",
+  "name": "Spider",
+  "desc": "A spider hangs on a silk thread, bobbing up and down and swaying, legs twitching, a red mark on its back.",
+  "tags": [
+   "critters",
+   "spider",
+   "loop"
+  ],
+  "size": [
+   90,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#14101c",
+   "#2c2640",
+   "#48406a",
+   "#6c6496",
+   "#988ec4",
+   "#c4bce4",
+   "#ece8fa",
+   "#ffffff"
   ]
  },
  {
@@ -3016,6 +3187,35 @@ export default [
   ]
  },
  {
+  "id": "explosions/chain-explosion",
+  "cat": "explosions",
+  "name": "Chain explosion",
+  "desc": "Five blasts go off one after another along the floor, each bigger than the last, throwing rocks and smoke.",
+  "tags": [
+   "explosions",
+   "chain",
+   "explosion",
+   "one-shot"
+  ],
+  "size": [
+   304,
+   166
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.6,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ]
+ },
+ {
   "id": "explosions/dirt-explosion",
   "cat": "explosions",
   "name": "Dirt explosion",
@@ -3103,6 +3303,34 @@ export default [
    "#f0a830",
    "#ffd860",
    "#fff2b0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "explosions/flashbang",
+  "cat": "explosions",
+  "name": "Flashbang",
+  "desc": "A canister bounces in, then a blinding white flash, ringing shock rings and a slow roll of smoke.",
+  "tags": [
+   "explosions",
+   "flashbang",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   206
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.9,
+  "palette": [
+   "#1e2430",
+   "#3a4352",
+   "#5e6a7c",
+   "#8a96a8",
+   "#b8c2d0",
+   "#dde4ec",
+   "#f4f8fc",
    "#ffffff"
   ]
  },
@@ -3229,6 +3457,35 @@ export default [
    "#7cc0ff",
    "#c8ecff",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "explosions/ring-blast",
+  "cat": "explosions",
+  "name": "Ring blast",
+  "desc": "A blast throws a ring of fire out over the floor, flames running along its edge as it widens.",
+  "tags": [
+   "explosions",
+   "ring",
+   "blast",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   158
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
   ]
  },
  {
@@ -3393,6 +3650,35 @@ export default [
   ]
  },
  {
+  "id": "fire/ember-swirl",
+  "cat": "fire",
+  "name": "Ember swirl",
+  "desc": "Embers spiral up out of a small fire in a slow column, sweeping round in front and behind.",
+  "tags": [
+   "fire",
+   "ember",
+   "swirl",
+   "loop"
+  ],
+  "size": [
+   110,
+   150
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ]
+ },
+ {
   "id": "fire/fire-breath",
   "cat": "fire",
   "name": "Fire breath",
@@ -3488,6 +3774,34 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "fire/fire-wall",
+  "cat": "fire",
+  "name": "Fire wall",
+  "desc": "A line of fire races along the floor and stands up into a roaring wall, then sinks back to embers.",
+  "tags": [
+   "fire",
+   "wall",
+   "one-shot"
+  ],
+  "size": [
+   250,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.6,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
   ]
  },
  {
@@ -3617,6 +3931,35 @@ export default [
    "#ffe26b",
    "#fff3a6",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "fire/phoenix-rise",
+  "cat": "fire",
+  "name": "Phoenix rise",
+  "desc": "A flame bursts from the floor and a firebird climbs out of it, beating burning wings, then scatters into embers.",
+  "tags": [
+   "fire",
+   "phoenix",
+   "rise",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   200
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
   ]
  },
  {
@@ -3911,6 +4254,35 @@ export default [
   ]
  },
  {
+  "id": "holy/angel-wings",
+  "cat": "holy",
+  "name": "Angel wings",
+  "desc": "A pair of feathered wings of light spread behind the body and beat slowly, shedding glowing feathers.",
+  "tags": [
+   "holy",
+   "angel",
+   "wings",
+   "loop"
+  ],
+  "size": [
+   180,
+   130
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#2a1c08",
+   "#5a3e10",
+   "#9a6c18",
+   "#d8a428",
+   "#ffd84a",
+   "#fff09a",
+   "#fffbe6",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "holy/blessing",
   "cat": "holy",
   "name": "Blessing",
@@ -4102,6 +4474,34 @@ export default [
   ]
  },
  {
+  "id": "holy/holy-cross",
+  "cat": "holy",
+  "name": "Holy cross",
+  "desc": "A cross of light draws itself in the air with spinning rays behind it, shines, and breaks into motes.",
+  "tags": [
+   "holy",
+   "cross",
+   "one-shot"
+  ],
+  "size": [
+   140,
+   170
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#2a1c08",
+   "#5a3e10",
+   "#9a6c18",
+   "#d8a428",
+   "#ffd84a",
+   "#fff09a",
+   "#fffbe6",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "holy/holy-pillar",
   "cat": "holy",
   "name": "Holy pillar",
@@ -4131,6 +4531,35 @@ export default [
    "#ffd25e",
    "#fff0a0",
    "#fffbe0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "holy/light-rain",
+  "cat": "holy",
+  "name": "Light rain",
+  "desc": "Spears of golden light come down one after another and strike the floor in bursts of motes.",
+  "tags": [
+   "holy",
+   "light",
+   "rain",
+   "one-shot"
+  ],
+  "size": [
+   218,
+   224
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.9,
+  "palette": [
+   "#2a1c08",
+   "#5a3e10",
+   "#9a6c18",
+   "#d8a428",
+   "#ffd84a",
+   "#fff09a",
+   "#fffbe6",
    "#ffffff"
   ]
  },
@@ -4358,6 +4787,34 @@ export default [
   ]
  },
  {
+  "id": "ice/hailstorm",
+  "cat": "ice",
+  "name": "Hailstorm",
+  "desc": "Hailstones pelt down at a slant under a cold glow, bounce off the floor in puffs of frost and melt away.",
+  "tags": [
+   "ice",
+   "hailstorm",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   180
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 3.2,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "ice/ice-crystal",
   "cat": "ice",
   "name": "Ice crystal",
@@ -4422,6 +4879,34 @@ export default [
   ]
  },
  {
+  "id": "ice/ice-orb",
+  "cat": "ice",
+  "name": "Ice orb",
+  "desc": "A faceted ball of ice hangs and turns, snowflakes circling it and cold mist pooling on the floor.",
+  "tags": [
+   "ice",
+   "orb",
+   "loop"
+  ],
+  "size": [
+   110,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "ice/ice-shatter",
   "cat": "ice",
   "name": "Ice shatter",
@@ -4482,6 +4967,34 @@ export default [
    "#62c8f4",
    "#a6ecff",
    "#dcfbff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "ice/ice-wall",
+  "cat": "ice",
+  "name": "Ice wall",
+  "desc": "A wall of ice crystals grows along the floor from left to right, glints, then shatters into falling shards.",
+  "tags": [
+   "ice",
+   "wall",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.6,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
    "#ffffff"
   ]
  },
@@ -4641,6 +5154,64 @@ export default [
    "#ff7a2a",
    "#ffc23d",
    "#fff09a",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "impacts/flame-hit",
+  "cat": "impacts",
+  "name": "Flame hit",
+  "desc": "A burning blow: a white pop, a hot arc and a spray of flame and embers thrown forward.",
+  "tags": [
+   "impacts",
+   "flame",
+   "hit",
+   "one-shot"
+  ],
+  "size": [
+   150,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.8,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ]
+ },
+ {
+  "id": "impacts/frost-hit",
+  "cat": "impacts",
+  "name": "Frost hit",
+  "desc": "An icy blow: spikes of ice snap out from the point of impact, shards and frost spray forward.",
+  "tags": [
+   "impacts",
+   "frost",
+   "hit",
+   "one-shot"
+  ],
+  "size": [
+   140,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.8,
+  "palette": [
+   "#0c1430",
+   "#162c5c",
+   "#1f4f94",
+   "#2f7fcc",
+   "#58b4ec",
+   "#9bdcff",
+   "#d8f4ff",
    "#ffffff"
   ]
  },
@@ -4827,6 +5398,34 @@ export default [
    "#e8b030",
    "#ffe066",
    "#fff6c4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "impacts/punch-impact",
+  "cat": "impacts",
+  "name": "Punch impact",
+  "desc": "A heavy punch lands: speed lines burst outward round a white star, with a ring snapping out behind them.",
+  "tags": [
+   "impacts",
+   "punch",
+   "impact",
+   "one-shot"
+  ],
+  "size": [
+   130,
+   120
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.7,
+  "palette": [
+   "#24160a",
+   "#5e3a0c",
+   "#a8680f",
+   "#e8a218",
+   "#ffd23c",
+   "#fff08a",
    "#ffffff"
   ]
  },
@@ -5116,6 +5715,34 @@ export default [
   ]
  },
  {
+  "id": "lightning/arc-ring",
+  "cat": "lightning",
+  "name": "Arc ring",
+  "desc": "A ring on the floor crackles with arcs that leap between points on its rim, sparks spitting up.",
+  "tags": [
+   "lightning",
+   "arc",
+   "ring",
+   "loop"
+  ],
+  "size": [
+   130,
+   70
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.2,
+  "palette": [
+   "#0a0f2e",
+   "#172a78",
+   "#2550d0",
+   "#3f8cff",
+   "#7cc8ff",
+   "#c8f0ff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "lightning/ball-lightning",
   "cat": "lightning",
   "name": "Ball lightning",
@@ -5244,6 +5871,33 @@ export default [
   ]
  },
  {
+  "id": "lightning/lightning-rain",
+  "cat": "lightning",
+  "name": "Lightning rain",
+  "desc": "A storm overhead sends bolt after bolt into the floor, each leaving a flash, sparks and a scorch mark.",
+  "tags": [
+   "lightning",
+   "rain",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   200
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#0a0f2e",
+   "#172a78",
+   "#2550d0",
+   "#3f8cff",
+   "#7cc8ff",
+   "#c8f0ff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "lightning/lightning-strike",
   "cat": "lightning",
   "name": "Lightning strike",
@@ -5336,6 +5990,34 @@ export default [
    "#58a6ff",
    "#9ed8ff",
    "#e4f6ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "lightning/spark-shower",
+  "cat": "lightning",
+  "name": "Spark shower",
+  "desc": "A welding point spits a steady fountain of white-hot sparks that arc down and skip along the floor.",
+  "tags": [
+   "lightning",
+   "spark",
+   "shower",
+   "loop"
+  ],
+  "size": [
+   100,
+   110
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.2,
+  "palette": [
+   "#24160a",
+   "#5e3a0c",
+   "#a8680f",
+   "#e8a218",
+   "#ffd23c",
+   "#fff08a",
    "#ffffff"
   ]
  },
@@ -5463,6 +6145,35 @@ export default [
    "#58a6ff",
    "#9ed8ff",
    "#e4f6ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "melee/blade-wave",
+  "cat": "melee",
+  "name": "Blade wave",
+  "desc": "A standing crescent of energy tears along the floor to the right, ripping up rocks and dust as it goes.",
+  "tags": [
+   "melee",
+   "blade",
+   "wave",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#1a0516",
+   "#3d0a33",
+   "#701560",
+   "#b0228f",
+   "#f53cd1",
+   "#ff86e6",
+   "#ffd2f6",
    "#ffffff"
   ]
  },
@@ -5635,6 +6346,35 @@ export default [
   ]
  },
  {
+  "id": "melee/katana-draw",
+  "cat": "melee",
+  "name": "Katana draw",
+  "desc": "A single lightning-fast cut draws a hair-thin line through the air; a beat later it bursts into a star of cuts.",
+  "tags": [
+   "melee",
+   "katana",
+   "draw",
+   "one-shot"
+  ],
+  "size": [
+   220,
+   130
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.4,
+  "palette": [
+   "#0c1424",
+   "#1a2a48",
+   "#2e4a7a",
+   "#4c74b0",
+   "#7aa4dc",
+   "#b0d0f4",
+   "#e4f2ff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "melee/scythe-reap",
   "cat": "melee",
   "name": "Scythe reap",
@@ -5730,6 +6470,35 @@ export default [
    "#48b8ec",
    "#9fe2ff",
    "#e2f7ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "melee/sword-dance",
+  "cat": "melee",
+  "name": "Sword dance",
+  "desc": "Six golden cuts spin round in a blur, one after another, and finish in a ring of light.",
+  "tags": [
+   "melee",
+   "sword",
+   "dance",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   160
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.5,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
    "#ffffff"
   ]
  },
@@ -6152,6 +6921,35 @@ export default [
   ]
  },
  {
+  "id": "nature/bee-swarm",
+  "cat": "nature",
+  "name": "Bee swarm",
+  "desc": "A handful of bees buzz round in looping paths, wings flickering, leaving dotted trails.",
+  "tags": [
+   "nature",
+   "bee",
+   "swarm",
+   "loop"
+  ],
+  "size": [
+   130,
+   110
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#1a1208",
+   "#3a2a10",
+   "#806010",
+   "#e0a820",
+   "#ffd040",
+   "#ffe880",
+   "#fff6d0",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "nature/boulder",
   "cat": "nature",
   "name": "Boulder",
@@ -6213,6 +7011,64 @@ export default [
    "#8f6e52",
    "#b8966e",
    "#e6d0a8"
+  ]
+ },
+ {
+  "id": "nature/flower-bloom",
+  "cat": "nature",
+  "name": "Flower bloom",
+  "desc": "Stems sprout from the floor and open into flowers of every color with a glint of pollen, then drop their petals.",
+  "tags": [
+   "nature",
+   "flower",
+   "bloom",
+   "one-shot"
+  ],
+  "size": [
+   180,
+   90
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#0c1a0e",
+   "#163418",
+   "#225224",
+   "#357530",
+   "#4f9a3a",
+   "#7cc048",
+   "#b4e070",
+   "#e4ffb0"
+  ]
+ },
+ {
+  "id": "nature/grass-wave",
+  "cat": "nature",
+  "name": "Grass wave",
+  "desc": "A patch of tall grass sways as gusts of wind roll across it, with specks of pollen drifting over the tips.",
+  "tags": [
+   "nature",
+   "grass",
+   "wave",
+   "loop"
+  ],
+  "size": [
+   204,
+   60
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#0c1a0e",
+   "#163418",
+   "#225224",
+   "#357530",
+   "#4f9a3a",
+   "#7cc048",
+   "#b4e070",
+   "#e4ffb0"
   ]
  },
  {
@@ -6632,6 +7488,35 @@ export default [
   ]
  },
  {
+  "id": "pickups/crown-pickup",
+  "cat": "pickups",
+  "name": "Crown",
+  "desc": "A golden crown set with three gems bobs in the air while a shine sweeps across it.",
+  "tags": [
+   "pickups",
+   "crown",
+   "pickup",
+   "loop"
+  ],
+  "size": [
+   60,
+   60
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "pickups/crystal-shard",
   "cat": "pickups",
   "name": "Crystal shard",
@@ -6844,6 +7729,64 @@ export default [
    "#ffc626",
    "#ffe866",
    "#fff8c4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "pickups/ring-spin",
+  "cat": "pickups",
+  "name": "Ring spin",
+  "desc": "A gold ring set with a red gem spins and bobs over its shadow, flashing a glint each turn.",
+  "tags": [
+   "pickups",
+   "ring",
+   "spin",
+   "loop"
+  ],
+  "size": [
+   50,
+   60
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "pickups/scroll-float",
+  "cat": "pickups",
+  "name": "Scroll",
+  "desc": "A rolled parchment scroll with a red wax seal floats and tilts, sparkles rising off it.",
+  "tags": [
+   "pickups",
+   "scroll",
+   "float",
+   "loop"
+  ],
+  "size": [
+   60,
+   60
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#2a1a0c",
+   "#5a3a1c",
+   "#8a6234",
+   "#b88e58",
+   "#dcc08c",
+   "#f0dcb0",
+   "#fff4dc",
    "#ffffff"
   ]
  },
@@ -7129,6 +8072,33 @@ export default [
   ]
  },
  {
+  "id": "projectiles/boomerang",
+  "cat": "projectiles",
+  "name": "Boomerang",
+  "desc": "A boomerang whirls out in a wide loop, leaving a dotted trail, and comes back to the thrower's hand.",
+  "tags": [
+   "projectiles",
+   "boomerang",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#160c06",
+   "#2e1a0c",
+   "#4a2c14",
+   "#6a421e",
+   "#8e5c2c",
+   "#b47c40",
+   "#d8a464"
+  ]
+ },
+ {
   "id": "projectiles/bullet-tracer",
   "cat": "projectiles",
   "name": "Bullet tracer",
@@ -7222,6 +8192,35 @@ export default [
    "#7cc8ff",
    "#c8f0ff",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "projectiles/fire-arrow",
+  "cat": "projectiles",
+  "name": "Fire arrow",
+  "desc": "An arrow with a burning head arcs to the right trailing flame and embers, and bursts into fire where it lands.",
+  "tags": [
+   "projectiles",
+   "fire",
+   "arrow",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   90
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1,
+  "palette": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#cc3a1a",
+   "#f2701f",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
   ]
  },
  {
@@ -7522,6 +8521,92 @@ export default [
   ]
  },
  {
+  "id": "projectiles/shuriken",
+  "cat": "projectiles",
+  "name": "Shuriken",
+  "desc": "A throwing star spins across with a blur of rings and thunks into the target with a spark.",
+  "tags": [
+   "projectiles",
+   "shuriken",
+   "one-shot"
+  ],
+  "size": [
+   250,
+   80
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.9,
+  "palette": [
+   "#0c0e14",
+   "#1c2230",
+   "#2e3648",
+   "#4a5468",
+   "#6e7a90",
+   "#9aa6ba",
+   "#d0d8e6",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "scifi/beam-saber",
+  "cat": "scifi",
+  "name": "Beam saber",
+  "desc": "A plasma blade hums out of its hilt, cuts one fast arc that leaves a trail of light, and shuts off.",
+  "tags": [
+   "scifi",
+   "beam",
+   "saber",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.3,
+  "palette": [
+   "#1a0516",
+   "#3d0a33",
+   "#701560",
+   "#b0228f",
+   "#f53cd1",
+   "#ff86e6",
+   "#ffd2f6",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "scifi/data-stream",
+  "cat": "scifi",
+  "name": "Data stream",
+  "desc": "Columns of glowing digits rain down over a projector disc, each column at its own speed.",
+  "tags": [
+   "scifi",
+   "data",
+   "stream",
+   "loop"
+  ],
+  "size": [
+   100,
+   124
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#020a04",
+   "#05200c",
+   "#0a3c16",
+   "#106624",
+   "#1a9a34",
+   "#3cd650",
+   "#a4ffa8",
+   "#e8ffe8"
+  ]
+ },
+ {
   "id": "scifi/emp-blast",
   "cat": "scifi",
   "name": "EMP blast",
@@ -7618,6 +8703,35 @@ export default [
    "#36b9ee",
    "#8ae8ff",
    "#d4fbff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "scifi/hex-shield",
+  "cat": "scifi",
+  "name": "Hex shield",
+  "desc": "A dome of hexagonal cells stands over the floor; a pulse runs out through it and lights the cells as it passes.",
+  "tags": [
+   "scifi",
+   "hex",
+   "shield",
+   "loop"
+  ],
+  "size": [
+   130,
+   140
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#041418",
+   "#08303a",
+   "#0c5260",
+   "#108088",
+   "#18b4b0",
+   "#4ce8d8",
+   "#b4fff0",
    "#ffffff"
   ]
  },
@@ -7982,6 +9096,35 @@ export default [
   ]
  },
  {
+  "id": "shadow/dark-thorns",
+  "cat": "shadow",
+  "name": "Dark thorns",
+  "desc": "Barbed black thorns stab up out of the floor in a wave from the middle outward, rimmed in violet, then crumble to smoke.",
+  "tags": [
+   "shadow",
+   "dark",
+   "thorns",
+   "one-shot"
+  ],
+  "size": [
+   230,
+   134
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#050308",
+   "#0f0a18",
+   "#1c1230",
+   "#2c1a4a",
+   "#432468",
+   "#5e3290",
+   "#8048b8",
+   "#a970e0"
+  ]
+ },
+ {
   "id": "shadow/eclipse",
   "cat": "shadow",
   "name": "Eclipse",
@@ -8144,6 +9287,64 @@ export default [
    "#45c4a0",
    "#9af0c8",
    "#e8fff4"
+  ]
+ },
+ {
+  "id": "shadow/nightmare-eye",
+  "cat": "shadow",
+  "name": "Nightmare eye",
+  "desc": "A slit tears open in the air and a huge eye opens inside it, looks around, blinks, and closes into smoke.",
+  "tags": [
+   "shadow",
+   "nightmare",
+   "eye",
+   "one-shot"
+  ],
+  "size": [
+   160,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.4,
+  "palette": [
+   "#050308",
+   "#0f0a18",
+   "#1c1230",
+   "#2c1a4a",
+   "#432468",
+   "#5e3290",
+   "#8048b8",
+   "#a970e0"
+  ]
+ },
+ {
+  "id": "shadow/raven-burst",
+  "cat": "shadow",
+  "name": "Raven burst",
+  "desc": "Black smoke bursts open and a flock of ravens flaps out of it in every direction, scattering feathers.",
+  "tags": [
+   "shadow",
+   "raven",
+   "burst",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#050308",
+   "#0f0a18",
+   "#1c1230",
+   "#2c1a4a",
+   "#432468",
+   "#5e3290",
+   "#8048b8",
+   "#a970e0"
   ]
  },
  {
@@ -8856,6 +10057,35 @@ export default [
   ]
  },
  {
+  "id": "spawn/pixel-gather",
+  "cat": "spawn",
+  "name": "Pixel gather",
+  "desc": "Specks of light fly in from all round and pack into a glowing figure, which flashes and lifts away as light.",
+  "tags": [
+   "spawn",
+   "pixel",
+   "gather",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   150
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.8,
+  "palette": [
+   "#041418",
+   "#08303a",
+   "#0c5260",
+   "#108088",
+   "#18b4b0",
+   "#4ce8d8",
+   "#b4fff0",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "spawn/poof",
   "cat": "spawn",
   "name": "Poof",
@@ -9012,6 +10242,64 @@ export default [
    "#f06a1e",
    "#ffae3a",
    "#ffe08a",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "spawn/tombstone-rise",
+  "cat": "spawn",
+  "name": "Tombstone rise",
+  "desc": "The ground shakes, a tombstone pushes up out of the dirt with a ghostly green breath, then sinks back down.",
+  "tags": [
+   "spawn",
+   "tombstone",
+   "rise",
+   "one-shot"
+  ],
+  "size": [
+   110,
+   110
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#0e0e12",
+   "#1c1c24",
+   "#2c2c38",
+   "#42424f",
+   "#5c5c6b",
+   "#7d7d8c",
+   "#a4a4b2",
+   "#d0d0da"
+  ]
+ },
+ {
+  "id": "spawn/warp-rings",
+  "cat": "spawn",
+  "name": "Warp rings",
+  "desc": "Rings of light stack up from the floor round a column of light, then drop and collapse in a flash.",
+  "tags": [
+   "spawn",
+   "warp",
+   "rings",
+   "one-shot"
+  ],
+  "size": [
+   110,
+   146
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.6,
+  "palette": [
+   "#140a26",
+   "#2b1252",
+   "#481c88",
+   "#6b2cc0",
+   "#9a48ec",
+   "#c684ff",
+   "#ecc8ff",
    "#ffffff"
   ]
  },
@@ -9233,6 +10521,61 @@ export default [
   ]
  },
  {
+  "id": "status/regen",
+  "cat": "status",
+  "name": "Regeneration",
+  "desc": "Green crosses float up around the body while a soft ring pulses at the feet: health ticking back.",
+  "tags": [
+   "status",
+   "regen",
+   "loop"
+  ],
+  "size": [
+   60,
+   80
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#08201a",
+   "#0f3f2c",
+   "#17663e",
+   "#24924e",
+   "#3ec466",
+   "#7ee88a",
+   "#c8ffc4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "status/silenced",
+  "cat": "status",
+  "name": "Silenced",
+  "desc": "A speech bubble with a red ban sign over it hangs above the head and twitches: no spells.",
+  "tags": [
+   "status",
+   "silenced",
+   "loop"
+  ],
+  "size": [
+   60,
+   64
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2,
+  "palette": [
+   "#1a1a24",
+   "#34344a",
+   "#5a5a74",
+   "#8a8aa4",
+   "#b8b8cc",
+   "#e4e4ee",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "status/sleep",
   "cat": "status",
   "name": "Sleep",
@@ -9321,6 +10664,35 @@ export default [
    "#f5c030",
    "#ffe36e",
    "#fff6c8",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "status/target-mark",
+  "cat": "status",
+  "name": "Target mark",
+  "desc": "A red reticle locks over the target, its brackets turning and pinching in and out round a pulsing dot.",
+  "tags": [
+   "status",
+   "target",
+   "mark",
+   "loop"
+  ],
+  "size": [
+   70,
+   70
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.6,
+  "palette": [
+   "#2a0408",
+   "#5a0a14",
+   "#a01424",
+   "#e02838",
+   "#ff5a5a",
+   "#ff9a90",
+   "#ffd8d0",
    "#ffffff"
   ]
  },
@@ -9424,6 +10796,35 @@ export default [
   ]
  },
  {
+  "id": "transitions/curtain-close",
+  "cat": "transitions",
+  "name": "Curtain close",
+  "desc": "Red stage curtains sweep in from both sides under a gold-trimmed valance, meet, and draw back open.",
+  "tags": [
+   "transitions",
+   "curtain",
+   "close",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#1a0206",
+   "#3a0610",
+   "#64101c",
+   "#8e1a28",
+   "#b82a36",
+   "#d84a4a",
+   "#f07a6a",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "transitions/diamond-wipe",
   "cat": "transitions",
   "name": "Diamond wipe",
@@ -9485,6 +10886,35 @@ export default [
    "#18b4b0",
    "#4ce8d8",
    "#b4fff0",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "transitions/ink-wipe",
+  "cat": "transitions",
+  "name": "Ink wipe",
+  "desc": "Blots of ink splash across the screen and spread until it is black, then shrink away again.",
+  "tags": [
+   "transitions",
+   "ink",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2.2,
+  "palette": [
+   "#07060c",
+   "#14121e",
+   "#22203a",
+   "#3a3660",
+   "#5a5690",
+   "#8a86c0",
+   "#c4c0ec",
    "#ffffff"
   ]
  },
@@ -9619,6 +11049,35 @@ export default [
   ]
  },
  {
+  "id": "transitions/spiral-wipe",
+  "cat": "transitions",
+  "name": "Spiral wipe",
+  "desc": "Darkness winds in from the edges in a spiral with a glowing rim, closes on the middle, then unwinds back out.",
+  "tags": [
+   "transitions",
+   "spiral",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#0b0a14",
+   "#1a1630",
+   "#2e2856",
+   "#4a3f8a",
+   "#7a6ad0",
+   "#b0a4ff",
+   "#e0dcff",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "transitions/star-iris",
   "cat": "transitions",
   "name": "Star iris",
@@ -9679,6 +11138,35 @@ export default [
    "#f5b92c",
    "#ffde5e",
    "#fff4bc",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "ui/click-ripple",
+  "cat": "ui",
+  "name": "Click ripple",
+  "desc": "A tap marker: a bright dot, four ticks flicking out and rings rippling away.",
+  "tags": [
+   "ui",
+   "click",
+   "ripple",
+   "one-shot"
+  ],
+  "size": [
+   80,
+   80
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 0.8,
+  "palette": [
+   "#041418",
+   "#08303a",
+   "#0c5260",
+   "#108088",
+   "#18b4b0",
+   "#4ce8d8",
+   "#b4fff0",
    "#ffffff"
   ]
  },
@@ -9995,6 +11483,35 @@ export default [
   ]
  },
  {
+  "id": "ui/loading-spinner",
+  "cat": "ui",
+  "name": "Loading spinner",
+  "desc": "A ring of dots with a bright head that chases round, the tail fading behind it.",
+  "tags": [
+   "ui",
+   "loading",
+   "spinner",
+   "loop"
+  ],
+  "size": [
+   60,
+   60
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 1.2,
+  "palette": [
+   "#041418",
+   "#08303a",
+   "#0c5260",
+   "#108088",
+   "#18b4b0",
+   "#4ce8d8",
+   "#b4fff0",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "ui/quest-complete",
   "cat": "ui",
   "name": "Quest complete",
@@ -10022,6 +11539,93 @@ export default [
    "#f5b92c",
    "#ffde5e",
    "#fff4bc",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "ui/star-rating",
+  "cat": "ui",
+  "name": "Star rating",
+  "desc": "Three empty star slots fill one by one with a pop and a burst, the middle star biggest.",
+  "tags": [
+   "ui",
+   "star",
+   "rating",
+   "one-shot"
+  ],
+  "size": [
+   150,
+   70
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 2,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "water/aqua-slash",
+  "cat": "water",
+  "name": "Aqua slash",
+  "desc": "A crescent of water cuts the air and sheds a rain of drops all along its arc.",
+  "tags": [
+   "water",
+   "aqua",
+   "slash",
+   "one-shot"
+  ],
+  "size": [
+   170,
+   140
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.3,
+  "palette": [
+   "#081830",
+   "#0e2e5a",
+   "#14508c",
+   "#1c76bc",
+   "#36a2e0",
+   "#78ccf4",
+   "#c4ecff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "water/bubble-shield",
+  "cat": "water",
+  "name": "Bubble shield",
+  "desc": "A sphere of water wraps round where a fighter stands: light ripples through it and bubbles drift up inside.",
+  "tags": [
+   "water",
+   "bubble",
+   "shield",
+   "loop"
+  ],
+  "size": [
+   120,
+   138
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 2.4,
+  "palette": [
+   "#081830",
+   "#0e2e5a",
+   "#14508c",
+   "#1c76bc",
+   "#36a2e0",
+   "#78ccf4",
+   "#c4ecff",
    "#ffffff"
   ]
  },
@@ -10244,6 +11848,34 @@ export default [
    "#45a9e3",
    "#86d3f5",
    "#cdf1ff",
+   "#ffffff"
+  ]
+ },
+ {
+  "id": "water/water-bullet",
+  "cat": "water",
+  "name": "Water bullet",
+  "desc": "A wobbling ball of water shoots to the right trailing spray and bursts into a splash of drops.",
+  "tags": [
+   "water",
+   "bullet",
+   "one-shot"
+  ],
+  "size": [
+   256,
+   100
+  ],
+  "fps": 30,
+  "loop": false,
+  "duration": 1.4,
+  "palette": [
+   "#081830",
+   "#0e2e5a",
+   "#14508c",
+   "#1c76bc",
+   "#36a2e0",
+   "#78ccf4",
+   "#c4ecff",
    "#ffffff"
   ]
  },
@@ -10535,6 +12167,35 @@ export default [
   ]
  },
  {
+  "id": "weather/dust-motes",
+  "cat": "weather",
+  "name": "Dust motes",
+  "desc": "A warm shaft of sunlight slants down, and dust drifting through it catches the light and glints.",
+  "tags": [
+   "weather",
+   "dust",
+   "motes",
+   "loop"
+  ],
+  "size": [
+   160,
+   140
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 4,
+  "palette": [
+   "#1e1206",
+   "#4a2c08",
+   "#86520c",
+   "#c48412",
+   "#f0b424",
+   "#ffe066",
+   "#fff6c4",
+   "#ffffff"
+  ]
+ },
+ {
   "id": "weather/falling-leaves",
   "cat": "weather",
   "name": "Falling leaves",
@@ -10691,6 +12352,33 @@ export default [
   ]
  },
  {
+  "id": "weather/sandstorm",
+  "cat": "weather",
+  "name": "Sandstorm",
+  "desc": "Banks of dust roll across from the left with streaks of sand whipping through them.",
+  "tags": [
+   "weather",
+   "sandstorm",
+   "loop"
+  ],
+  "size": [
+   240,
+   120
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 3,
+  "palette": [
+   "#1c1610",
+   "#33281c",
+   "#4f3f2c",
+   "#6e5a40",
+   "#927a58",
+   "#b89f78",
+   "#dcc8a2"
+  ]
+ },
+ {
   "id": "weather/shooting-stars",
   "cat": "weather",
   "name": "Shooting stars",
@@ -10750,6 +12438,33 @@ export default [
    "#93abd6",
    "#cfe0fa",
    "#ffffff"
+  ]
+ },
+ {
+  "id": "weather/starry-night",
+  "cat": "weather",
+  "name": "Starry night",
+  "desc": "A night sky of twinkling stars with a faint milky band, a crescent moon, and one shooting star per loop.",
+  "tags": [
+   "weather",
+   "starry",
+   "night",
+   "loop"
+  ],
+  "size": [
+   240,
+   130
+  ],
+  "fps": 30,
+  "loop": true,
+  "duration": 4,
+  "palette": [
+   "#07060d",
+   "#0c0a18",
+   "#131026",
+   "#1b1734",
+   "#241f44",
+   "#2f2956"
   ]
  },
  {

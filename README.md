@@ -4,7 +4,7 @@
 
 # pixelfx.
 
-**<!-- count -->367<!-- /count --> pixel art effects and animations, every one a small piece of code.** Fire,
+**<!-- count -->427<!-- /count --> pixel art effects and animations, every one a small piece of code.** Fire,
 explosions, magic, weather, UI, pickups, critters and more. Play them live, recolor and mirror them, drop them into
 a browser game, or export sprite sheets for any engine. Plus a Claude Code skill that makes new ones the way a
 picky pixel artist would: draft, render, look, refine.
@@ -31,26 +31,26 @@ the idea at library scale, with a skill to keep going.
 | category | effects | some of them |
 |---|---|---|
 | **moves** | 12 | arrow shot, dash strike, earth stomp, fireball throw, ground pound, holy smite… |
-| **fire** | 12 | brazier, campfire, candle, fire breath, fire ring, fire tornado… |
-| **explosions** | 12 | barrel explosion, big explosion, cartoon pow, dirt explosion, firework burst, firework rocket… |
-| **water** | 12 | bubbles, drip, fountain, geyser, rain splash, ripples… |
-| **ice** | 10 | blizzard vortex, freeze, frost breath, frost nova, ice crystal, ice lance… |
-| **lightning** | 11 | ball lightning, chain lightning, charge up, electrified, lightning strike, plasma ball… |
-| **sci-fi** | 12 | emp blast, energy core, force field, glitch, hologram, jetpack… |
-| **melee** | 12 | claw swipe, dagger flurry, double slash, hammer smash, heavy cleave, scythe reap… |
-| **impacts** | 11 | blunt hit, bullet impact, critical hit, ground slam, heavy landing, hit flash… |
-| **projectiles** | 13 | arrow, bullet tracer, cannon shot, energy disc, signal flare, homing missile… |
-| **spawn & death** | 10 | coin drop, disintegrate, dissolve burn, egg hatch, poof, respawn beam… |
-| **arcane** | 12 | arcane beam, arcane missiles, arcane orb, blink in, blink out, magic circle cast… |
-| **holy** | 10 | blessing, divine shield, feather burst, halo, heal, healing ring… |
-| **shadow** | 12 | black hole, curse, dark explosion, eclipse, grasping hands, hex sigil… |
-| **status** | 13 | bleeding, burning, charmed, confused, cursed, frozen… |
-| **nature** | 13 | acid splash, boulder, earth spike, healing bloom, leaf storm, poison cloud… |
-| **weather** | 12 | aurora, blizzard, cherry blossoms, clouds, falling leaves, fireflies… |
-| **ui** | 12 | achievement, coin collect, combo counter, confetti, countdown, crit number… |
-| **pickups** | 11 | chest open, coin spin, collect burst, crystal shard, gem spin, heart pickup… |
-| **transitions** | 10 | blinds, burn away, crt off, diamond wipe, glitch wipe, iris… |
-| **critters** | 12 | bat, bird, butterfly, eyeball, fish school, flying skull… |
+| **fire** | 15 | brazier, campfire, candle, ember swirl, fire breath, fire ring… |
+| **explosions** | 15 | barrel explosion, big explosion, cartoon pow, chain explosion, dirt explosion, firework burst… |
+| **water** | 15 | aqua slash, bubble shield, bubbles, drip, fountain, geyser… |
+| **ice** | 13 | blizzard vortex, freeze, frost breath, frost nova, hailstorm, ice crystal… |
+| **lightning** | 14 | arc ring, ball lightning, chain lightning, charge up, electrified, lightning rain… |
+| **sci-fi** | 15 | beam saber, data stream, emp blast, energy core, force field, glitch… |
+| **melee** | 15 | blade wave, claw swipe, dagger flurry, double slash, hammer smash, heavy cleave… |
+| **impacts** | 14 | blunt hit, bullet impact, critical hit, flame hit, frost hit, ground slam… |
+| **projectiles** | 16 | arrow, boomerang, bullet tracer, cannon shot, energy disc, fire arrow… |
+| **spawn & death** | 13 | coin drop, disintegrate, dissolve burn, egg hatch, pixel gather, poof… |
+| **arcane** | 15 | arcane beam, arcane missiles, arcane orb, blink in, blink out, glyph stamp… |
+| **holy** | 13 | angel wings, blessing, divine shield, feather burst, halo, heal… |
+| **shadow** | 15 | black hole, curse, dark explosion, dark thorns, eclipse, grasping hands… |
+| **status** | 16 | bleeding, burning, charmed, confused, cursed, frozen… |
+| **nature** | 16 | acid splash, bee swarm, boulder, earth spike, flower bloom, grass wave… |
+| **weather** | 15 | aurora, blizzard, cherry blossoms, clouds, dust motes, falling leaves… |
+| **ui** | 15 | achievement, click ripple, coin collect, combo counter, confetti, countdown… |
+| **pickups** | 14 | chest open, coin spin, collect burst, crown, crystal shard, gem spin… |
+| **transitions** | 13 | blinds, burn away, crt off, curtain close, diamond wipe, glitch wipe… |
+| **critters** | 15 | bat, bird, butterfly, crab, eyeball, fairy… |
 | **elemental slashes** | 8 | cross slash, fire slash, ice slash, moon slash, shadow slash, thunder slash… |
 | **earth** | 8 | amber crystals, boulder drop, fissure, mud splash, rock burst, rock shield… |
 | **lava** | 8 | fire geyser, lava bomb, lava eruption, lava fountain, lava pool, lava wave… |
