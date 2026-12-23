@@ -1,11 +1,13 @@
 import effects from "./catalog.js";
 import { createFrame, clearFrame, composite, backdrop } from "./pixelfx/core/index.js";
 import { kits, loadFx, stage, render, pack, zip, gml, save } from "./export.js";
+import { soundEntries, SOUND_CATS, fileName, duration, wavOf, paint, toggle, stop as stopSound } from "./sound.js";
 
 // Mỗi nhân vật là một ô, bên trong có nhiều động tác.
 const catalog = [
   ...effects,
   ...kits.map((c) => ({ id: c.id, cat: "chars", name: c.name, char: c, tags: [c.group, c.author, ...c.anims.map((a) => a.name)], palette: null })),
+  ...soundEntries,
 ];
 const GROUPS = [
   ["Hiệu ứng mới", {
@@ -19,6 +21,7 @@ const GROUPS = [
     pickups: "Vật phẩm", transitions: "Chuyển cảnh", critters: "Sinh vật",
   }],
   ["Nhân vật", { chars: "Bộ nhân vật", player: "Người máy pixelfx" }],
+  ["Âm thanh", SOUND_CATS],
 ];
 const CATS = Object.assign({}, ...GROUPS.map(([, c]) => c));
 const RANK = Object.keys(CATS);
@@ -144,6 +147,8 @@ function drawGrid() {
   for (const a of $("cats").querySelectorAll("a")) a.dataset.cat === cat ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current");
   $("cat-select").value = cat;
   $("heading").textContent = CATS[cat] ?? "Tất cả";
+  $("hint").hidden = !(cat in SOUND_CATS);
+  stopSound();
   $("count").textContent = `${shown.length} mục`;
   $("empty").hidden = shown.length > 0;
   seen.disconnect();
@@ -152,7 +157,36 @@ function drawGrid() {
   drawMore();
 }
 
+// Ô âm thanh: bấm để nghe, nút bên cạnh để tải WAV.
+const secs = (d) => (d == null ? "" : `${d < 10 ? d.toFixed(1).replace(".", ",") : Math.round(d)} giây`);
+function soundCard(e) {
+  const card = document.createElement("article");
+  card.className = "fx snd";
+  card.innerHTML = `<button class="open" type="button" aria-pressed="false"><canvas width="160" height="120"></canvas><span class="icon" aria-hidden="true"></span><span class="label"></span></button><button class="dl" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v8l3-3 1.4 1.4L8 12.8 2.6 7.4 4 6l3 3zM2 13h12v2H2z" fill="currentColor"/></svg></button><label class="pick"><input type="checkbox" class="form-check-input"></label>`;
+  card.dataset.id = e.id;
+  const label = card.querySelector(".label"), sub = document.createElement("small"), box = card.querySelector("input"), dl = card.querySelector(".dl");
+  label.textContent = e.name;
+  sub.className = "text-secondary d-block text-truncate";
+  sub.textContent = [e.loop ? "Lặp" : "", secs(duration(e))].filter(Boolean).join(", ");
+  label.append(sub);
+  card.title = e.desc;
+  card.querySelector(".open").setAttribute("aria-label", `Nghe ${e.name}`);
+  dl.title = `Tải ${fileName(e)}`;
+  dl.setAttribute("aria-label", `Tải ${e.name} (WAV)`);
+  box.setAttribute("aria-label", `Chọn ${e.name}`);
+  paint(card.querySelector("canvas"), e);
+  card.querySelector(".open").onclick = () => toggle(e, card);
+  dl.onclick = async () => {
+    dl.disabled = true;
+    try { save(new Blob([await wavOf(e)], { type: "audio/wav" }), fileName(e)); } catch (err) { console.error(err); dl.title = "Không tạo được, tải lại trang rồi thử lại"; }
+    dl.disabled = false;
+  };
+  box.onchange = () => { box.checked ? picked.add(e.id) : picked.delete(e.id); drawPicked(); };
+  return card;
+}
+
 function card(e) {
+  if (e.snd) return soundCard(e);
   const card = document.createElement("article");
   card.className = "fx";
   card.innerHTML = `<button class="open" type="button"><canvas width="4" height="3"></canvas><span class="label"></span></button><label class="pick"><input type="checkbox" class="form-check-input"></label>`;
@@ -193,19 +227,23 @@ $("bar-clear").onclick = () => { picked.clear(); drawPicked(); };
 /** Xuất nhiều mục vào một ZIP, kèm GML đặt origin và tốc độ. Trả về { done, failed }. */
 async function saveZip(entries, name, say) {
   const jobs = entries.flatMap((e) => exportsOf(e).map((id) => [e, id])), files = [], code = [], failed = new Set();
+  let done = 0;
   for (const [i, [e, id]] of jobs.entries()) {
     say(`Đang tạo ${i + 1}/${jobs.length}: ${e.name}`);
+    if (e.snd) {
+      try { files.push({ name: `sounds/${fileName(e)}`, data: await wavOf(e) }); done++; } catch (err) { console.error(id, err); failed.add(e.name); }
+      continue;
+    }
     try {
       const r = await render(id), dir = e.char && entries.length > 1 ? `${e.id.split("/")[1]}/` : "";
       files.push(...(await pack(r, "strip")).files.map((f) => ({ ...f, name: dir + f.name })));
       code.push(gml(r));
+      done++;
     } catch (err) { console.error(id, err); failed.add(e.name); }
   }
-  if (code.length) {
-    files.push({ name: "pixelfx_setup.gml", data: `// Chạy một lần khi game khởi động, sau khi đã import các sprite.\n${code.join("\n\n")}\n` });
-    save(zip(files), name);
-  }
-  return { done: code.length, failed: [...failed] };
+  if (code.length) files.push({ name: "pixelfx_setup.gml", data: `// Chạy một lần khi game khởi động, sau khi đã import các sprite.\n${code.join("\n\n")}\n` });
+  if (done) save(zip(files), name);
+  return { done, failed: [...failed] };
 }
 
 $("bar-zip").onclick = async () => {
@@ -216,7 +254,7 @@ $("bar-zip").onclick = async () => {
   $("bar-zip").disabled = $("bar-clear").disabled = false;
   drawPicked();
   $("bar").hidden = false;
-  $("bar-text").textContent = failed.length ? `Đã tạo ${done} sprite. Không tạo được: ${failed.join(", ")}` : `Đã tạo xong ZIP ${done} sprite`;
+  $("bar-text").textContent = failed.length ? `Đã tạo ${done} file. Không tạo được: ${failed.join(", ")}` : `Đã tạo xong ZIP ${done} file`;
 };
 
 // ---- chi tiết ----
@@ -350,9 +388,9 @@ $("detail").addEventListener("hidden.bs.modal", () => {
 
 function route() {
   const h = decodeURIComponent(location.hash.slice(1)), e = byId.get(h);
-  if (e) return openDetail(e);
+  if (e && !e.snd) return openDetail(e);
   modal.hide();
-  const c = h in CATS ? h : "";
+  const c = e?.snd ? e.cat : h in CATS ? h : "";
   if (c !== cat) { cat = c; drawGrid(); scrollTo(0, 0); }
 }
 drawCats();

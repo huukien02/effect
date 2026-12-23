@@ -46,6 +46,24 @@ body:has(#bar:not([hidden])) { --bar: 56px; } /* chừa chỗ cho thanh chọn �
   .fx .pick { padding: .5rem .55rem; }
 }
 
+/* ô âm thanh */
+.fx.snd .label { padding-right: 4.6rem; }
+.fx .dl { position: absolute; right: 2.3rem; bottom: .35rem; width: 2rem; height: 2rem; padding: .35rem; border: 0; border-radius: 4px; background: none; color: var(--bs-secondary-color); line-height: 0; }
+.fx .dl:hover { background: #2f2942; color: var(--bs-body-color); }
+.fx .dl svg { width: 100%; height: 100%; }
+.fx.snd .open { position: relative; }
+.fx .icon { position: absolute; left: 50%; top: 0; width: 2.6rem; height: 2.6rem; margin: calc(37.5% - 1.3rem) 0 0 -1.3rem; border-radius: 50%; background: rgba(21, 19, 29, .72); opacity: 0; transition: opacity .12s; pointer-events: none; }
+.fx .icon::before { content: ""; position: absolute; left: 52%; top: 50%; transform: translate(-40%, -50%); border-style: solid; border-width: .5rem 0 .5rem .8rem; border-color: transparent transparent transparent #fff; }
+.fx.snd:hover .icon, .fx.snd .open:focus-visible .icon, .fx.playing .icon, .fx.loading .icon { opacity: 1; }
+.fx.playing .icon::before { left: 50%; transform: translate(-50%, -50%); width: .8rem; height: .8rem; border: 0; background: #fff; }
+.fx.loading .icon::before { left: 50%; transform: translate(-50%, -50%); width: 1.1rem; height: 1.1rem; border: 2px solid #fff; border-right-color: transparent; border-radius: 50%; background: none; animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
+.fx.playing { border-color: #8a7fb0; }
+@media (min-width: 1400px) and (max-width: 1799px) {
+  .fx.snd .label { padding-right: 4rem; }
+  .fx .dl { right: 1.9rem; }
+}
+
 #bar { position: sticky; bottom: 0; }
 #bar .btn { flex: none; }
 .stage { background: #15131d; border: 1px solid var(--bs-border-color); border-radius: 6px; overflow: hidden; }

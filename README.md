@@ -209,6 +209,20 @@ pch publish
 Publishing needs [Patch Desktop](https://docs.patch.gg/get-started) open on a Windows PC: it plays your game once to
 test it before it goes live. The [quickstart](https://docs.patch.gg/quickstart) has the rest.
 
+## sounds.
+
+The download page also has a sound tab: 205 sound effects, ambience loops and music loops, every one synthesized in
+the browser from code in `web/sfx/` (no samples, so they're free to use like the effects). Click a card to listen,
+download it as a 44.1 kHz WAV, or tick several and get a ZIP. Loops are built to repeat exactly every cycle, so they
+play seamlessly with `audio_play_sound(snd, 0, true)` in GameMaker.
+
+```bash
+node tools/build-sfx.mjs                 # after adding or changing a sound: refreshes web/sfx/peaks.js
+```
+
+`web/sfx/synth.js` is the synth (oscillators, filters, reverb, seamless loops, WAV), `web/sfx/inst.js` the
+instruments, drums and shared pieces, and `web/sfx/s-*.js` the sounds themselves, one `def(...)` each.
+
 ## how it works.
 
 - **Two kinds of effect, no images.** Pure effects export `draw(p, t, o)`, the frame at `t` seconds from `t` alone, so

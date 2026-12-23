@@ -6,7 +6,7 @@
     <title>Hiệu ứng</title>
     <meta
       name="description"
-      content="Xem trước, đổi màu và tải hiệu ứng, động tác nhân vật pixel art thành sprite cho GameMaker."
+      content="Xem trước, đổi màu và tải hiệu ứng, động tác nhân vật pixel art thành sprite, cùng âm thanh và nhạc nền WAV cho GameMaker."
     />
     <link
       rel="icon"
@@ -30,7 +30,7 @@
           id="search"
           type="search"
           class="form-control"
-          placeholder="Tìm: lửa, chém, độc, fire…"
+          placeholder="Tìm: lửa, chém, xu, mưa, fire…"
           aria-label="Tìm kiếm"
         />
       </div>
@@ -46,6 +46,11 @@
             Chọn cả danh sách
           </button>
         </div>
+        <p id="hint" class="text-secondary small mb-3" hidden>
+          Bấm vào ô để nghe, bấm lần nữa để dừng. File WAV 44,1 kHz, kéo thẳng vào
+          GameMaker. Âm có chữ <b>Lặp</b> nối liền mạch, phát lặp bằng
+          <code>audio_play_sound(snd, 0, true)</code>. Mọi âm thanh do trang tự tạo ra, dùng tự do kể cả cho game thương mại.
+        </p>
         <div id="grid"></div>
         <div id="more"></div>
         <p id="empty" class="text-secondary py-5 text-center" hidden>
