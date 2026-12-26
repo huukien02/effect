@@ -32,7 +32,7 @@ body:has(#bar:not([hidden])) { --bar: 56px; } /* chừa chỗ cho thanh chọn �
 #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
 /* Màn hình rộng: tối đa 8 ô mỗi hàng, hẹp hơn thì tự bớt. */
 @media (min-width: 1400px) { #grid { grid-template-columns: repeat(auto-fill, minmax(max(160px, (100% - 7rem) / 8), 1fr)); } }
-.fx { position: relative; border: 1px solid var(--bs-border-color); border-radius: 6px; overflow: hidden; background: #1c1927; }
+.fx { position: relative; border: 1px solid var(--bs-border-color); border-radius: 6px; overflow: hidden; background: #1c1927; content-visibility: auto; contain-intrinsic-size: auto 205px; }
 .fx:hover { border-color: #6b6288; }
 .fx.picked { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 .fx .open { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; text-align: left; }

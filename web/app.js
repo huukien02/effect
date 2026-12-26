@@ -67,11 +67,11 @@ class Player {
     this.wait = 0;
     this.draw();
   }
-  tick(now) {
+  tick(now, gap = 30) {
     if (!this.fx || now < this.next) return;
     const dt = Math.min(0.1, (now - (this.last || now)) / 1000);
     this.last = now;
-    this.next = now + 30;
+    this.next = now + gap;
     if (reduced) return;
     if (this.fx.done()) { if ((this.wait += dt) > 0.6) this.restart(); return; }
     this.fx.update(dt);
@@ -85,14 +85,19 @@ class Player {
   }
 }
 
-// Chỉ chạy các ô đang hiện trên màn hình, và mỗi lần vẽ tối đa ~10 ms để trang luôn mượt.
+// Chỉ chạy các ô đang hiện trên màn hình, ~15 fps (ô đang rê chuột ~30 fps), mỗi khung hình vẽ khoảng BUDGET ms.
+// Đang cuộn thì tạm dừng để nhường CPU. Chỉ là xem trước: file tải về do export.js vẽ riêng, đủ fps.
+const TILE_GAP = 64, BUDGET = 5, SCROLL_REST = 150;
 const live = new Map();
-let detail = null, turn = 0;
+let detail = null, turn = 0, hovered = null, scrolledAt = -Infinity;
+addEventListener("scroll", () => { scrolledAt = performance.now(); }, { passive: true });
 function loop(now) {
   requestAnimationFrame(loop);
   if (detail) return detail.tick(now);
-  const list = [...live.values()], end = performance.now() + 10;
-  for (let i = 0; i < list.length && performance.now() < end; i++) list[turn++ % list.length].tick(now);
+  if (now - scrolledAt < SCROLL_REST) return;
+  const list = [...live.values()], end = performance.now() + BUDGET;
+  live.get(hovered)?.tick(now);
+  for (let i = 0; i < list.length && performance.now() < end; i++) list[turn++ % list.length].tick(now, TILE_GAP);
 }
 requestAnimationFrame(loop);
 const seen = new IntersectionObserver((entries) => {
@@ -131,17 +136,22 @@ function drawCats() {
 }
 
 // Danh sách dài nên chỉ thêm ô khi cuộn gần tới cuối.
-const PAGE = 120;
+const PAGE = 48;
 const more = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) drawMore(); }, { rootMargin: "800px" });
 function drawMore() {
   const from = $("grid").children.length;
   more.unobserve($("more"));
-  $("grid").append(...shown.slice(from, from + PAGE).map(card));
-  drawPicked();
+  const cards = shown.slice(from, from + PAGE).map(card);
+  cards.forEach(markCard);
+  $("grid").append(...cards);
+  drawBar();
   if ($("grid").children.length < shown.length) more.observe($("more"));
 }
 
+let searchTimer = 0;
 function drawGrid() {
+  clearTimeout(searchTimer);
+  searchTimer = 0;
   const words = fold($("search").value).split(/\s+/).filter(Boolean);
   shown = catalog.filter((e) => inCat(e, cat) && words.every((w) => e.find.includes(w)));
   for (const a of $("cats").querySelectorAll("a")) a.dataset.cat === cat ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current");
@@ -181,7 +191,7 @@ function soundCard(e) {
     try { save(new Blob([await wavOf(e)], { type: "audio/wav" }), fileName(e)); } catch (err) { console.error(err); dl.title = "Không tạo được, tải lại trang rồi thử lại"; }
     dl.disabled = false;
   };
-  box.onchange = () => { box.checked ? picked.add(e.id) : picked.delete(e.id); drawPicked(); };
+  box.onchange = () => pick(card, box.checked);
   return card;
 }
 
@@ -202,26 +212,38 @@ function card(e) {
   }
   box.setAttribute("aria-label", `Chọn ${e.name}`);
   card.querySelector(".open").onclick = () => { location.hash = e.id; };
-  box.onchange = () => { box.checked ? picked.add(e.id) : picked.delete(e.id); drawPicked(); };
+  box.onchange = () => pick(card, box.checked);
+  card.onpointerenter = () => { hovered = c; };
+  card.onpointerleave = () => { if (hovered === c) hovered = null; };
   seen.observe(c);
   return card;
 }
 
+function markCard(card) {
+  const on = picked.has(card.dataset.id);
+  card.classList.toggle("picked", on);
+  card.querySelector("input").checked = on;
+}
+function pick(card, on) {
+  on ? picked.add(card.dataset.id) : picked.delete(card.dataset.id);
+  markCard(card);
+  drawBar();
+}
 function drawPicked() {
-  for (const card of $("grid").children) {
-    const on = picked.has(card.dataset.id);
-    card.classList.toggle("picked", on);
-    card.querySelector("input").checked = on;
-  }
+  for (const card of $("grid").children) markCard(card);
+  drawBar();
+}
+function drawBar() {
   $("pick-all").disabled = !shown.length;
   if (busy) return;
   $("bar").hidden = !picked.size;
   $("bar-text").textContent = `Đã chọn ${picked.size} mục`;
 }
 
-$("search").oninput = drawGrid;
+// Chờ ngừng gõ rồi mới lọc, để không dựng lại danh sách sau từng phím.
+$("search").oninput = () => { clearTimeout(searchTimer); searchTimer = setTimeout(drawGrid, 180); };
 $("cat-select").onchange = (e) => { location.hash = e.target.value; };
-$("pick-all").onclick = () => { shown.forEach((e) => picked.add(e.id)); drawPicked(); };
+$("pick-all").onclick = () => { if (searchTimer) drawGrid(); shown.forEach((e) => picked.add(e.id)); drawPicked(); };
 $("bar-clear").onclick = () => { picked.clear(); drawPicked(); };
 
 /** Xuất nhiều mục vào một ZIP, kèm GML đặt origin và tốc độ. Trả về { done, failed }. */
